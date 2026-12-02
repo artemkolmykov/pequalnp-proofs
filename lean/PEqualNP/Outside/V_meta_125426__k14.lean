@@ -4194,2774 +4194,1540 @@ lemma onRows (D : Circuit) (fan : FanInTwo D)
     exact left.symm.trans rhs
 
 def refs461 : List (Nat × Nat) := []
-theorem refs461ok : ∀ e∈refs461, Imp [] e.1 e.2 := by
-  simp [refs461]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res461 : Imp [] 461 6 := imp_okE (e:=(461,6)) (E:=[]) (Q:=refs461) (Or.inl rfl) (by decide +kernel) refs461ok
 def refs469 : List (Nat × Nat) := []
-theorem refs469ok : ∀ e∈refs469, Imp [] e.1 e.2 := by
-  simp [refs469]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res469 : Imp [] 469 6 := imp_okE (e:=(469,6)) (E:=[]) (Q:=refs469) (Or.inl rfl) (by decide +kernel) refs469ok
 def refs476 : List (Nat × Nat) := []
-theorem refs476ok : ∀ e∈refs476, Imp [] e.1 e.2 := by
-  simp [refs476]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res476 : Imp [] 476 6 := imp_okE (e:=(476,6)) (E:=[]) (Q:=refs476) (Or.inl rfl) (by decide +kernel) refs476ok
 def refs485 : List (Nat × Nat) := []
-theorem refs485ok : ∀ e∈refs485, Imp [] e.1 e.2 := by
-  simp [refs485]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res485 : Imp [] 485 5 := imp_okE (e:=(485,5)) (E:=[]) (Q:=refs485) (Or.inl rfl) (by decide +kernel) refs485ok
-def refs497 : List (Nat × Nat) := []
-theorem refs497ok : ∀ e∈refs497, Imp [] e.1 e.2 := by
-  simp [refs497]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res497 : Imp [] 497 5 := imp_okE (e:=(497,5)) (E:=[]) (Q:=refs497) (Or.inl rfl) (by decide +kernel) refs497ok
-def refs504 : List (Nat × Nat) := []
-theorem refs504ok : ∀ e∈refs504, Imp [] e.1 e.2 := by
-  simp [refs504]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res504 : Imp [] 504 5 := imp_okE (e:=(504,5)) (E:=[]) (Q:=refs504) (Or.inl rfl) (by decide +kernel) refs504ok
+def refs876 : List (Nat × Nat) := []
 def refs1229 : List (Nat × Nat) := []
-theorem refs1229ok : ∀ e∈refs1229, Imp [] e.1 e.2 := by
-  simp [refs1229]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1229 : Imp [] 1229 6 := imp_okE (e:=(1229,6)) (E:=[]) (Q:=refs1229) (Or.inl rfl) (by decide +kernel) refs1229ok
 def refs1235 : List (Nat × Nat) := []
-theorem refs1235ok : ∀ e∈refs1235, Imp [] e.1 e.2 := by
-  simp [refs1235]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1235 : Imp [] 1235 5 := imp_okE (e:=(1235,5)) (E:=[]) (Q:=refs1235) (Or.inl rfl) (by decide +kernel) refs1235ok
 def refs1237 : List (Nat × Nat) := []
-theorem refs1237ok : ∀ e∈refs1237, Imp [] e.1 e.2 := by
-  simp [refs1237]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1237 : Imp [] 1237 6 := imp_okE (e:=(1237,6)) (E:=[]) (Q:=refs1237) (Or.inl rfl) (by decide +kernel) refs1237ok
-def refs1242 : List (Nat × Nat) := []
-theorem refs1242ok : ∀ e∈refs1242, Imp [] e.1 e.2 := by
-  simp [refs1242]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1242 : Imp [] 1242 5 := imp_okE (e:=(1242,5)) (E:=[]) (Q:=refs1242) (Or.inl rfl) (by decide +kernel) refs1242ok
 def refs1244 : List (Nat × Nat) := []
-theorem refs1244ok : ∀ e∈refs1244, Imp [] e.1 e.2 := by
-  simp [refs1244]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1244 : Imp [] 1244 6 := imp_okE (e:=(1244,6)) (E:=[]) (Q:=refs1244) (Or.inl rfl) (by decide +kernel) refs1244ok
 def refs1253 : List (Nat × Nat) := []
-theorem refs1253ok : ∀ e∈refs1253, Imp [] e.1 e.2 := by
-  simp [refs1253]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1253 : Imp [] 1253 5 := imp_okE (e:=(1253,5)) (E:=[]) (Q:=refs1253) (Or.inl rfl) (by decide +kernel) refs1253ok
-def refs1265 : List (Nat × Nat) := []
-theorem refs1265ok : ∀ e∈refs1265, Imp [] e.1 e.2 := by
-  simp [refs1265]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1265 : Imp [] 1265 5 := imp_okE (e:=(1265,5)) (E:=[]) (Q:=refs1265) (Or.inl rfl) (by decide +kernel) refs1265ok
-def refs1272 : List (Nat × Nat) := []
-theorem refs1272ok : ∀ e∈refs1272, Imp [] e.1 e.2 := by
-  simp [refs1272]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1272 : Imp [] 1272 5 := imp_okE (e:=(1272,5)) (E:=[]) (Q:=refs1272) (Or.inl rfl) (by decide +kernel) refs1272ok
 def refs1351 : List (Nat × Nat) := []
-theorem refs1351ok : ∀ e∈refs1351, Imp [] e.1 e.2 := by
-  simp [refs1351]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1351 : Imp [] 1351 6 := imp_okE (e:=(1351,6)) (E:=[]) (Q:=refs1351) (Or.inl rfl) (by decide +kernel) refs1351ok
 def refs1366 : List (Nat × Nat) := []
-theorem refs1366ok : ∀ e∈refs1366, Imp [] e.1 e.2 := by
-  simp [refs1366]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1366 : Imp [] 1366 6 := imp_okE (e:=(1366,6)) (E:=[]) (Q:=refs1366) (Or.inl rfl) (by decide +kernel) refs1366ok
 def refs1415 : List (Nat × Nat) := []
-theorem refs1415ok : ∀ e∈refs1415, Imp [] e.1 e.2 := by
-  simp [refs1415]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1415 : Imp [] 1415 6 := imp_okE (e:=(1415,6)) (E:=[]) (Q:=refs1415) (Or.inl rfl) (by decide +kernel) refs1415ok
 def refs1421 : List (Nat × Nat) := []
-theorem refs1421ok : ∀ e∈refs1421, Imp [] e.1 e.2 := by
-  simp [refs1421]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1421 : Imp [] 1421 6 := imp_okE (e:=(1421,6)) (E:=[]) (Q:=refs1421) (Or.inl rfl) (by decide +kernel) refs1421ok
 def refs1422 : List (Nat × Nat) := []
-theorem refs1422ok : ∀ e∈refs1422, Imp [] e.1 e.2 := by
-  simp [refs1422]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1422 : Imp [] 1422 6 := imp_okE (e:=(1422,6)) (E:=[]) (Q:=refs1422) (Or.inl rfl) (by decide +kernel) refs1422ok
-def refs1477 : List (Nat × Nat) := []
-theorem refs1477ok : ∀ e∈refs1477, Imp [] e.1 e.2 := by
-  simp [refs1477]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1477 : Imp [] 1477 5 := imp_okE (e:=(1477,5)) (E:=[]) (Q:=refs1477) (Or.inl rfl) (by decide +kernel) refs1477ok
 def refs1484 : List (Nat × Nat) := []
-theorem refs1484ok : ∀ e∈refs1484, Imp [] e.1 e.2 := by
-  simp [refs1484]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1484 : Imp [] 1484 5 := imp_okE (e:=(1484,5)) (E:=[]) (Q:=refs1484) (Or.inl rfl) (by decide +kernel) refs1484ok
 def refs1492 : List (Nat × Nat) := []
-theorem refs1492ok : ∀ e∈refs1492, Imp [] e.1 e.2 := by
-  simp [refs1492]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1492 : Imp [] 1492 5 := imp_okE (e:=(1492,5)) (E:=[]) (Q:=refs1492) (Or.inl rfl) (by decide +kernel) refs1492ok
 def refs1613 : List (Nat × Nat) := []
-theorem refs1613ok : ∀ e∈refs1613, Imp [] e.1 e.2 := by
-  simp [refs1613]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1613 : Imp [] 1613 6 := imp_okE (e:=(1613,6)) (E:=[]) (Q:=refs1613) (Or.inl rfl) (by decide +kernel) refs1613ok
 def refs1628 : List (Nat × Nat) := []
-theorem refs1628ok : ∀ e∈refs1628, Imp [] e.1 e.2 := by
-  simp [refs1628]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1628 : Imp [] 1628 6 := imp_okE (e:=(1628,6)) (E:=[]) (Q:=refs1628) (Or.inl rfl) (by decide +kernel) refs1628ok
-def refs1656 : List (Nat × Nat) := []
-theorem refs1656ok : ∀ e∈refs1656, Imp [] e.1 e.2 := by
-  simp [refs1656]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1656 : Imp [] 1656 5 := imp_okE (e:=(1656,5)) (E:=[]) (Q:=refs1656) (Or.inl rfl) (by decide +kernel) refs1656ok
 def refs1833 : List (Nat × Nat) := []
-theorem refs1833ok : ∀ e∈refs1833, Imp [] e.1 e.2 := by
-  simp [refs1833]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1833 : Imp [] 1833 5 := imp_okE (e:=(1833,5)) (E:=[]) (Q:=refs1833) (Or.inl rfl) (by decide +kernel) refs1833ok
 def refs2253 : List (Nat × Nat) := []
-theorem refs2253ok : ∀ e∈refs2253, Imp [] e.1 e.2 := by
-  simp [refs2253]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2253 : Imp [] 2253 6 := imp_okE (e:=(2253,6)) (E:=[]) (Q:=refs2253) (Or.inl rfl) (by decide +kernel) refs2253ok
 def refs2259 : List (Nat × Nat) := []
-theorem refs2259ok : ∀ e∈refs2259, Imp [] e.1 e.2 := by
-  simp [refs2259]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2259 : Imp [] 2259 5 := imp_okE (e:=(2259,5)) (E:=[]) (Q:=refs2259) (Or.inl rfl) (by decide +kernel) refs2259ok
 def refs2261 : List (Nat × Nat) := []
-theorem refs2261ok : ∀ e∈refs2261, Imp [] e.1 e.2 := by
-  simp [refs2261]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2261 : Imp [] 2261 6 := imp_okE (e:=(2261,6)) (E:=[]) (Q:=refs2261) (Or.inl rfl) (by decide +kernel) refs2261ok
-def refs2266 : List (Nat × Nat) := []
-theorem refs2266ok : ∀ e∈refs2266, Imp [] e.1 e.2 := by
-  simp [refs2266]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2266 : Imp [] 2266 5 := imp_okE (e:=(2266,5)) (E:=[]) (Q:=refs2266) (Or.inl rfl) (by decide +kernel) refs2266ok
 def refs2268 : List (Nat × Nat) := []
-theorem refs2268ok : ∀ e∈refs2268, Imp [] e.1 e.2 := by
-  simp [refs2268]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2268 : Imp [] 2268 6 := imp_okE (e:=(2268,6)) (E:=[]) (Q:=refs2268) (Or.inl rfl) (by decide +kernel) refs2268ok
 def refs2349 : List (Nat × Nat) := []
-theorem refs2349ok : ∀ e∈refs2349, Imp [] e.1 e.2 := by
-  simp [refs2349]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2349 : Imp [] 2349 5 := imp_okE (e:=(2349,5)) (E:=[]) (Q:=refs2349) (Or.inl rfl) (by decide +kernel) refs2349ok
 def refs2375 : List (Nat × Nat) := []
-theorem refs2375ok : ∀ e∈refs2375, Imp [] e.1 e.2 := by
-  simp [refs2375]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2375 : Imp [] 2375 6 := imp_okE (e:=(2375,6)) (E:=[]) (Q:=refs2375) (Or.inl rfl) (by decide +kernel) refs2375ok
 def refs2381 : List (Nat × Nat) := []
-theorem refs2381ok : ∀ e∈refs2381, Imp [] e.1 e.2 := by
-  simp [refs2381]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2381 : Imp [] 2381 6 := imp_okE (e:=(2381,6)) (E:=[]) (Q:=refs2381) (Or.inl rfl) (by decide +kernel) refs2381ok
 def refs2389 : List (Nat × Nat) := []
-theorem refs2389ok : ∀ e∈refs2389, Imp [] e.1 e.2 := by
-  simp [refs2389]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2389 : Imp [] 2389 6 := imp_okE (e:=(2389,6)) (E:=[]) (Q:=refs2389) (Or.inl rfl) (by decide +kernel) refs2389ok
 def refs2390 : List (Nat × Nat) := []
-theorem refs2390ok : ∀ e∈refs2390, Imp [] e.1 e.2 := by
-  simp [refs2390]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2390 : Imp [] 2390 6 := imp_okE (e:=(2390,6)) (E:=[]) (Q:=refs2390) (Or.inl rfl) (by decide +kernel) refs2390ok
 def refs2396 : List (Nat × Nat) := []
-theorem refs2396ok : ∀ e∈refs2396, Imp [] e.1 e.2 := by
-  simp [refs2396]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2396 : Imp [] 2396 6 := imp_okE (e:=(2396,6)) (E:=[]) (Q:=refs2396) (Or.inl rfl) (by decide +kernel) refs2396ok
 def refs2405 : List (Nat × Nat) := []
-theorem refs2405ok : ∀ e∈refs2405, Imp [] e.1 e.2 := by
-  simp [refs2405]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2405 : Imp [] 2405 6 := imp_okE (e:=(2405,6)) (E:=[]) (Q:=refs2405) (Or.inl rfl) (by decide +kernel) refs2405ok
 def refs2420 : List (Nat × Nat) := []
-theorem refs2420ok : ∀ e∈refs2420, Imp [] e.1 e.2 := by
-  simp [refs2420]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2420 : Imp [] 2420 6 := imp_okE (e:=(2420,6)) (E:=[]) (Q:=refs2420) (Or.inl rfl) (by decide +kernel) refs2420ok
 def refs2439 : List (Nat × Nat) := []
-theorem refs2439ok : ∀ e∈refs2439, Imp [] e.1 e.2 := by
-  simp [refs2439]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2439 : Imp [] 2439 6 := imp_okE (e:=(2439,6)) (E:=[]) (Q:=refs2439) (Or.inl rfl) (by decide +kernel) refs2439ok
 def refs2446 : List (Nat × Nat) := []
-theorem refs2446ok : ∀ e∈refs2446, Imp [] e.1 e.2 := by
-  simp [refs2446]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2446 : Imp [] 2446 6 := imp_okE (e:=(2446,6)) (E:=[]) (Q:=refs2446) (Or.inl rfl) (by decide +kernel) refs2446ok
 def refs2469 : List (Nat × Nat) := []
-theorem refs2469ok : ∀ e∈refs2469, Imp [] e.1 e.2 := by
-  simp [refs2469]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2469 : Imp [] 2469 6 := imp_okE (e:=(2469,6)) (E:=[]) (Q:=refs2469) (Or.inl rfl) (by decide +kernel) refs2469ok
 def refs2476 : List (Nat × Nat) := []
-theorem refs2476ok : ∀ e∈refs2476, Imp [] e.1 e.2 := by
-  simp [refs2476]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2476 : Imp [] 2476 6 := imp_okE (e:=(2476,6)) (E:=[]) (Q:=refs2476) (Or.inl rfl) (by decide +kernel) refs2476ok
 def refs2501 : List (Nat × Nat) := []
-theorem refs2501ok : ∀ e∈refs2501, Imp [] e.1 e.2 := by
-  simp [refs2501]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2501 : Imp [] 2501 5 := imp_okE (e:=(2501,5)) (E:=[]) (Q:=refs2501) (Or.inl rfl) (by decide +kernel) refs2501ok
 def refs2508 : List (Nat × Nat) := []
-theorem refs2508ok : ∀ e∈refs2508, Imp [] e.1 e.2 := by
-  simp [refs2508]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2508 : Imp [] 2508 5 := imp_okE (e:=(2508,5)) (E:=[]) (Q:=refs2508) (Or.inl rfl) (by decide +kernel) refs2508ok
 def refs2516 : List (Nat × Nat) := []
-theorem refs2516ok : ∀ e∈refs2516, Imp [] e.1 e.2 := by
-  simp [refs2516]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2516 : Imp [] 2516 5 := imp_okE (e:=(2516,5)) (E:=[]) (Q:=refs2516) (Or.inl rfl) (by decide +kernel) refs2516ok
 def refs2637 : List (Nat × Nat) := []
-theorem refs2637ok : ∀ e∈refs2637, Imp [] e.1 e.2 := by
-  simp [refs2637]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2637 : Imp [] 2637 6 := imp_okE (e:=(2637,6)) (E:=[]) (Q:=refs2637) (Or.inl rfl) (by decide +kernel) refs2637ok
 def refs2652 : List (Nat × Nat) := []
-theorem refs2652ok : ∀ e∈refs2652, Imp [] e.1 e.2 := by
-  simp [refs2652]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2652 : Imp [] 2652 6 := imp_okE (e:=(2652,6)) (E:=[]) (Q:=refs2652) (Or.inl rfl) (by decide +kernel) refs2652ok
 def refs2661 : List (Nat × Nat) := []
-theorem refs2661ok : ∀ e∈refs2661, Imp [] e.1 e.2 := by
-  simp [refs2661]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2661 : Imp [] 2661 5 := imp_okE (e:=(2661,5)) (E:=[]) (Q:=refs2661) (Or.inl rfl) (by decide +kernel) refs2661ok
 def refs2676 : List (Nat × Nat) := []
-theorem refs2676ok : ∀ e∈refs2676, Imp [] e.1 e.2 := by
-  simp [refs2676]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2676 : Imp [] 2676 5 := imp_okE (e:=(2676,5)) (E:=[]) (Q:=refs2676) (Or.inl rfl) (by decide +kernel) refs2676ok
 def refs2853 : List (Nat × Nat) := []
-theorem refs2853ok : ∀ e∈refs2853, Imp [] e.1 e.2 := by
-  simp [refs2853]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2853 : Imp [] 2853 6 := imp_okE (e:=(2853,6)) (E:=[]) (Q:=refs2853) (Or.inl rfl) (by decide +kernel) refs2853ok
 def refs2860 : List (Nat × Nat) := []
-theorem refs2860ok : ∀ e∈refs2860, Imp [] e.1 e.2 := by
-  simp [refs2860]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2860 : Imp [] 2860 6 := imp_okE (e:=(2860,6)) (E:=[]) (Q:=refs2860) (Or.inl rfl) (by decide +kernel) refs2860ok
 def refs3117 : List (Nat × Nat) := []
-theorem refs3117ok : ∀ e∈refs3117, Imp [] e.1 e.2 := by
-  simp [refs3117]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3117 : Imp [] 3117 5 := imp_okE (e:=(3117,5)) (E:=[]) (Q:=refs3117) (Or.inl rfl) (by decide +kernel) refs3117ok
 def refs3149 : List (Nat × Nat) := []
-theorem refs3149ok : ∀ e∈refs3149, Imp [] e.1 e.2 := by
-  simp [refs3149]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3149 : Imp [] 3149 6 := imp_okE (e:=(3149,6)) (E:=[]) (Q:=refs3149) (Or.inl rfl) (by decide +kernel) refs3149ok
 def refs3157 : List (Nat × Nat) := []
-theorem refs3157ok : ∀ e∈refs3157, Imp [] e.1 e.2 := by
-  simp [refs3157]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3157 : Imp [] 3157 6 := imp_okE (e:=(3157,6)) (E:=[]) (Q:=refs3157) (Or.inl rfl) (by decide +kernel) refs3157ok
 def refs3164 : List (Nat × Nat) := []
-theorem refs3164ok : ∀ e∈refs3164, Imp [] e.1 e.2 := by
-  simp [refs3164]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3164 : Imp [] 3164 6 := imp_okE (e:=(3164,6)) (E:=[]) (Q:=refs3164) (Or.inl rfl) (by decide +kernel) refs3164ok
 def refs3173 : List (Nat × Nat) := []
-theorem refs3173ok : ∀ e∈refs3173, Imp [] e.1 e.2 := by
-  simp [refs3173]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3173 : Imp [] 3173 6 := imp_okE (e:=(3173,6)) (E:=[]) (Q:=refs3173) (Or.inl rfl) (by decide +kernel) refs3173ok
 def refs3188 : List (Nat × Nat) := []
-theorem refs3188ok : ∀ e∈refs3188, Imp [] e.1 e.2 := by
-  simp [refs3188]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3188 : Imp [] 3188 6 := imp_okE (e:=(3188,6)) (E:=[]) (Q:=refs3188) (Or.inl rfl) (by decide +kernel) refs3188ok
 def refs3213 : List (Nat × Nat) := []
-theorem refs3213ok : ∀ e∈refs3213, Imp [] e.1 e.2 := by
-  simp [refs3213]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3213 : Imp [] 3213 6 := imp_okE (e:=(3213,6)) (E:=[]) (Q:=refs3213) (Or.inl rfl) (by decide +kernel) refs3213ok
 def refs3237 : List (Nat × Nat) := []
-theorem refs3237ok : ∀ e∈refs3237, Imp [] e.1 e.2 := by
-  simp [refs3237]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3237 : Imp [] 3237 6 := imp_okE (e:=(3237,6)) (E:=[]) (Q:=refs3237) (Or.inl rfl) (by decide +kernel) refs3237ok
 def refs3244 : List (Nat × Nat) := []
-theorem refs3244ok : ∀ e∈refs3244, Imp [] e.1 e.2 := by
-  simp [refs3244]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3244 : Imp [] 3244 6 := imp_okE (e:=(3244,6)) (E:=[]) (Q:=refs3244) (Or.inl rfl) (by decide +kernel) refs3244ok
 def refs3341 : List (Nat × Nat) := []
-theorem refs3341ok : ∀ e∈refs3341, Imp [] e.1 e.2 := by
-  simp [refs3341]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3341 : Imp [] 3341 6 := imp_okE (e:=(3341,6)) (E:=[]) (Q:=refs3341) (Or.inl rfl) (by decide +kernel) refs3341ok
 def refs3349 : List (Nat × Nat) := []
-theorem refs3349ok : ∀ e∈refs3349, Imp [] e.1 e.2 := by
-  simp [refs3349]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3349 : Imp [] 3349 5 := imp_okE (e:=(3349,5)) (E:=[]) (Q:=refs3349) (Or.inl rfl) (by decide +kernel) refs3349ok
 def refs3365 : List (Nat × Nat) := []
-theorem refs3365ok : ∀ e∈refs3365, Imp [] e.1 e.2 := by
-  simp [refs3365]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3365 : Imp [] 3365 6 := imp_okE (e:=(3365,6)) (E:=[]) (Q:=refs3365) (Or.inl rfl) (by decide +kernel) refs3365ok
 def refs3597 : List (Nat × Nat) := []
-theorem refs3597ok : ∀ e∈refs3597, Imp [] e.1 e.2 := by
-  simp [refs3597]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3597 : Imp [] 3597 6 := imp_okE (e:=(3597,6)) (E:=[]) (Q:=refs3597) (Or.inl rfl) (by decide +kernel) refs3597ok
 def refs3605 : List (Nat × Nat) := []
-theorem refs3605ok : ∀ e∈refs3605, Imp [] e.1 e.2 := by
-  simp [refs3605]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3605 : Imp [] 3605 5 := imp_okE (e:=(3605,5)) (E:=[]) (Q:=refs3605) (Or.inl rfl) (by decide +kernel) refs3605ok
 def refs3621 : List (Nat × Nat) := []
-theorem refs3621ok : ∀ e∈refs3621, Imp [] e.1 e.2 := by
-  simp [refs3621]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3621 : Imp [] 3621 6 := imp_okE (e:=(3621,6)) (E:=[]) (Q:=refs3621) (Or.inl rfl) (by decide +kernel) refs3621ok
 def refs3628 : List (Nat × Nat) := []
-theorem refs3628ok : ∀ e∈refs3628, Imp [] e.1 e.2 := by
-  simp [refs3628]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3628 : Imp [] 3628 6 := imp_okE (e:=(3628,6)) (E:=[]) (Q:=refs3628) (Or.inl rfl) (by decide +kernel) refs3628ok
+def refs3684 : List (Nat × Nat) := []
 def refs333 : List (Nat × Nat) := [(2381, 6)]
-theorem refs333ok : ∀ e∈refs333, Imp [] e.1 e.2 := one1 res2381
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res333 : Imp [] 333 7 := imp_okE (e:=(333,7)) (E:=[]) (Q:=refs333) (Or.inl rfl) (by decide +kernel) refs333ok
 def refs348 : List (Nat × Nat) := [(2396, 6)]
-theorem refs348ok : ∀ e∈refs348, Imp [] e.1 e.2 := one1 res2396
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res348 : Imp [] 348 7 := imp_okE (e:=(348,7)) (E:=[]) (Q:=refs348) (Or.inl rfl) (by decide +kernel) refs348ok
 def refs357 : List (Nat × Nat) := [(485, 5), (2405, 6)]
-theorem refs357ok : ∀ e∈refs357, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs357,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res485
-  · exact res2405
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res357 : Imp [] 357 7 := imp_okE (e:=(357,7)) (E:=[]) (Q:=refs357) (Or.inl rfl) (by decide +kernel) refs357ok
 def refs372 : List (Nat × Nat) := [(2420, 6)]
-theorem refs372ok : ∀ e∈refs372, Imp [] e.1 e.2 := one1 res2420
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res372 : Imp [] 372 7 := imp_okE (e:=(372,7)) (E:=[]) (Q:=refs372) (Or.inl rfl) (by decide +kernel) refs372ok
 def refs398 : List (Nat × Nat) := [(1422, 6)]
-theorem refs398ok : ∀ e∈refs398, Imp [] e.1 e.2 := one1 res1422
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res398 : Imp [] 398 6 := imp_okE (e:=(398,6)) (E:=[]) (Q:=refs398) (Or.inl rfl) (by decide +kernel) refs398ok
-def refs405 : List (Nat × Nat) := [(469, 6)]
-theorem refs405ok : ∀ e∈refs405, Imp [] e.1 e.2 := one1 res469
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res405 : Imp [] 405 7 := imp_okE (e:=(405,7)) (E:=[]) (Q:=refs405) (Or.inl rfl) (by decide +kernel) refs405ok
 def refs412 : List (Nat × Nat) := [(476, 6)]
-theorem refs412ok : ∀ e∈refs412, Imp [] e.1 e.2 := one1 res476
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res412 : Imp [] 412 7 := imp_okE (e:=(412,7)) (E:=[]) (Q:=refs412) (Or.inl rfl) (by decide +kernel) refs412ok
 def refs421 : List (Nat × Nat) := [(2469, 6)]
-theorem refs421ok : ∀ e∈refs421, Imp [] e.1 e.2 := one1 res2469
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res421 : Imp [] 421 7 := imp_okE (e:=(421,7)) (E:=[]) (Q:=refs421) (Or.inl rfl) (by decide +kernel) refs421ok
 def refs428 : List (Nat × Nat) := [(2476, 6)]
-theorem refs428ok : ∀ e∈refs428, Imp [] e.1 e.2 := one1 res2476
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res428 : Imp [] 428 7 := imp_okE (e:=(428,7)) (E:=[]) (Q:=refs428) (Or.inl rfl) (by decide +kernel) refs428ok
-def refs453 : List (Nat × Nat) := [(1477, 5), (2501, 5), (461, 6), (469, 6)]
-theorem refs453ok : ∀ e∈refs453, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs453,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res1477
-  · exact res2501
-  · exact res461
-  · exact res469
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res453 : Imp [] 453 7 := imp_okE (e:=(453,7)) (E:=[]) (Q:=refs453) (Or.inl rfl) (by decide +kernel) refs453ok
 def refs457 : List (Nat × Nat) := [(461, 6)]
-theorem refs457ok : ∀ e∈refs457, Imp [] e.1 e.2 := one1 res461
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res457 : Imp [] 457 7 := imp_okE (e:=(457,7)) (E:=[]) (Q:=refs457) (Or.inl rfl) (by decide +kernel) refs457ok
 def refs460 : List (Nat × Nat) := [(1484, 5), (2508, 5), (461, 6), (476, 6)]
-theorem refs460ok : ∀ e∈refs460, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs460,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res1484
-  · exact res2508
-  · exact res461
-  · exact res476
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res460 : Imp [] 460 7 := imp_okE (e:=(460,7)) (E:=[]) (Q:=refs460) (Or.inl rfl) (by decide +kernel) refs460ok
 def refs465 : List (Nat × Nat) := [(469, 6)]
-theorem refs465ok : ∀ e∈refs465, Imp [] e.1 e.2 := one1 res469
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res465 : Imp [] 465 7 := imp_okE (e:=(465,7)) (E:=[]) (Q:=refs465) (Or.inl rfl) (by decide +kernel) refs465ok
 def refs468 : List (Nat × Nat) := [(1492, 5), (2516, 5), (469, 6), (476, 6)]
-theorem refs468ok : ∀ e∈refs468, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs468,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res1492
-  · exact res2516
-  · exact res469
-  · exact res476
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res468 : Imp [] 468 7 := imp_okE (e:=(468,7)) (E:=[]) (Q:=refs468) (Or.inl rfl) (by decide +kernel) refs468ok
-def refs472 : List (Nat × Nat) := [(476, 6)]
-theorem refs472ok : ∀ e∈refs472, Imp [] e.1 e.2 := one1 res476
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res472 : Imp [] 472 7 := imp_okE (e:=(472,7)) (E:=[]) (Q:=refs472) (Or.inl rfl) (by decide +kernel) refs472ok
-def refs481 : List (Nat × Nat) := [(497, 5)]
-theorem refs481ok : ∀ e∈refs481, Imp [] e.1 e.2 := one1 res497
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res481 : Imp [] 481 6 := imp_okE (e:=(481,6)) (E:=[]) (Q:=refs481) (Or.inl rfl) (by decide +kernel) refs481ok
-def refs488 : List (Nat × Nat) := [(504, 5)]
-theorem refs488ok : ∀ e∈refs488, Imp [] e.1 e.2 := one1 res504
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res488 : Imp [] 488 6 := imp_okE (e:=(488,6)) (E:=[]) (Q:=refs488) (Or.inl rfl) (by decide +kernel) refs488ok
-def refs496 : List (Nat × Nat) := [(504, 5)]
-theorem refs496ok : ∀ e∈refs496, Imp [] e.1 e.2 := one1 res504
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res496 : Imp [] 496 6 := imp_okE (e:=(496,6)) (E:=[]) (Q:=refs496) (Or.inl rfl) (by decide +kernel) refs496ok
 def refs805 : List (Nat × Nat) := [(2853, 6)]
-theorem refs805ok : ∀ e∈refs805, Imp [] e.1 e.2 := one1 res2853
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res805 : Imp [] 805 7 := imp_okE (e:=(805,7)) (E:=[]) (Q:=refs805) (Or.inl rfl) (by decide +kernel) refs805ok
 def refs812 : List (Nat × Nat) := [(2860, 6)]
-theorem refs812ok : ∀ e∈refs812, Imp [] e.1 e.2 := one1 res2860
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res812 : Imp [] 812 7 := imp_okE (e:=(812,7)) (E:=[]) (Q:=refs812) (Or.inl rfl) (by decide +kernel) refs812ok
+def refs844 : List (Nat × Nat) := [(876, 5)]
 def refs1095 : List (Nat × Nat) := [(1351, 6)]
-theorem refs1095ok : ∀ e∈refs1095, Imp [] e.1 e.2 := one1 res1351
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1095 : Imp [] 1095 7 := imp_okE (e:=(1095,7)) (E:=[]) (Q:=refs1095) (Or.inl rfl) (by decide +kernel) refs1095ok
 def refs1101 : List (Nat × Nat) := [(3149, 6)]
-theorem refs1101ok : ∀ e∈refs1101, Imp [] e.1 e.2 := one1 res3149
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1101 : Imp [] 1101 7 := imp_okE (e:=(1101,7)) (E:=[]) (Q:=refs1101) (Or.inl rfl) (by decide +kernel) refs1101ok
 def refs1110 : List (Nat × Nat) := [(1366, 6)]
-theorem refs1110ok : ∀ e∈refs1110, Imp [] e.1 e.2 := one1 res1366
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1110 : Imp [] 1110 7 := imp_okE (e:=(1110,7)) (E:=[]) (Q:=refs1110) (Or.inl rfl) (by decide +kernel) refs1110ok
 def refs1116 : List (Nat × Nat) := [(3164, 6)]
-theorem refs1116ok : ∀ e∈refs1116, Imp [] e.1 e.2 := one1 res3164
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1116 : Imp [] 1116 7 := imp_okE (e:=(1116,7)) (E:=[]) (Q:=refs1116) (Or.inl rfl) (by decide +kernel) refs1116ok
 def refs1125 : List (Nat × Nat) := [(1253, 5), (3173, 6)]
-theorem refs1125ok : ∀ e∈refs1125, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1125,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1253
-  · exact res3173
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1125 : Imp [] 1125 7 := imp_okE (e:=(1125,7)) (E:=[]) (Q:=refs1125) (Or.inl rfl) (by decide +kernel) refs1125ok
 def refs1140 : List (Nat × Nat) := [(3188, 6)]
-theorem refs1140ok : ∀ e∈refs1140, Imp [] e.1 e.2 := one1 res3188
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1140 : Imp [] 1140 7 := imp_okE (e:=(1140,7)) (E:=[]) (Q:=refs1140) (Or.inl rfl) (by decide +kernel) refs1140ok
 def refs1159 : List (Nat × Nat) := [(1415, 6)]
-theorem refs1159ok : ∀ e∈refs1159, Imp [] e.1 e.2 := one1 res1415
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1159 : Imp [] 1159 7 := imp_okE (e:=(1159,7)) (E:=[]) (Q:=refs1159) (Or.inl rfl) (by decide +kernel) refs1159ok
 def refs1165 : List (Nat × Nat) := [(3213, 6)]
-theorem refs1165ok : ∀ e∈refs1165, Imp [] e.1 e.2 := one1 res3213
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1165 : Imp [] 1165 7 := imp_okE (e:=(1165,7)) (E:=[]) (Q:=refs1165) (Or.inl rfl) (by decide +kernel) refs1165ok
 def refs1166 : List (Nat × Nat) := [(1422, 6)]
-theorem refs1166ok : ∀ e∈refs1166, Imp [] e.1 e.2 := one1 res1422
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1166 : Imp [] 1166 7 := imp_okE (e:=(1166,7)) (E:=[]) (Q:=refs1166) (Or.inl rfl) (by decide +kernel) refs1166ok
 def refs1173 : List (Nat × Nat) := [(1237, 6)]
-theorem refs1173ok : ∀ e∈refs1173, Imp [] e.1 e.2 := one1 res1237
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1173 : Imp [] 1173 7 := imp_okE (e:=(1173,7)) (E:=[]) (Q:=refs1173) (Or.inl rfl) (by decide +kernel) refs1173ok
 def refs1180 : List (Nat × Nat) := [(1244, 6)]
-theorem refs1180ok : ∀ e∈refs1180, Imp [] e.1 e.2 := one1 res1244
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1180 : Imp [] 1180 7 := imp_okE (e:=(1180,7)) (E:=[]) (Q:=refs1180) (Or.inl rfl) (by decide +kernel) refs1180ok
 def refs1189 : List (Nat × Nat) := [(3237, 6)]
-theorem refs1189ok : ∀ e∈refs1189, Imp [] e.1 e.2 := one1 res3237
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1189 : Imp [] 1189 7 := imp_okE (e:=(1189,7)) (E:=[]) (Q:=refs1189) (Or.inl rfl) (by decide +kernel) refs1189ok
 def refs1196 : List (Nat × Nat) := [(3244, 6)]
-theorem refs1196ok : ∀ e∈refs1196, Imp [] e.1 e.2 := one1 res3244
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1196 : Imp [] 1196 7 := imp_okE (e:=(1196,7)) (E:=[]) (Q:=refs1196) (Or.inl rfl) (by decide +kernel) refs1196ok
 def refs1219 : List (Nat × Nat) := [(1235, 5)]
-theorem refs1219ok : ∀ e∈refs1219, Imp [] e.1 e.2 := one1 res1235
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1219 : Imp [] 1219 6 := imp_okE (e:=(1219,6)) (E:=[]) (Q:=refs1219) (Or.inl rfl) (by decide +kernel) refs1219ok
 def refs1225 : List (Nat × Nat) := [(1229, 6)]
-theorem refs1225ok : ∀ e∈refs1225, Imp [] e.1 e.2 := one1 res1229
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1225 : Imp [] 1225 7 := imp_okE (e:=(1225,7)) (E:=[]) (Q:=refs1225) (Or.inl rfl) (by decide +kernel) refs1225ok
-def refs1226 : List (Nat × Nat) := [(1242, 5)]
-theorem refs1226ok : ∀ e∈refs1226, Imp [] e.1 e.2 := one1 res1242
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1226 : Imp [] 1226 6 := imp_okE (e:=(1226,6)) (E:=[]) (Q:=refs1226) (Or.inl rfl) (by decide +kernel) refs1226ok
 def refs1233 : List (Nat × Nat) := [(1237, 6)]
-theorem refs1233ok : ∀ e∈refs1233, Imp [] e.1 e.2 := one1 res1237
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1233 : Imp [] 1233 7 := imp_okE (e:=(1233,7)) (E:=[]) (Q:=refs1233) (Or.inl rfl) (by decide +kernel) refs1233ok
-def refs1234 : List (Nat × Nat) := [(1242, 5)]
-theorem refs1234ok : ∀ e∈refs1234, Imp [] e.1 e.2 := one1 res1242
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1234 : Imp [] 1234 6 := imp_okE (e:=(1234,6)) (E:=[]) (Q:=refs1234) (Or.inl rfl) (by decide +kernel) refs1234ok
-def refs1240 : List (Nat × Nat) := [(1244, 6)]
-theorem refs1240ok : ∀ e∈refs1240, Imp [] e.1 e.2 := one1 res1244
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1240 : Imp [] 1240 7 := imp_okE (e:=(1240,7)) (E:=[]) (Q:=refs1240) (Or.inl rfl) (by decide +kernel) refs1240ok
-def refs1249 : List (Nat × Nat) := [(1265, 5)]
-theorem refs1249ok : ∀ e∈refs1249, Imp [] e.1 e.2 := one1 res1265
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1249 : Imp [] 1249 6 := imp_okE (e:=(1249,6)) (E:=[]) (Q:=refs1249) (Or.inl rfl) (by decide +kernel) refs1249ok
-def refs1256 : List (Nat × Nat) := [(1272, 5)]
-theorem refs1256ok : ∀ e∈refs1256, Imp [] e.1 e.2 := one1 res1272
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1256 : Imp [] 1256 6 := imp_okE (e:=(1256,6)) (E:=[]) (Q:=refs1256) (Or.inl rfl) (by decide +kernel) refs1256ok
-def refs1264 : List (Nat × Nat) := [(1272, 5)]
-theorem refs1264ok : ∀ e∈refs1264, Imp [] e.1 e.2 := one1 res1272
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1264 : Imp [] 1264 6 := imp_okE (e:=(1264,6)) (E:=[]) (Q:=refs1264) (Or.inl rfl) (by decide +kernel) refs1264ok
 def refs1287 : List (Nat × Nat) := [(1415, 6)]
-theorem refs1287ok : ∀ e∈refs1287, Imp [] e.1 e.2 := one1 res1415
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1287 : Imp [] 1287 7 := imp_okE (e:=(1287,7)) (E:=[]) (Q:=refs1287) (Or.inl rfl) (by decide +kernel) refs1287ok
 def refs1293 : List (Nat × Nat) := [(3341, 6)]
-theorem refs1293ok : ∀ e∈refs1293, Imp [] e.1 e.2 := one1 res3341
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1293 : Imp [] 1293 7 := imp_okE (e:=(1293,7)) (E:=[]) (Q:=refs1293) (Or.inl rfl) (by decide +kernel) refs1293ok
 def refs1301 : List (Nat × Nat) := [(3349, 5)]
-theorem refs1301ok : ∀ e∈refs1301, Imp [] e.1 e.2 := one1 res3349
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1301 : Imp [] 1301 6 := imp_okE (e:=(1301,6)) (E:=[]) (Q:=refs1301) (Or.inl rfl) (by decide +kernel) refs1301ok
 def refs1308 : List (Nat × Nat) := []
-theorem refs1308ok : ∀ e∈refs1308, Imp [] e.1 e.2 := by
-  simp [refs1308]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1308 : Imp [] 1308 6 := imp_okE (e:=(1308,6)) (E:=[]) (Q:=refs1308) (Or.inl rfl) (by decide +kernel) refs1308ok
 def refs1317 : List (Nat × Nat) := [(3365, 6)]
-theorem refs1317ok : ∀ e∈refs1317, Imp [] e.1 e.2 := one1 res3365
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1317 : Imp [] 1317 7 := imp_okE (e:=(1317,7)) (E:=[]) (Q:=refs1317) (Or.inl rfl) (by decide +kernel) refs1317ok
 def refs1349 : List (Nat × Nat) := [(1351, 6)]
-theorem refs1349ok : ∀ e∈refs1349, Imp [] e.1 e.2 := one1 res1351
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1349 : Imp [] 1349 7 := imp_okE (e:=(1349,7)) (E:=[]) (Q:=refs1349) (Or.inl rfl) (by decide +kernel) refs1349ok
 def refs1364 : List (Nat × Nat) := [(1366, 6)]
-theorem refs1364ok : ∀ e∈refs1364, Imp [] e.1 e.2 := one1 res1366
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1364 : Imp [] 1364 7 := imp_okE (e:=(1364,7)) (E:=[]) (Q:=refs1364) (Or.inl rfl) (by decide +kernel) refs1364ok
 def refs1413 : List (Nat × Nat) := [(1421, 6)]
-theorem refs1413ok : ∀ e∈refs1413, Imp [] e.1 e.2 := one1 res1421
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1413 : Imp [] 1413 7 := imp_okE (e:=(1413,7)) (E:=[]) (Q:=refs1413) (Or.inl rfl) (by decide +kernel) refs1413ok
 def refs1417 : List (Nat × Nat) := [(1421, 6)]
-theorem refs1417ok : ∀ e∈refs1417, Imp [] e.1 e.2 := one1 res1421
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1417 : Imp [] 1417 7 := imp_okE (e:=(1417,7)) (E:=[]) (Q:=refs1417) (Or.inl rfl) (by decide +kernel) refs1417ok
 def refs1420 : List (Nat × Nat) := [(1422, 6)]
-theorem refs1420ok : ∀ e∈refs1420, Imp [] e.1 e.2 := one1 res1422
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1420 : Imp [] 1420 7 := imp_okE (e:=(1420,7)) (E:=[]) (Q:=refs1420) (Or.inl rfl) (by decide +kernel) refs1420ok
 def refs1441 : List (Nat × Nat) := []
-theorem refs1441ok : ∀ e∈refs1441, Imp [] e.1 e.2 := by
-  simp [refs1441]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1441 : Imp [] 1441 6 := imp_okE (e:=(1441,6)) (E:=[]) (Q:=refs1441) (Or.inl rfl) (by decide +kernel) refs1441ok
-def refs1448 : List (Nat × Nat) := []
-theorem refs1448ok : ∀ e∈refs1448, Imp [] e.1 e.2 := by
-  simp [refs1448]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1448 : Imp [] 1448 6 := imp_okE (e:=(1448,6)) (E:=[]) (Q:=refs1448) (Or.inl rfl) (by decide +kernel) refs1448ok
+def refs1549 : List (Nat × Nat) := [(3597, 6)]
 def refs1557 : List (Nat × Nat) := [(3605, 5)]
-theorem refs1557ok : ∀ e∈refs1557, Imp [] e.1 e.2 := one1 res3605
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1557 : Imp [] 1557 6 := imp_okE (e:=(1557,6)) (E:=[]) (Q:=refs1557) (Or.inl rfl) (by decide +kernel) refs1557ok
 def refs1564 : List (Nat × Nat) := [(1628, 6)]
-theorem refs1564ok : ∀ e∈refs1564, Imp [] e.1 e.2 := one1 res1628
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1564 : Imp [] 1564 7 := imp_okE (e:=(1564,7)) (E:=[]) (Q:=refs1564) (Or.inl rfl) (by decide +kernel) refs1564ok
 def refs1573 : List (Nat × Nat) := [(3621, 6)]
-theorem refs1573ok : ∀ e∈refs1573, Imp [] e.1 e.2 := one1 res3621
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1573 : Imp [] 1573 7 := imp_okE (e:=(1573,7)) (E:=[]) (Q:=refs1573) (Or.inl rfl) (by decide +kernel) refs1573ok
 def refs1580 : List (Nat × Nat) := [(3628, 6)]
-theorem refs1580ok : ∀ e∈refs1580, Imp [] e.1 e.2 := one1 res3628
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1580 : Imp [] 1580 7 := imp_okE (e:=(1580,7)) (E:=[]) (Q:=refs1580) (Or.inl rfl) (by decide +kernel) refs1580ok
 def refs1605 : List (Nat × Nat) := [(1613, 6)]
-theorem refs1605ok : ∀ e∈refs1605, Imp [] e.1 e.2 := one1 res1613
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1605 : Imp [] 1605 7 := imp_okE (e:=(1605,7)) (E:=[]) (Q:=refs1605) (Or.inl rfl) (by decide +kernel) refs1605ok
 def refs1609 : List (Nat × Nat) := [(1613, 6)]
-theorem refs1609ok : ∀ e∈refs1609, Imp [] e.1 e.2 := one1 res1613
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1609 : Imp [] 1609 7 := imp_okE (e:=(1609,7)) (E:=[]) (Q:=refs1609) (Or.inl rfl) (by decide +kernel) refs1609ok
 def refs1620 : List (Nat × Nat) := [(1628, 6)]
-theorem refs1620ok : ∀ e∈refs1620, Imp [] e.1 e.2 := one1 res1628
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1620 : Imp [] 1620 7 := imp_okE (e:=(1620,7)) (E:=[]) (Q:=refs1620) (Or.inl rfl) (by decide +kernel) refs1620ok
-def refs1624 : List (Nat × Nat) := [(1628, 6)]
-theorem refs1624ok : ∀ e∈refs1624, Imp [] e.1 e.2 := one1 res1628
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1624 : Imp [] 1624 7 := imp_okE (e:=(1624,7)) (E:=[]) (Q:=refs1624) (Or.inl rfl) (by decide +kernel) refs1624ok
-def refs1640 : List (Nat × Nat) := [(1656, 5)]
-theorem refs1640ok : ∀ e∈refs1640, Imp [] e.1 e.2 := one1 res1656
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1640 : Imp [] 1640 6 := imp_okE (e:=(1640,6)) (E:=[]) (Q:=refs1640) (Or.inl rfl) (by decide +kernel) refs1640ok
+def refs1804 : List (Nat × Nat) := []
 def refs1825 : List (Nat × Nat) := [(1833, 5)]
-theorem refs1825ok : ∀ e∈refs1825, Imp [] e.1 e.2 := one1 res1833
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1825 : Imp [] 1825 6 := imp_okE (e:=(1825,6)) (E:=[]) (Q:=refs1825) (Or.inl rfl) (by decide +kernel) refs1825ok
-def refs1826 : List (Nat × Nat) := []
-theorem refs1826ok : ∀ e∈refs1826, Imp [] e.1 e.2 := by
-  simp [refs1826]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1826 : Imp [] 1826 6 := imp_okE (e:=(1826,6)) (E:=[]) (Q:=refs1826) (Or.inl rfl) (by decide +kernel) refs1826ok
-def refs1832 : List (Nat × Nat) := []
-theorem refs1832ok : ∀ e∈refs1832, Imp [] e.1 e.2 := by
-  simp [refs1832]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1832 : Imp [] 1832 6 := imp_okE (e:=(1832,6)) (E:=[]) (Q:=refs1832) (Or.inl rfl) (by decide +kernel) refs1832ok
 def refs2119 : List (Nat × Nat) := [(2375, 6)]
-theorem refs2119ok : ∀ e∈refs2119, Imp [] e.1 e.2 := one1 res2375
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2119 : Imp [] 2119 7 := imp_okE (e:=(2119,7)) (E:=[]) (Q:=refs2119) (Or.inl rfl) (by decide +kernel) refs2119ok
+def refs2125 : List (Nat × Nat) := [(2253, 6), (2381, 6), (2637, 6), (3149, 6)]
 def refs2134 : List (Nat × Nat) := [(2390, 6)]
-theorem refs2134ok : ∀ e∈refs2134, Imp [] e.1 e.2 := one1 res2390
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2134 : Imp [] 2134 7 := imp_okE (e:=(2134,7)) (E:=[]) (Q:=refs2134) (Or.inl rfl) (by decide +kernel) refs2134ok
-def refs2140 : List (Nat × Nat) := [(2268, 6), (2396, 6), (2652, 6), (3164, 6)]
-theorem refs2140ok : ∀ e∈refs2140, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2140,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res2268
-  · exact res2396
-  · exact res2652
-  · exact res3164
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2140 : Imp [] 2140 8 := imp_okE (e:=(2140,8)) (E:=[]) (Q:=refs2140) (Or.inl rfl) (by decide +kernel) refs2140ok
 def refs2149 : List (Nat × Nat) := [(2661, 5), (2405, 6), (3173, 6)]
-theorem refs2149ok : ∀ e∈refs2149, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2149,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2661
-  · exact res2405
-  · exact res3173
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2149 : Imp [] 2149 7 := imp_okE (e:=(2149,7)) (E:=[]) (Q:=refs2149) (Or.inl rfl) (by decide +kernel) refs2149ok
 def refs2164 : List (Nat × Nat) := [(2676, 5), (2420, 6), (3188, 6)]
-theorem refs2164ok : ∀ e∈refs2164, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2164,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2676
-  · exact res2420
-  · exact res3188
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2164 : Imp [] 2164 7 := imp_okE (e:=(2164,7)) (E:=[]) (Q:=refs2164) (Or.inl rfl) (by decide +kernel) refs2164ok
 def refs2183 : List (Nat × Nat) := [(2439, 6)]
-theorem refs2183ok : ∀ e∈refs2183, Imp [] e.1 e.2 := one1 res2439
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2183 : Imp [] 2183 7 := imp_okE (e:=(2183,7)) (E:=[]) (Q:=refs2183) (Or.inl rfl) (by decide +kernel) refs2183ok
 def refs2190 : List (Nat × Nat) := [(2446, 6)]
-theorem refs2190ok : ∀ e∈refs2190, Imp [] e.1 e.2 := one1 res2446
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2190 : Imp [] 2190 7 := imp_okE (e:=(2190,7)) (E:=[]) (Q:=refs2190) (Or.inl rfl) (by decide +kernel) refs2190ok
 def refs2197 : List (Nat × Nat) := [(2261, 6)]
-theorem refs2197ok : ∀ e∈refs2197, Imp [] e.1 e.2 := one1 res2261
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2197 : Imp [] 2197 7 := imp_okE (e:=(2197,7)) (E:=[]) (Q:=refs2197) (Or.inl rfl) (by decide +kernel) refs2197ok
 def refs2204 : List (Nat × Nat) := [(2268, 6)]
-theorem refs2204ok : ∀ e∈refs2204, Imp [] e.1 e.2 := one1 res2268
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2204 : Imp [] 2204 7 := imp_okE (e:=(2204,7)) (E:=[]) (Q:=refs2204) (Or.inl rfl) (by decide +kernel) refs2204ok
 def refs2243 : List (Nat × Nat) := [(2259, 5)]
-theorem refs2243ok : ∀ e∈refs2243, Imp [] e.1 e.2 := one1 res2259
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2243 : Imp [] 2243 6 := imp_okE (e:=(2243,6)) (E:=[]) (Q:=refs2243) (Or.inl rfl) (by decide +kernel) refs2243ok
 def refs2245 : List (Nat × Nat) := [(2501, 5), (2253, 6), (2261, 6)]
-theorem refs2245ok : ∀ e∈refs2245, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2245,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2501
-  · exact res2253
-  · exact res2261
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2245 : Imp [] 2245 7 := imp_okE (e:=(2245,7)) (E:=[]) (Q:=refs2245) (Or.inl rfl) (by decide +kernel) refs2245ok
-def refs2249 : List (Nat × Nat) := [(2253, 6)]
-theorem refs2249ok : ∀ e∈refs2249, Imp [] e.1 e.2 := one1 res2253
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2249 : Imp [] 2249 7 := imp_okE (e:=(2249,7)) (E:=[]) (Q:=refs2249) (Or.inl rfl) (by decide +kernel) refs2249ok
-def refs2250 : List (Nat × Nat) := [(2266, 5)]
-theorem refs2250ok : ∀ e∈refs2250, Imp [] e.1 e.2 := one1 res2266
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2250 : Imp [] 2250 6 := imp_okE (e:=(2250,6)) (E:=[]) (Q:=refs2250) (Or.inl rfl) (by decide +kernel) refs2250ok
 def refs2252 : List (Nat × Nat) := [(2508, 5), (2253, 6), (2268, 6)]
-theorem refs2252ok : ∀ e∈refs2252, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2252,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2508
-  · exact res2253
-  · exact res2268
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2252 : Imp [] 2252 7 := imp_okE (e:=(2252,7)) (E:=[]) (Q:=refs2252) (Or.inl rfl) (by decide +kernel) refs2252ok
-def refs2257 : List (Nat × Nat) := [(2261, 6)]
-theorem refs2257ok : ∀ e∈refs2257, Imp [] e.1 e.2 := one1 res2261
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2257 : Imp [] 2257 7 := imp_okE (e:=(2257,7)) (E:=[]) (Q:=refs2257) (Or.inl rfl) (by decide +kernel) refs2257ok
-def refs2258 : List (Nat × Nat) := [(2266, 5)]
-theorem refs2258ok : ∀ e∈refs2258, Imp [] e.1 e.2 := one1 res2266
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2258 : Imp [] 2258 6 := imp_okE (e:=(2258,6)) (E:=[]) (Q:=refs2258) (Or.inl rfl) (by decide +kernel) refs2258ok
 def refs2260 : List (Nat × Nat) := [(2516, 5), (2261, 6), (2268, 6)]
-theorem refs2260ok : ∀ e∈refs2260, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2260,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2516
-  · exact res2261
-  · exact res2268
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2260 : Imp [] 2260 7 := imp_okE (e:=(2260,7)) (E:=[]) (Q:=refs2260) (Or.inl rfl) (by decide +kernel) refs2260ok
-def refs2264 : List (Nat × Nat) := [(2268, 6)]
-theorem refs2264ok : ∀ e∈refs2264, Imp [] e.1 e.2 := one1 res2268
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2264 : Imp [] 2264 7 := imp_okE (e:=(2264,7)) (E:=[]) (Q:=refs2264) (Or.inl rfl) (by decide +kernel) refs2264ok
 def refs2311 : List (Nat × Nat) := [(2439, 6)]
-theorem refs2311ok : ∀ e∈refs2311, Imp [] e.1 e.2 := one1 res2439
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2311 : Imp [] 2311 7 := imp_okE (e:=(2311,7)) (E:=[]) (Q:=refs2311) (Or.inl rfl) (by decide +kernel) refs2311ok
+def refs2317 : List (Nat × Nat) := [(2349, 5), (2381, 6), (3341, 6)]
 def refs2325 : List (Nat × Nat) := [(2389, 6)]
-theorem refs2325ok : ∀ e∈refs2325, Imp [] e.1 e.2 := one1 res2389
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2325 : Imp [] 2325 7 := imp_okE (e:=(2325,7)) (E:=[]) (Q:=refs2325) (Or.inl rfl) (by decide +kernel) refs2325ok
 def refs2341 : List (Nat × Nat) := [(2405, 6), (2469, 6), (2853, 6), (3365, 6)]
-theorem refs2341ok : ∀ e∈refs2341, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2341,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res2405
-  · exact res2469
-  · exact res2853
-  · exact res3365
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2341 : Imp [] 2341 8 := imp_okE (e:=(2341,8)) (E:=[]) (Q:=refs2341) (Or.inl rfl) (by decide +kernel) refs2341ok
 def refs2348 : List (Nat × Nat) := [(2349, 5), (2476, 6), (2860, 6)]
-theorem refs2348ok : ∀ e∈refs2348, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2348,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2349
-  · exact res2476
-  · exact res2860
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2348 : Imp [] 2348 7 := imp_okE (e:=(2348,7)) (E:=[]) (Q:=refs2348) (Or.inl rfl) (by decide +kernel) refs2348ok
 def refs2356 : List (Nat × Nat) := [(2420, 6)]
-theorem refs2356ok : ∀ e∈refs2356, Imp [] e.1 e.2 := one1 res2420
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2356 : Imp [] 2356 7 := imp_okE (e:=(2356,7)) (E:=[]) (Q:=refs2356) (Or.inl rfl) (by decide +kernel) refs2356ok
 def refs2373 : List (Nat × Nat) := [(2375, 6), (2381, 6), (2389, 6), (2405, 6)]
-theorem refs2373ok : ∀ e∈refs2373, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2373,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res2375
-  · exact res2381
-  · exact res2389
-  · exact res2405
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2373 : Imp [] 2373 8 := imp_okE (e:=(2373,8)) (E:=[]) (Q:=refs2373) (Or.inl rfl) (by decide +kernel) refs2373ok
 def refs2380 : List (Nat × Nat) := [(2508, 5), (2381, 6), (2396, 6)]
-theorem refs2380ok : ∀ e∈refs2380, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2380,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2508
-  · exact res2381
-  · exact res2396
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2380 : Imp [] 2380 7 := imp_okE (e:=(2380,7)) (E:=[]) (Q:=refs2380) (Or.inl rfl) (by decide +kernel) refs2380ok
 def refs2385 : List (Nat × Nat) := [(2389, 6)]
-theorem refs2385ok : ∀ e∈refs2385, Imp [] e.1 e.2 := one1 res2389
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2385 : Imp [] 2385 7 := imp_okE (e:=(2385,7)) (E:=[]) (Q:=refs2385) (Or.inl rfl) (by decide +kernel) refs2385ok
 def refs2388 : List (Nat × Nat) := [(2389, 6), (2390, 6), (2396, 6), (2420, 6)]
-theorem refs2388ok : ∀ e∈refs2388, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2388,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res2389
-  · exact res2390
-  · exact res2396
-  · exact res2420
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2388 : Imp [] 2388 8 := imp_okE (e:=(2388,8)) (E:=[]) (Q:=refs2388) (Or.inl rfl) (by decide +kernel) refs2388ok
 def refs2401 : List (Nat × Nat) := [(2405, 6)]
-theorem refs2401ok : ∀ e∈refs2401, Imp [] e.1 e.2 := one1 res2405
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2401 : Imp [] 2401 7 := imp_okE (e:=(2401,7)) (E:=[]) (Q:=refs2401) (Or.inl rfl) (by decide +kernel) refs2401ok
-def refs2416 : List (Nat × Nat) := [(2420, 6)]
-theorem refs2416ok : ∀ e∈refs2416, Imp [] e.1 e.2 := one1 res2420
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2416 : Imp [] 2416 7 := imp_okE (e:=(2416,7)) (E:=[]) (Q:=refs2416) (Or.inl rfl) (by decide +kernel) refs2416ok
 def refs2437 : List (Nat × Nat) := [(2501, 5), (2439, 6), (2469, 6)]
-theorem refs2437ok : ∀ e∈refs2437, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2437,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2501
-  · exact res2439
-  · exact res2469
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2437 : Imp [] 2437 7 := imp_okE (e:=(2437,7)) (E:=[]) (Q:=refs2437) (Or.inl rfl) (by decide +kernel) refs2437ok
 def refs2444 : List (Nat × Nat) := [(2508, 5), (2446, 6), (2476, 6)]
-theorem refs2444ok : ∀ e∈refs2444, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2444,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2508
-  · exact res2446
-  · exact res2476
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2444 : Imp [] 2444 7 := imp_okE (e:=(2444,7)) (E:=[]) (Q:=refs2444) (Or.inl rfl) (by decide +kernel) refs2444ok
 def refs2581 : List (Nat × Nat) := []
-theorem refs2581ok : ∀ e∈refs2581, Imp [] e.1 e.2 := by
-  simp [refs2581]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2581 : Imp [] 2581 6 := imp_okE (e:=(2581,6)) (E:=[]) (Q:=refs2581) (Or.inl rfl) (by decide +kernel) refs2581ok
 def refs2629 : List (Nat × Nat) := [(2637, 6)]
-theorem refs2629ok : ∀ e∈refs2629, Imp [] e.1 e.2 := one1 res2637
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2629 : Imp [] 2629 7 := imp_okE (e:=(2629,7)) (E:=[]) (Q:=refs2629) (Or.inl rfl) (by decide +kernel) refs2629ok
 def refs2644 : List (Nat × Nat) := [(2652, 6)]
-theorem refs2644ok : ∀ e∈refs2644, Imp [] e.1 e.2 := one1 res2652
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2644 : Imp [] 2644 7 := imp_okE (e:=(2644,7)) (E:=[]) (Q:=refs2644) (Or.inl rfl) (by decide +kernel) refs2644ok
 def refs2821 : List (Nat × Nat) := [(2853, 6)]
-theorem refs2821ok : ∀ e∈refs2821, Imp [] e.1 e.2 := one1 res2853
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2821 : Imp [] 2821 7 := imp_okE (e:=(2821,7)) (E:=[]) (Q:=refs2821) (Or.inl rfl) (by decide +kernel) refs2821ok
 def refs2822 : List (Nat × Nat) := []
-theorem refs2822ok : ∀ e∈refs2822, Imp [] e.1 e.2 := by
-  simp [refs2822]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2822 : Imp [] 2822 6 := imp_okE (e:=(2822,6)) (E:=[]) (Q:=refs2822) (Or.inl rfl) (by decide +kernel) refs2822ok
 def refs2849 : List (Nat × Nat) := [(2853, 6)]
-theorem refs2849ok : ∀ e∈refs2849, Imp [] e.1 e.2 := one1 res2853
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2849 : Imp [] 2849 7 := imp_okE (e:=(2849,7)) (E:=[]) (Q:=refs2849) (Or.inl rfl) (by decide +kernel) refs2849ok
-def refs2850 : List (Nat × Nat) := []
-theorem refs2850ok : ∀ e∈refs2850, Imp [] e.1 e.2 := by
-  simp [refs2850]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2850 : Imp [] 2850 6 := imp_okE (e:=(2850,6)) (E:=[]) (Q:=refs2850) (Or.inl rfl) (by decide +kernel) refs2850ok
 def refs2852 : List (Nat × Nat) := [(2860, 6)]
-theorem refs2852ok : ∀ e∈refs2852, Imp [] e.1 e.2 := one1 res2860
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2852 : Imp [] 2852 7 := imp_okE (e:=(2852,7)) (E:=[]) (Q:=refs2852) (Or.inl rfl) (by decide +kernel) refs2852ok
+def refs3079 : List (Nat × Nat) := []
 def refs3085 : List (Nat × Nat) := [(3149, 6), (3213, 6), (3341, 6), (3597, 6)]
-theorem refs3085ok : ∀ e∈refs3085, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs3085,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res3149
-  · exact res3213
-  · exact res3341
-  · exact res3597
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3085 : Imp [] 3085 8 := imp_okE (e:=(3085,8)) (E:=[]) (Q:=refs3085) (Or.inl rfl) (by decide +kernel) refs3085ok
-def refs3100 : List (Nat × Nat) := [(3164, 6)]
-theorem refs3100ok : ∀ e∈refs3100, Imp [] e.1 e.2 := one1 res3164
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3100 : Imp [] 3100 7 := imp_okE (e:=(3100,7)) (E:=[]) (Q:=refs3100) (Or.inl rfl) (by decide +kernel) refs3100ok
+def refs3093 : List (Nat × Nat) := [(3157, 6)]
 def refs3109 : List (Nat × Nat) := [(3173, 6), (3237, 6), (3365, 6), (3621, 6)]
-theorem refs3109ok : ∀ e∈refs3109, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs3109,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res3173
-  · exact res3237
-  · exact res3365
-  · exact res3621
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3109 : Imp [] 3109 8 := imp_okE (e:=(3109,8)) (E:=[]) (Q:=refs3109) (Or.inl rfl) (by decide +kernel) refs3109ok
 def refs3116 : List (Nat × Nat) := [(3117, 5), (3244, 6), (3628, 6)]
-theorem refs3116ok : ∀ e∈refs3116, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs3116,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res3117
-  · exact res3244
-  · exact res3628
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3116 : Imp [] 3116 7 := imp_okE (e:=(3116,7)) (E:=[]) (Q:=refs3116) (Or.inl rfl) (by decide +kernel) refs3116ok
 def refs3124 : List (Nat × Nat) := [(3188, 6)]
-theorem refs3124ok : ∀ e∈refs3124, Imp [] e.1 e.2 := one1 res3188
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3124 : Imp [] 3124 7 := imp_okE (e:=(3124,7)) (E:=[]) (Q:=refs3124) (Or.inl rfl) (by decide +kernel) refs3124ok
 def refs3139 : List (Nat × Nat) := []
-theorem refs3139ok : ∀ e∈refs3139, Imp [] e.1 e.2 := by
-  simp [refs3139]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3139 : Imp [] 3139 6 := imp_okE (e:=(3139,6)) (E:=[]) (Q:=refs3139) (Or.inl rfl) (by decide +kernel) refs3139ok
 def refs3141 : List (Nat × Nat) := [(3173, 6)]
-theorem refs3141ok : ∀ e∈refs3141, Imp [] e.1 e.2 := one1 res3173
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3141 : Imp [] 3141 7 := imp_okE (e:=(3141,7)) (E:=[]) (Q:=refs3141) (Or.inl rfl) (by decide +kernel) refs3141ok
-def refs3145 : List (Nat × Nat) := [(3149, 6)]
-theorem refs3145ok : ∀ e∈refs3145, Imp [] e.1 e.2 := one1 res3149
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3145 : Imp [] 3145 7 := imp_okE (e:=(3145,7)) (E:=[]) (Q:=refs3145) (Or.inl rfl) (by decide +kernel) refs3145ok
 def refs3153 : List (Nat × Nat) := [(3157, 6)]
-theorem refs3153ok : ∀ e∈refs3153, Imp [] e.1 e.2 := one1 res3157
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3153 : Imp [] 3153 7 := imp_okE (e:=(3153,7)) (E:=[]) (Q:=refs3153) (Or.inl rfl) (by decide +kernel) refs3153ok
-def refs3154 : List (Nat × Nat) := []
-theorem refs3154ok : ∀ e∈refs3154, Imp [] e.1 e.2 := by
-  simp [refs3154]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3154 : Imp [] 3154 6 := imp_okE (e:=(3154,6)) (E:=[]) (Q:=refs3154) (Or.inl rfl) (by decide +kernel) refs3154ok
 def refs3156 : List (Nat × Nat) := [(3188, 6)]
-theorem refs3156ok : ∀ e∈refs3156, Imp [] e.1 e.2 := one1 res3188
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3156 : Imp [] 3156 7 := imp_okE (e:=(3156,7)) (E:=[]) (Q:=refs3156) (Or.inl rfl) (by decide +kernel) refs3156ok
-def refs3160 : List (Nat × Nat) := [(3164, 6)]
-theorem refs3160ok : ∀ e∈refs3160, Imp [] e.1 e.2 := one1 res3164
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3160 : Imp [] 3160 7 := imp_okE (e:=(3160,7)) (E:=[]) (Q:=refs3160) (Or.inl rfl) (by decide +kernel) refs3160ok
 def refs3169 : List (Nat × Nat) := [(3173, 6)]
-theorem refs3169ok : ∀ e∈refs3169, Imp [] e.1 e.2 := one1 res3173
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3169 : Imp [] 3169 7 := imp_okE (e:=(3169,7)) (E:=[]) (Q:=refs3169) (Or.inl rfl) (by decide +kernel) refs3169ok
-def refs3184 : List (Nat × Nat) := [(3188, 6)]
-theorem refs3184ok : ∀ e∈refs3184, Imp [] e.1 e.2 := one1 res3188
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3184 : Imp [] 3184 7 := imp_okE (e:=(3184,7)) (E:=[]) (Q:=refs3184) (Or.inl rfl) (by decide +kernel) refs3184ok
 def refs3203 : List (Nat × Nat) := []
-theorem refs3203ok : ∀ e∈refs3203, Imp [] e.1 e.2 := by
-  simp [refs3203]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3203 : Imp [] 3203 6 := imp_okE (e:=(3203,6)) (E:=[]) (Q:=refs3203) (Or.inl rfl) (by decide +kernel) refs3203ok
 def refs3205 : List (Nat × Nat) := [(3237, 6)]
-theorem refs3205ok : ∀ e∈refs3205, Imp [] e.1 e.2 := one1 res3237
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3205 : Imp [] 3205 7 := imp_okE (e:=(3205,7)) (E:=[]) (Q:=refs3205) (Or.inl rfl) (by decide +kernel) refs3205ok
 def refs3209 : List (Nat × Nat) := [(3213, 6)]
-theorem refs3209ok : ∀ e∈refs3209, Imp [] e.1 e.2 := one1 res3213
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3209 : Imp [] 3209 7 := imp_okE (e:=(3209,7)) (E:=[]) (Q:=refs3209) (Or.inl rfl) (by decide +kernel) refs3209ok
-def refs3210 : List (Nat × Nat) := []
-theorem refs3210ok : ∀ e∈refs3210, Imp [] e.1 e.2 := by
-  simp [refs3210]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3210 : Imp [] 3210 6 := imp_okE (e:=(3210,6)) (E:=[]) (Q:=refs3210) (Or.inl rfl) (by decide +kernel) refs3210ok
 def refs3212 : List (Nat × Nat) := [(3244, 6)]
-theorem refs3212ok : ∀ e∈refs3212, Imp [] e.1 e.2 := one1 res3244
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3212 : Imp [] 3212 7 := imp_okE (e:=(3212,7)) (E:=[]) (Q:=refs3212) (Or.inl rfl) (by decide +kernel) refs3212ok
 def refs3333 : List (Nat × Nat) := [(3365, 6)]
-theorem refs3333ok : ∀ e∈refs3333, Imp [] e.1 e.2 := one1 res3365
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3333 : Imp [] 3333 7 := imp_okE (e:=(3333,7)) (E:=[]) (Q:=refs3333) (Or.inl rfl) (by decide +kernel) refs3333ok
 def refs3587 : List (Nat × Nat) := []
-theorem refs3587ok : ∀ e∈refs3587, Imp [] e.1 e.2 := by
-  simp [refs3587]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3587 : Imp [] 3587 6 := imp_okE (e:=(3587,6)) (E:=[]) (Q:=refs3587) (Or.inl rfl) (by decide +kernel) refs3587ok
-def refs3589 : List (Nat × Nat) := [(3621, 6)]
-theorem refs3589ok : ∀ e∈refs3589, Imp [] e.1 e.2 := one1 res3621
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3589 : Imp [] 3589 7 := imp_okE (e:=(3589,7)) (E:=[]) (Q:=refs3589) (Or.inl rfl) (by decide +kernel) refs3589ok
 def refs3617 : List (Nat × Nat) := [(3621, 6)]
-theorem refs3617ok : ∀ e∈refs3617, Imp [] e.1 e.2 := one1 res3621
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3617 : Imp [] 3617 7 := imp_okE (e:=(3617,7)) (E:=[]) (Q:=refs3617) (Or.inl rfl) (by decide +kernel) refs3617ok
 def refs3620 : List (Nat × Nat) := [(3628, 6)]
-theorem refs3620ok : ∀ e∈refs3620, Imp [] e.1 e.2 := one1 res3628
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3620 : Imp [] 3620 7 := imp_okE (e:=(3620,7)) (E:=[]) (Q:=refs3620) (Or.inl rfl) (by decide +kernel) refs3620ok
-def refs201 : List (Nat × Nat) := [(1225, 7), (2249, 7)]
-theorem refs201ok : ∀ e∈refs201, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs201,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1225
-  · exact res2249
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res201 : Imp [] 201 8 := imp_okE (e:=(201,8)) (E:=[]) (Q:=refs201) (Or.inl rfl) (by decide +kernel) refs201ok
-def refs209 : List (Nat × Nat) := [(1233, 7), (2257, 7)]
-theorem refs209ok : ∀ e∈refs209, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs209,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1233
-  · exact res2257
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res209 : Imp [] 209 8 := imp_okE (e:=(209,8)) (E:=[]) (Q:=refs209) (Or.inl rfl) (by decide +kernel) refs209ok
-def refs216 : List (Nat × Nat) := [(1240, 7), (2264, 7)]
-theorem refs216ok : ∀ e∈refs216, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs216,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1240
-  · exact res2264
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res216 : Imp [] 216 8 := imp_okE (e:=(216,8)) (E:=[]) (Q:=refs216) (Or.inl rfl) (by decide +kernel) refs216ok
+def refs201 : List (Nat × Nat) := [(1225, 7)]
+def refs209 : List (Nat × Nat) := [(1233, 7)]
 def refs263 : List (Nat × Nat) := [(2375, 6), (2439, 6), (1287, 7)]
-theorem refs263ok : ∀ e∈refs263, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs263,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2375
-  · exact res2439
-  · exact res1287
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res263 : Imp [] 263 8 := imp_okE (e:=(263,8)) (E:=[]) (Q:=refs263) (Or.inl rfl) (by decide +kernel) refs263ok
 def refs278 : List (Nat × Nat) := [(2390, 6)]
-theorem refs278ok : ∀ e∈refs278, Imp [] e.1 e.2 := one1 res2390
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res278 : Imp [] 278 7 := imp_okE (e:=(278,7)) (E:=[]) (Q:=refs278) (Or.inl rfl) (by decide +kernel) refs278ok
 def refs284 : List (Nat × Nat) := [(348, 7), (412, 7)]
-theorem refs284ok : ∀ e∈refs284, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs284,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res348
-  · exact res412
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res284 : Imp [] 284 8 := imp_okE (e:=(284,8)) (E:=[]) (Q:=refs284) (Or.inl rfl) (by decide +kernel) refs284ok
+def refs291 : List (Nat × Nat) := []
 def refs293 : List (Nat × Nat) := [(357, 7), (421, 7), (805, 7), (1317, 7), (2341, 8)]
-theorem refs293ok : ∀ e∈refs293, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs293,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl
-  · exact res357
-  · exact res421
-  · exact res805
-  · exact res1317
-  · exact res2341
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res293 : Imp [] 293 9 := imp_okE (e:=(293,9)) (E:=[]) (Q:=refs293) (Or.inl rfl) (by decide +kernel) refs293ok
 def refs300 : List (Nat × Nat) := [(812, 7), (2348, 7)]
-theorem refs300ok : ∀ e∈refs300, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs300,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res812
-  · exact res2348
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res300 : Imp [] 300 8 := imp_okE (e:=(300,8)) (E:=[]) (Q:=refs300) (Or.inl rfl) (by decide +kernel) refs300ok
 def refs323 : List (Nat × Nat) := [(2375, 6)]
-theorem refs323ok : ∀ e∈refs323, Imp [] e.1 e.2 := one1 res2375
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res323 : Imp [] 323 7 := imp_okE (e:=(323,7)) (E:=[]) (Q:=refs323) (Or.inl rfl) (by decide +kernel) refs323ok
-def refs325 : List (Nat × Nat) := [(469, 6), (1351, 6), (333, 7), (357, 7), (453, 7), (1349, 7), (2373, 8)]
-theorem refs325ok : ∀ e∈refs325, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs325,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res469
-  · exact res1351
-  · exact res333
-  · exact res357
-  · exact res453
-  · exact res1349
-  · exact res2373
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res325 : Imp [] 325 9 := imp_okE (e:=(325,9)) (E:=[]) (Q:=refs325) (Or.inl rfl) (by decide +kernel) refs325ok
+def refs325 : List (Nat × Nat) := [(469, 6), (1351, 6), (333, 7), (357, 7), (1349, 7), (2373, 8)]
 def refs332 : List (Nat × Nat) := [(460, 7), (2380, 7)]
-theorem refs332ok : ∀ e∈refs332, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs332,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res460
-  · exact res2380
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res332 : Imp [] 332 8 := imp_okE (e:=(332,8)) (E:=[]) (Q:=refs332) (Or.inl rfl) (by decide +kernel) refs332ok
-def refs338 : List (Nat × Nat) := [(2390, 6)]
-theorem refs338ok : ∀ e∈refs338, Imp [] e.1 e.2 := one1 res2390
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res338 : Imp [] 338 7 := imp_okE (e:=(338,7)) (E:=[]) (Q:=refs338) (Or.inl rfl) (by decide +kernel) refs338ok
 def refs340 : List (Nat × Nat) := [(469, 6), (1366, 6), (348, 7), (372, 7), (468, 7), (1364, 7), (2388, 8)]
-theorem refs340ok : ∀ e∈refs340, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs340,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res469
-  · exact res1366
-  · exact res348
-  · exact res372
-  · exact res468
-  · exact res1364
-  · exact res2388
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res340 : Imp [] 340 9 := imp_okE (e:=(340,9)) (E:=[]) (Q:=refs340) (Or.inl rfl) (by decide +kernel) refs340ok
-def refs353 : List (Nat × Nat) := [(481, 6), (357, 7), (2401, 7)]
-theorem refs353ok : ∀ e∈refs353, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs353,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res481
-  · exact res357
-  · exact res2401
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res353 : Imp [] 353 8 := imp_okE (e:=(353,8)) (E:=[]) (Q:=refs353) (Or.inl rfl) (by decide +kernel) refs353ok
-def refs368 : List (Nat × Nat) := [(496, 6), (372, 7), (2416, 7)]
-theorem refs368ok : ∀ e∈refs368, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs368,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res496
-  · exact res372
-  · exact res2416
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res368 : Imp [] 368 8 := imp_okE (e:=(368,8)) (E:=[]) (Q:=refs368) (Or.inl rfl) (by decide +kernel) refs368ok
-def refs389 : List (Nat × Nat) := [(461, 6), (1415, 6), (1421, 6), (2439, 6), (405, 7), (421, 7), (453, 7), (2437, 7)]
-theorem refs389ok : ∀ e∈refs389, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs389,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res461
-  · exact res1415
-  · exact res1421
-  · exact res2439
-  · exact res405
-  · exact res421
-  · exact res453
-  · exact res2437
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res389 : Imp [] 389 9 := imp_okE (e:=(389,9)) (E:=[]) (Q:=refs389) (Or.inl rfl) (by decide +kernel) refs389ok
-def refs394 : List (Nat × Nat) := [(2446, 6)]
-theorem refs394ok : ∀ e∈refs394, Imp [] e.1 e.2 := one1 res2446
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res394 : Imp [] 394 7 := imp_okE (e:=(394,7)) (E:=[]) (Q:=refs394) (Or.inl rfl) (by decide +kernel) refs394ok
+def refs353 : List (Nat × Nat) := [(357, 7), (2401, 7)]
 def refs396 : List (Nat × Nat) := [(461, 6), (1421, 6), (1422, 6), (2446, 6), (412, 7), (428, 7), (460, 7), (2444, 7)]
-theorem refs396ok : ∀ e∈refs396, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs396,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res461
-  · exact res1421
-  · exact res1422
-  · exact res2446
-  · exact res412
-  · exact res428
-  · exact res460
-  · exact res2444
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res396 : Imp [] 396 9 := imp_okE (e:=(396,9)) (E:=[]) (Q:=refs396) (Or.inl rfl) (by decide +kernel) refs396ok
 def refs404 : List (Nat × Nat) := [(412, 7), (468, 7)]
-theorem refs404ok : ∀ e∈refs404, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs404,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res412
-  · exact res468
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res404 : Imp [] 404 8 := imp_okE (e:=(404,8)) (E:=[]) (Q:=refs404) (Or.inl rfl) (by decide +kernel) refs404ok
 def refs417 : List (Nat × Nat) := [(1441, 6), (2469, 6), (421, 7)]
-theorem refs417ok : ∀ e∈refs417, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs417,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1441
-  · exact res2469
-  · exact res421
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res417 : Imp [] 417 8 := imp_okE (e:=(417,8)) (E:=[]) (Q:=refs417) (Or.inl rfl) (by decide +kernel) refs417ok
-def refs424 : List (Nat × Nat) := [(488, 6), (1448, 6), (428, 7)]
-theorem refs424ok : ∀ e∈refs424, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs424,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res488
-  · exact res1448
-  · exact res428
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res424 : Imp [] 424 8 := imp_okE (e:=(424,8)) (E:=[]) (Q:=refs424) (Or.inl rfl) (by decide +kernel) refs424ok
+def refs780 : List (Nat × Nat) := [(844, 6), (1804, 6), (812, 7)]
 def refs801 : List (Nat × Nat) := [(1825, 6), (805, 7), (2849, 7)]
-theorem refs801ok : ∀ e∈refs801, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs801,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1825
-  · exact res805
-  · exact res2849
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res801 : Imp [] 801 8 := imp_okE (e:=(801,8)) (E:=[]) (Q:=refs801) (Or.inl rfl) (by decide +kernel) refs801ok
-def refs802 : List (Nat × Nat) := [(1826, 6)]
-theorem refs802ok : ∀ e∈refs802, Imp [] e.1 e.2 := one1 res1826
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res802 : Imp [] 802 6 := imp_okE (e:=(802,6)) (E:=[]) (Q:=refs802) (Or.inl rfl) (by decide +kernel) refs802ok
-def refs804 : List (Nat × Nat) := [(805, 7), (812, 7)]
-theorem refs804ok : ∀ e∈refs804, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs804,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res805
-  · exact res812
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res804 : Imp [] 804 8 := imp_okE (e:=(804,8)) (E:=[]) (Q:=refs804) (Or.inl rfl) (by decide +kernel) refs804ok
 def refs1061 : List (Nat × Nat) := [(1125, 7), (1189, 7), (1317, 7), (1573, 7), (3109, 8)]
-theorem refs1061ok : ∀ e∈refs1061, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1061,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl
-  · exact res1125
-  · exact res1189
-  · exact res1317
-  · exact res1573
-  · exact res3109
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1061 : Imp [] 1061 9 := imp_okE (e:=(1061,9)) (E:=[]) (Q:=refs1061) (Or.inl rfl) (by decide +kernel) refs1061ok
 def refs1091 : List (Nat × Nat) := [(1219, 6), (3139, 6), (1095, 7)]
-theorem refs1091ok : ∀ e∈refs1091, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1091,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1219
-  · exact res3139
-  · exact res1095
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1091 : Imp [] 1091 8 := imp_okE (e:=(1091,8)) (E:=[]) (Q:=refs1091) (Or.inl rfl) (by decide +kernel) refs1091ok
 def refs1093 : List (Nat × Nat) := [(1229, 6), (1237, 6), (3157, 6), (1095, 7), (1101, 7), (1125, 7), (1349, 7), (1605, 7), (3141, 7)]
-theorem refs1093ok : ∀ e∈refs1093, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1093,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1229
-  · exact res1237
-  · exact res3157
-  · exact res1095
-  · exact res1101
-  · exact res1125
-  · exact res1349
-  · exact res1605
-  · exact res3141
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1093 : Imp [] 1093 9 := imp_okE (e:=(1093,9)) (E:=[]) (Q:=refs1093) (Or.inl rfl) (by decide +kernel) refs1093ok
-def refs1097 : List (Nat × Nat) := [(1609, 7), (3145, 7)]
-theorem refs1097ok : ∀ e∈refs1097, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1097,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1609
-  · exact res3145
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1097 : Imp [] 1097 8 := imp_okE (e:=(1097,8)) (E:=[]) (Q:=refs1097) (Or.inl rfl) (by decide +kernel) refs1097ok
-def refs1106 : List (Nat × Nat) := [(1234, 6), (3154, 6), (1110, 7)]
-theorem refs1106ok : ∀ e∈refs1106, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1106,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1234
-  · exact res3154
-  · exact res1110
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1106 : Imp [] 1106 8 := imp_okE (e:=(1106,8)) (E:=[]) (Q:=refs1106) (Or.inl rfl) (by decide +kernel) refs1106ok
+def refs1097 : List (Nat × Nat) := [(1609, 7)]
 def refs1108 : List (Nat × Nat) := [(1237, 6), (1244, 6), (3157, 6), (1110, 7), (1116, 7), (1140, 7), (1364, 7), (1620, 7), (3156, 7)]
-theorem refs1108ok : ∀ e∈refs1108, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1108,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1237
-  · exact res1244
-  · exact res3157
-  · exact res1110
-  · exact res1116
-  · exact res1140
-  · exact res1364
-  · exact res1620
-  · exact res3156
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1108 : Imp [] 1108 9 := imp_okE (e:=(1108,9)) (E:=[]) (Q:=refs1108) (Or.inl rfl) (by decide +kernel) refs1108ok
-def refs1112 : List (Nat × Nat) := [(1624, 7), (3160, 7)]
-theorem refs1112ok : ∀ e∈refs1112, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1112,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1624
-  · exact res3160
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1112 : Imp [] 1112 8 := imp_okE (e:=(1112,8)) (E:=[]) (Q:=refs1112) (Or.inl rfl) (by decide +kernel) refs1112ok
-def refs1121 : List (Nat × Nat) := [(1249, 6), (1125, 7), (3169, 7)]
-theorem refs1121ok : ∀ e∈refs1121, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1121,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1249
-  · exact res1125
-  · exact res3169
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1121 : Imp [] 1121 8 := imp_okE (e:=(1121,8)) (E:=[]) (Q:=refs1121) (Or.inl rfl) (by decide +kernel) refs1121ok
-def refs1136 : List (Nat × Nat) := [(1264, 6), (1140, 7), (3184, 7)]
-theorem refs1136ok : ∀ e∈refs1136, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1136,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1264
-  · exact res1140
-  · exact res3184
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1136 : Imp [] 1136 8 := imp_okE (e:=(1136,8)) (E:=[]) (Q:=refs1136) (Or.inl rfl) (by decide +kernel) refs1136ok
+def refs1121 : List (Nat × Nat) := [(1125, 7), (3169, 7)]
 def refs1155 : List (Nat × Nat) := [(1219, 6), (3203, 6), (1159, 7)]
-theorem refs1155ok : ∀ e∈refs1155, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1155,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1219
-  · exact res3203
-  · exact res1159
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1155 : Imp [] 1155 8 := imp_okE (e:=(1155,8)) (E:=[]) (Q:=refs1155) (Or.inl rfl) (by decide +kernel) refs1155ok
 def refs1157 : List (Nat × Nat) := [(1237, 6), (3213, 6), (1159, 7), (1165, 7), (1173, 7), (1189, 7), (1413, 7), (3205, 7)]
-theorem refs1157ok : ∀ e∈refs1157, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1157,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1237
-  · exact res3213
-  · exact res1159
-  · exact res1165
-  · exact res1173
-  · exact res1189
-  · exact res1413
-  · exact res3205
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1157 : Imp [] 1157 9 := imp_okE (e:=(1157,9)) (E:=[]) (Q:=refs1157) (Or.inl rfl) (by decide +kernel) refs1157ok
 def refs1161 : List (Nat × Nat) := [(1417, 7), (3209, 7)]
-theorem refs1161ok : ∀ e∈refs1161, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1161,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1417
-  · exact res3209
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1161 : Imp [] 1161 8 := imp_okE (e:=(1161,8)) (E:=[]) (Q:=refs1161) (Or.inl rfl) (by decide +kernel) refs1161ok
-def refs1162 : List (Nat × Nat) := [(1226, 6), (3210, 6), (1166, 7)]
-theorem refs1162ok : ∀ e∈refs1162, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1162,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1226
-  · exact res3210
-  · exact res1166
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1162 : Imp [] 1162 8 := imp_okE (e:=(1162,8)) (E:=[]) (Q:=refs1162) (Or.inl rfl) (by decide +kernel) refs1162ok
 def refs1164 : List (Nat × Nat) := [(1244, 6), (3213, 6), (1165, 7), (1166, 7), (1180, 7), (1196, 7), (1420, 7), (3212, 7)]
-theorem refs1164ok : ∀ e∈refs1164, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1164,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1244
-  · exact res3213
-  · exact res1165
-  · exact res1166
-  · exact res1180
-  · exact res1196
-  · exact res1420
-  · exact res3212
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1164 : Imp [] 1164 9 := imp_okE (e:=(1164,9)) (E:=[]) (Q:=refs1164) (Or.inl rfl) (by decide +kernel) refs1164ok
 def refs1185 : List (Nat × Nat) := [(1441, 6), (3237, 6), (1189, 7)]
-theorem refs1185ok : ∀ e∈refs1185, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1185,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1441
-  · exact res3237
-  · exact res1189
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1185 : Imp [] 1185 8 := imp_okE (e:=(1185,8)) (E:=[]) (Q:=refs1185) (Or.inl rfl) (by decide +kernel) refs1185ok
-def refs1192 : List (Nat × Nat) := [(1256, 6), (1448, 6), (1196, 7)]
-theorem refs1192ok : ∀ e∈refs1192, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1192,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1256
-  · exact res1448
-  · exact res1196
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1192 : Imp [] 1192 8 := imp_okE (e:=(1192,8)) (E:=[]) (Q:=refs1192) (Or.inl rfl) (by decide +kernel) refs1192ok
 def refs1286 : List (Nat × Nat) := [(1422, 6), (1287, 7)]
-theorem refs1286ok : ∀ e∈refs1286, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1286,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1422
-  · exact res1287
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1286 : Imp [] 1286 8 := imp_okE (e:=(1286,8)) (E:=[]) (Q:=refs1286) (Or.inl rfl) (by decide +kernel) refs1286ok
 def refs1300 : List (Nat × Nat) := [(1301, 6), (1308, 6), (1364, 7)]
-theorem refs1300ok : ∀ e∈refs1300, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1300,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1301
-  · exact res1308
-  · exact res1364
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1300 : Imp [] 1300 8 := imp_okE (e:=(1300,8)) (E:=[]) (Q:=refs1300) (Or.inl rfl) (by decide +kernel) refs1300ok
 def refs1313 : List (Nat × Nat) := [(1441, 6), (1825, 6), (1317, 7)]
-theorem refs1313ok : ∀ e∈refs1313, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1313,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1441
-  · exact res1825
-  · exact res1317
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1313 : Imp [] 1313 8 := imp_okE (e:=(1313,8)) (E:=[]) (Q:=refs1313) (Or.inl rfl) (by decide +kernel) refs1313ok
 def refs1409 : List (Nat × Nat) := [(1417, 7)]
-theorem refs1409ok : ∀ e∈refs1409, Imp [] e.1 e.2 := one1 res1417
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1409 : Imp [] 1409 8 := imp_okE (e:=(1409,8)) (E:=[]) (Q:=refs1409) (Or.inl rfl) (by decide +kernel) refs1409ok
-def refs1416 : List (Nat × Nat) := [(1417, 7)]
-theorem refs1416ok : ∀ e∈refs1416, Imp [] e.1 e.2 := one1 res1417
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1416 : Imp [] 1416 8 := imp_okE (e:=(1416,8)) (E:=[]) (Q:=refs1416) (Or.inl rfl) (by decide +kernel) refs1416ok
 def refs1548 : List (Nat × Nat) := [(1580, 7)]
-theorem refs1548ok : ∀ e∈refs1548, Imp [] e.1 e.2 := one1 res1580
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1548 : Imp [] 1548 8 := imp_okE (e:=(1548,8)) (E:=[]) (Q:=refs1548) (Or.inl rfl) (by decide +kernel) refs1548ok
 def refs1556 : List (Nat × Nat) := [(1557, 6), (1564, 7), (1620, 7)]
-theorem refs1556ok : ∀ e∈refs1556, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1556,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1557
-  · exact res1564
-  · exact res1620
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1556 : Imp [] 1556 8 := imp_okE (e:=(1556,8)) (E:=[]) (Q:=refs1556) (Or.inl rfl) (by decide +kernel) refs1556ok
 def refs1569 : List (Nat × Nat) := [(1825, 6), (1573, 7), (3617, 7)]
-theorem refs1569ok : ∀ e∈refs1569, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1569,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1825
-  · exact res1573
-  · exact res3617
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1569 : Imp [] 1569 8 := imp_okE (e:=(1569,8)) (E:=[]) (Q:=refs1569) (Or.inl rfl) (by decide +kernel) refs1569ok
 def refs1572 : List (Nat × Nat) := [(1573, 7), (1580, 7)]
-theorem refs1572ok : ∀ e∈refs1572, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1572,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1573
-  · exact res1580
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1572 : Imp [] 1572 8 := imp_okE (e:=(1572,8)) (E:=[]) (Q:=refs1572) (Or.inl rfl) (by decide +kernel) refs1572ok
-def refs1576 : List (Nat × Nat) := [(1640, 6), (1832, 6), (1580, 7)]
-theorem refs1576ok : ∀ e∈refs1576, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1576,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1640
-  · exact res1832
-  · exact res1580
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1576 : Imp [] 1576 8 := imp_okE (e:=(1576,8)) (E:=[]) (Q:=refs1576) (Or.inl rfl) (by decide +kernel) refs1576ok
 def refs1601 : List (Nat × Nat) := [(1605, 7), (1609, 7)]
-theorem refs1601ok : ∀ e∈refs1601, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1601,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1605
-  · exact res1609
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1601 : Imp [] 1601 8 := imp_okE (e:=(1601,8)) (E:=[]) (Q:=refs1601) (Or.inl rfl) (by decide +kernel) refs1601ok
-def refs1616 : List (Nat × Nat) := [(1620, 7), (1624, 7)]
-theorem refs1616ok : ∀ e∈refs1616, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1616,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1620
-  · exact res1624
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1616 : Imp [] 1616 8 := imp_okE (e:=(1616,8)) (E:=[]) (Q:=refs1616) (Or.inl rfl) (by decide +kernel) refs1616ok
 def refs2115 : List (Nat × Nat) := [(2243, 6), (3139, 6), (2119, 7)]
-theorem refs2115ok : ∀ e∈refs2115, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2115,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2243
-  · exact res3139
-  · exact res2119
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2115 : Imp [] 2115 8 := imp_okE (e:=(2115,8)) (E:=[]) (Q:=refs2115) (Or.inl rfl) (by decide +kernel) refs2115ok
-def refs2117 : List (Nat × Nat) := [(2149, 7), (2245, 7), (2629, 7), (3141, 7), (2373, 8)]
-theorem refs2117ok : ∀ e∈refs2117, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2117,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl
-  · exact res2149
-  · exact res2245
-  · exact res2629
-  · exact res3141
-  · exact res2373
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2117 : Imp [] 2117 9 := imp_okE (e:=(2117,9)) (E:=[]) (Q:=refs2117) (Or.inl rfl) (by decide +kernel) refs2117ok
-def refs2130 : List (Nat × Nat) := [(2258, 6), (3154, 6), (2134, 7)]
-theorem refs2130ok : ∀ e∈refs2130, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2130,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2258
-  · exact res3154
-  · exact res2134
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2130 : Imp [] 2130 8 := imp_okE (e:=(2130,8)) (E:=[]) (Q:=refs2130) (Or.inl rfl) (by decide +kernel) refs2130ok
-def refs2132 : List (Nat × Nat) := [(2164, 7), (2260, 7), (2644, 7), (3156, 7), (2140, 8), (2388, 8)]
-theorem refs2132ok : ∀ e∈refs2132, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2132,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res2164
-  · exact res2260
-  · exact res2644
-  · exact res3156
-  · exact res2140
-  · exact res2388
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2132 : Imp [] 2132 9 := imp_okE (e:=(2132,9)) (E:=[]) (Q:=refs2132) (Or.inl rfl) (by decide +kernel) refs2132ok
-def refs2145 : List (Nat × Nat) := [(2149, 7), (3169, 7)]
-theorem refs2145ok : ∀ e∈refs2145, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2145,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2149
-  · exact res3169
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2145 : Imp [] 2145 8 := imp_okE (e:=(2145,8)) (E:=[]) (Q:=refs2145) (Or.inl rfl) (by decide +kernel) refs2145ok
+def refs2117 : List (Nat × Nat) := [(2149, 7), (2245, 7), (2629, 7), (3141, 7), (2125, 8), (2373, 8)]
+def refs2132 : List (Nat × Nat) := [(2164, 7), (2260, 7), (2644, 7), (3156, 7), (2388, 8)]
 def refs2179 : List (Nat × Nat) := [(2243, 6), (3203, 6), (2183, 7)]
-theorem refs2179ok : ∀ e∈refs2179, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2179,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2243
-  · exact res3203
-  · exact res2183
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2179 : Imp [] 2179 8 := imp_okE (e:=(2179,8)) (E:=[]) (Q:=refs2179) (Or.inl rfl) (by decide +kernel) refs2179ok
 def refs2181 : List (Nat × Nat) := [(2253, 6), (2469, 6), (3213, 6), (3237, 6), (2183, 7), (2197, 7), (2245, 7), (2437, 7)]
-theorem refs2181ok : ∀ e∈refs2181, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2181,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res2253
-  · exact res2469
-  · exact res3213
-  · exact res3237
-  · exact res2183
-  · exact res2197
-  · exact res2245
-  · exact res2437
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2181 : Imp [] 2181 9 := imp_okE (e:=(2181,9)) (E:=[]) (Q:=refs2181) (Or.inl rfl) (by decide +kernel) refs2181ok
-def refs2186 : List (Nat × Nat) := [(2250, 6), (3210, 6), (2190, 7)]
-theorem refs2186ok : ∀ e∈refs2186, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2186,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2250
-  · exact res3210
-  · exact res2190
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2186 : Imp [] 2186 8 := imp_okE (e:=(2186,8)) (E:=[]) (Q:=refs2186) (Or.inl rfl) (by decide +kernel) refs2186ok
 def refs2188 : List (Nat × Nat) := [(2253, 6), (2476, 6), (3213, 6), (3244, 6), (2190, 7), (2204, 7), (2252, 7), (2444, 7)]
-theorem refs2188ok : ∀ e∈refs2188, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2188,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res2253
-  · exact res2476
-  · exact res3213
-  · exact res3244
-  · exact res2190
-  · exact res2204
-  · exact res2252
-  · exact res2444
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2188 : Imp [] 2188 9 := imp_okE (e:=(2188,9)) (E:=[]) (Q:=refs2188) (Or.inl rfl) (by decide +kernel) refs2188ok
 def refs2309 : List (Nat × Nat) := [(2325, 7), (2437, 7), (2821, 7), (3333, 7), (2341, 8), (2373, 8)]
-theorem refs2309ok : ∀ e∈refs2309, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2309,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res2325
-  · exact res2437
-  · exact res2821
-  · exact res3333
-  · exact res2341
-  · exact res2373
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2309 : Imp [] 2309 9 := imp_okE (e:=(2309,9)) (E:=[]) (Q:=refs2309) (Or.inl rfl) (by decide +kernel) refs2309ok
 def refs2310 : List (Nat × Nat) := [(2446, 6), (2311, 7)]
-theorem refs2310ok : ∀ e∈refs2310, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2310,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2446
-  · exact res2311
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2310 : Imp [] 2310 8 := imp_okE (e:=(2310,8)) (E:=[]) (Q:=refs2310) (Or.inl rfl) (by decide +kernel) refs2310ok
 def refs2316 : List (Nat × Nat) := [(2380, 7), (2444, 7)]
-theorem refs2316ok : ∀ e∈refs2316, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2316,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2380
-  · exact res2444
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2316 : Imp [] 2316 8 := imp_okE (e:=(2316,8)) (E:=[]) (Q:=refs2316) (Or.inl rfl) (by decide +kernel) refs2316ok
 def refs2324 : List (Nat × Nat) := [(2388, 8)]
-theorem refs2324ok : ∀ e∈refs2324, Imp [] e.1 e.2 := one1 res2388
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2324 : Imp [] 2324 8 := imp_okE (e:=(2324,8)) (E:=[]) (Q:=refs2324) (Or.inl rfl) (by decide +kernel) refs2324ok
 def refs2340 : List (Nat × Nat) := [(2420, 6), (2476, 6), (2348, 7), (2356, 7), (2852, 7), (2341, 8)]
-theorem refs2340ok : ∀ e∈refs2340, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2340,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res2420
-  · exact res2476
-  · exact res2348
-  · exact res2356
-  · exact res2852
-  · exact res2341
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2340 : Imp [] 2340 9 := imp_okE (e:=(2340,9)) (E:=[]) (Q:=refs2340) (Or.inl rfl) (by decide +kernel) refs2340ok
-def refs2565 : List (Nat × Nat) := [(2821, 7), (3589, 7)]
-theorem refs2565ok : ∀ e∈refs2565, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2565,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2821
-  · exact res3589
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2565 : Imp [] 2565 8 := imp_okE (e:=(2565,8)) (E:=[]) (Q:=refs2565) (Or.inl rfl) (by decide +kernel) refs2565ok
-def refs2566 : List (Nat × Nat) := [(2822, 6)]
-theorem refs2566ok : ∀ e∈refs2566, Imp [] e.1 e.2 := one1 res2822
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2566 : Imp [] 2566 7 := imp_okE (e:=(2566,7)) (E:=[]) (Q:=refs2566) (Or.inl rfl) (by decide +kernel) refs2566ok
+def refs2563 : List (Nat × Nat) := [(3587, 6)]
 def refs2572 : List (Nat × Nat) := [(2860, 6), (3597, 6)]
-theorem refs2572ok : ∀ e∈refs2572, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2572,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2860
-  · exact res3597
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2572 : Imp [] 2572 8 := imp_okE (e:=(2572,8)) (E:=[]) (Q:=refs2572) (Or.inl rfl) (by decide +kernel) refs2572ok
 def refs2580 : List (Nat × Nat) := [(2581, 6), (2652, 6), (2644, 7)]
-theorem refs2580ok : ∀ e∈refs2580, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2580,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res2581
-  · exact res2652
-  · exact res2644
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2580 : Imp [] 2580 8 := imp_okE (e:=(2580,8)) (E:=[]) (Q:=refs2580) (Or.inl rfl) (by decide +kernel) refs2580ok
-def refs2600 : List (Nat × Nat) := [(3628, 6)]
-theorem refs2600ok : ∀ e∈refs2600, Imp [] e.1 e.2 := one1 res3628
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2600 : Imp [] 2600 7 := imp_okE (e:=(2600,7)) (E:=[]) (Q:=refs2600) (Or.inl rfl) (by decide +kernel) refs2600ok
-def refs2632 : List (Nat × Nat) := [(2652, 6)]
-theorem refs2632ok : ∀ e∈refs2632, Imp [] e.1 e.2 := one1 res2652
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2632 : Imp [] 2632 7 := imp_okE (e:=(2632,7)) (E:=[]) (Q:=refs2632) (Or.inl rfl) (by decide +kernel) refs2632ok
-def refs2818 : List (Nat × Nat) := [(2850, 6)]
-theorem refs2818ok : ∀ e∈refs2818, Imp [] e.1 e.2 := one1 res2850
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2818 : Imp [] 2818 7 := imp_okE (e:=(2818,7)) (E:=[]) (Q:=refs2818) (Or.inl rfl) (by decide +kernel) refs2818ok
 def refs2820 : List (Nat × Nat) := [(2821, 7)]
-theorem refs2820ok : ∀ e∈refs2820, Imp [] e.1 e.2 := one1 res2821
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2820 : Imp [] 2820 8 := imp_okE (e:=(2820,8)) (E:=[]) (Q:=refs2820) (Or.inl rfl) (by decide +kernel) refs2820ok
 def refs3075 : List (Nat × Nat) := [(3587, 6)]
-theorem refs3075ok : ∀ e∈refs3075, Imp [] e.1 e.2 := one1 res3587
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3075 : Imp [] 3075 8 := imp_okE (e:=(3075,8)) (E:=[]) (Q:=refs3075) (Or.inl rfl) (by decide +kernel) refs3075ok
-def refs3077 : List (Nat × Nat) := [(3085, 8), (3109, 8)]
-theorem refs3077ok : ∀ e∈refs3077, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs3077,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res3085
-  · exact res3109
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3077 : Imp [] 3077 9 := imp_okE (e:=(3077,9)) (E:=[]) (Q:=refs3077) (Or.inl rfl) (by decide +kernel) refs3077ok
-def refs3084 : List (Nat × Nat) := [(3164, 6), (3628, 6), (3100, 7), (3116, 7), (3212, 7), (3085, 8)]
-theorem refs3084ok : ∀ e∈refs3084, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs3084,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res3164
-  · exact res3628
-  · exact res3100
-  · exact res3116
-  · exact res3212
-  · exact res3085
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3084 : Imp [] 3084 9 := imp_okE (e:=(3084,9)) (E:=[]) (Q:=refs3084) (Or.inl rfl) (by decide +kernel) refs3084ok
+def refs3077 : List (Nat × Nat) := [(3349, 5), (3605, 5), (3079, 6), (3149, 6), (3173, 6), (3157, 6), (3213, 6), (3237, 6), (3365, 6), (3341, 6), (3621, 6), (3597, 6), (3093, 7), (3109, 8), (3085, 8)]
+def refs3084 : List (Nat × Nat) := [(3164, 6), (3628, 6), (3116, 7), (3212, 7), (3085, 8)]
 def refs3092 : List (Nat × Nat) := [(3124, 7), (3156, 7)]
-theorem refs3092ok : ∀ e∈refs3092, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs3092,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res3124
-  · exact res3156
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3092 : Imp [] 3092 8 := imp_okE (e:=(3092,8)) (E:=[]) (Q:=refs3092) (Or.inl rfl) (by decide +kernel) refs3092ok
 def refs3108 : List (Nat × Nat) := [(3188, 6), (3244, 6), (3116, 7), (3124, 7), (3620, 7), (3109, 8)]
-theorem refs3108ok : ∀ e∈refs3108, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs3108,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res3188
-  · exact res3244
-  · exact res3116
-  · exact res3124
-  · exact res3620
-  · exact res3109
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3108 : Imp [] 3108 9 := imp_okE (e:=(3108,9)) (E:=[]) (Q:=refs3108) (Or.inl rfl) (by decide +kernel) refs3108ok
+def refs3140 : List (Nat × Nat) := [(3684, 5), (3164, 6), (3188, 6), (3141, 7)]
 def refs3201 : List (Nat × Nat) := [(3209, 7)]
-theorem refs3201ok : ∀ e∈refs3201, Imp [] e.1 e.2 := one1 res3209
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3201 : Imp [] 3201 8 := imp_okE (e:=(3201,8)) (E:=[]) (Q:=refs3201) (Or.inl rfl) (by decide +kernel) refs3201ok
-def refs3208 : List (Nat × Nat) := [(3209, 7)]
-theorem refs3208ok : ∀ e∈refs3208, Imp [] e.1 e.2 := one1 res3209
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3208 : Imp [] 3208 8 := imp_okE (e:=(3208,8)) (E:=[]) (Q:=refs3208) (Or.inl rfl) (by decide +kernel) refs3208ok
 def refs3585 : List (Nat × Nat) := [(3617, 7)]
-theorem refs3585ok : ∀ e∈refs3585, Imp [] e.1 e.2 := one1 res3617
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3585 : Imp [] 3585 8 := imp_okE (e:=(3585,8)) (E:=[]) (Q:=refs3585) (Or.inl rfl) (by decide +kernel) refs3585ok
-def refs3592 : List (Nat × Nat) := []
-theorem refs3592ok : ∀ e∈refs3592, Imp [] e.1 e.2 := by
-  simp [refs3592]
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res3592 : Imp [] 3592 7 := imp_okE (e:=(3592,7)) (E:=[]) (Q:=refs3592) (Or.inl rfl) (by decide +kernel) refs3592ok
-def refs84 : List (Nat × Nat) := [(1108, 9), (2132, 9)]
-theorem refs84ok : ∀ e∈refs84, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs84,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1108
-  · exact res2132
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res84 : Imp [] 84 10 := imp_okE (e:=(84,10)) (E:=[]) (Q:=refs84) (Or.inl rfl) (by decide +kernel) refs84ok
+def refs73 : List (Nat × Nat) := [(2125, 8)]
 def refs133 : List (Nat × Nat) := [(1157, 9), (2181, 9)]
-theorem refs133ok : ∀ e∈refs133, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs133,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1157
-  · exact res2181
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res133 : Imp [] 133 10 := imp_okE (e:=(133,10)) (E:=[]) (Q:=refs133) (Or.inl rfl) (by decide +kernel) refs133ok
-def refs140 : List (Nat × Nat) := [(1164, 9), (2188, 9)]
-theorem refs140ok : ∀ e∈refs140, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs140,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1164
-  · exact res2188
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res140 : Imp [] 140 10 := imp_okE (e:=(140,10)) (E:=[]) (Q:=refs140) (Or.inl rfl) (by decide +kernel) refs140ok
-def refs261 : List (Nat × Nat) := [(389, 9), (2309, 9)]
-theorem refs261ok : ∀ e∈refs261, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs261,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res389
-  · exact res2309
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res261 : Imp [] 261 10 := imp_okE (e:=(261,10)) (E:=[]) (Q:=refs261) (Or.inl rfl) (by decide +kernel) refs261ok
 def refs262 : List (Nat × Nat) := [(398, 6), (2822, 6), (278, 7), (263, 8), (1286, 8), (2310, 8)]
-theorem refs262ok : ∀ e∈refs262, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs262,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res398
-  · exact res2822
-  · exact res278
-  · exact res263
-  · exact res1286
-  · exact res2310
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res262 : Imp [] 262 9 := imp_okE (e:=(262,9)) (E:=[]) (Q:=refs262) (Or.inl rfl) (by decide +kernel) refs262ok
-def refs268 : List (Nat × Nat) := [(1293, 7), (284, 8), (300, 8), (332, 8), (2316, 8), (396, 9)]
-theorem refs268ok : ∀ e∈refs268, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs268,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1293
-  · exact res284
-  · exact res300
-  · exact res332
-  · exact res2316
-  · exact res396
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res268 : Imp [] 268 10 := imp_okE (e:=(268,10)) (E:=[]) (Q:=refs268) (Or.inl rfl) (by decide +kernel) refs268ok
+def refs268 : List (Nat × Nat) := [(1293, 7), (284, 8), (300, 8), (332, 8), (780, 8), (2316, 8), (396, 9)]
 def refs276 : List (Nat × Nat) := [(2325, 7), (2356, 7), (284, 8), (404, 8), (1300, 8), (340, 9)]
-theorem refs276ok : ∀ e∈refs276, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs276,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res2325
-  · exact res2356
-  · exact res284
-  · exact res404
-  · exact res1300
-  · exact res340
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res276 : Imp [] 276 10 := imp_okE (e:=(276,10)) (E:=[]) (Q:=refs276) (Or.inl rfl) (by decide +kernel) refs276ok
 def refs289 : List (Nat × Nat) := [(353, 8), (417, 8), (801, 8), (1313, 8), (2341, 8), (293, 9)]
-theorem refs289ok : ∀ e∈refs289, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs289,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res353
-  · exact res417
-  · exact res801
-  · exact res1313
-  · exact res2341
-  · exact res293
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res289 : Imp [] 289 10 := imp_okE (e:=(289,10)) (E:=[]) (Q:=refs289) (Or.inl rfl) (by decide +kernel) refs289ok
-def refs292 : List (Nat × Nat) := [(372, 7), (428, 7), (1317, 7), (804, 8), (293, 9), (2340, 9)]
-theorem refs292ok : ∀ e∈refs292, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs292,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res372
-  · exact res428
-  · exact res1317
-  · exact res804
-  · exact res293
-  · exact res2340
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res292 : Imp [] 292 10 := imp_okE (e:=(292,10)) (E:=[]) (Q:=refs292) (Or.inl rfl) (by decide +kernel) refs292ok
 def refs321 : List (Nat × Nat) := [(323, 7), (457, 7), (465, 7), (1349, 7), (2385, 7), (2401, 7), (353, 8), (325, 9)]
-theorem refs321ok : ∀ e∈refs321, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs321,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res323
-  · exact res457
-  · exact res465
-  · exact res1349
-  · exact res2385
-  · exact res2401
-  · exact res353
-  · exact res325
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res321 : Imp [] 321 10 := imp_okE (e:=(321,10)) (E:=[]) (Q:=refs321) (Or.inl rfl) (by decide +kernel) refs321ok
-def refs336 : List (Nat × Nat) := [(338, 7), (465, 7), (472, 7), (1364, 7), (2385, 7), (2416, 7), (368, 8), (340, 9)]
-theorem refs336ok : ∀ e∈refs336, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs336,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res338
-  · exact res465
-  · exact res472
-  · exact res1364
-  · exact res2385
-  · exact res2416
-  · exact res368
-  · exact res340
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res336 : Imp [] 336 10 := imp_okE (e:=(336,10)) (E:=[]) (Q:=refs336) (Or.inl rfl) (by decide +kernel) refs336ok
+def refs324 : List (Nat × Nat) := [(844, 6), (372, 7), (460, 7), (1364, 7), (2380, 7), (325, 9), (340, 9)]
+def refs524 : List (Nat × Nat) := [(1548, 8), (2572, 8)]
 def refs532 : List (Nat × Nat) := [(1556, 8), (2580, 8)]
-theorem refs532ok : ∀ e∈refs532, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs532,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1556
-  · exact res2580
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res532 : Imp [] 532 9 := imp_okE (e:=(532,9)) (E:=[]) (Q:=refs532) (Or.inl rfl) (by decide +kernel) refs532ok
-def refs1029 : List (Nat × Nat) := [(1157, 9), (3077, 9)]
-theorem refs1029ok : ∀ e∈refs1029, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1029,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1157
-  · exact res3077
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1029 : Imp [] 1029 10 := imp_okE (e:=(1029,10)) (E:=[]) (Q:=refs1029) (Or.inl rfl) (by decide +kernel) refs1029ok
-def refs1033 : List (Nat × Nat) := [(3085, 8)]
-theorem refs1033ok : ∀ e∈refs1033, Imp [] e.1 e.2 := one1 res3085
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1033 : Imp [] 1033 9 := imp_okE (e:=(1033,9)) (E:=[]) (Q:=refs1033) (Or.inl rfl) (by decide +kernel) refs1033ok
+def refs1027 : List (Nat × Nat) := [(1155, 8), (3075, 8)]
+def refs1029 : List (Nat × Nat) := [(1557, 6), (1349, 7), (1125, 7), (1605, 7), (1413, 7), (1159, 7), (1165, 7), (1173, 7), (1189, 7), (1317, 7), (1287, 7), (1293, 7), (1573, 7), (1549, 7), (1093, 9), (1157, 9), (1061, 9), (3077, 10)]
 def refs1036 : List (Nat × Nat) := [(1164, 9), (3084, 9)]
-theorem refs1036ok : ∀ e∈refs1036, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1036,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1164
-  · exact res3084
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1036 : Imp [] 1036 10 := imp_okE (e:=(1036,10)) (E:=[]) (Q:=refs1036) (Or.inl rfl) (by decide +kernel) refs1036ok
 def refs1044 : List (Nat × Nat) := [(1173, 7), (1180, 7), (3124, 7), (1300, 8), (1556, 8), (3092, 8), (1108, 9)]
-theorem refs1044ok : ∀ e∈refs1044, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1044,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1173
-  · exact res1180
-  · exact res3124
-  · exact res1300
-  · exact res1556
-  · exact res3092
-  · exact res1108
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1044 : Imp [] 1044 10 := imp_okE (e:=(1044,10)) (E:=[]) (Q:=refs1044) (Or.inl rfl) (by decide +kernel) refs1044ok
 def refs1057 : List (Nat × Nat) := [(1121, 8), (1185, 8), (1313, 8), (1569, 8), (3109, 8), (1061, 9)]
-theorem refs1057ok : ∀ e∈refs1057, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1057,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1121
-  · exact res1185
-  · exact res1313
-  · exact res1569
-  · exact res3109
-  · exact res1061
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1057 : Imp [] 1057 10 := imp_okE (e:=(1057,10)) (E:=[]) (Q:=refs1057) (Or.inl rfl) (by decide +kernel) refs1057ok
 def refs1060 : List (Nat × Nat) := [(1140, 7), (1196, 7), (1317, 7), (1572, 8), (1061, 9), (3108, 9)]
-theorem refs1060ok : ∀ e∈refs1060, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1060,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1140
-  · exact res1196
-  · exact res1317
-  · exact res1572
-  · exact res1061
-  · exact res3108
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1060 : Imp [] 1060 10 := imp_okE (e:=(1060,10)) (E:=[]) (Q:=refs1060) (Or.inl rfl) (by decide +kernel) refs1060ok
-def refs1064 : List (Nat × Nat) := [(3116, 7), (1192, 8), (1576, 8)]
-theorem refs1064ok : ∀ e∈refs1064, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1064,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res3116
-  · exact res1192
-  · exact res1576
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1064 : Imp [] 1064 9 := imp_okE (e:=(1064,9)) (E:=[]) (Q:=refs1064) (Or.inl rfl) (by decide +kernel) refs1064ok
 def refs1089 : List (Nat × Nat) := [(1233, 7), (3153, 7), (3169, 7), (1091, 8), (1097, 8), (1121, 8), (1601, 8), (1093, 9)]
-theorem refs1089ok : ∀ e∈refs1089, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1089,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1233
-  · exact res3153
-  · exact res3169
-  · exact res1091
-  · exact res1097
-  · exact res1121
-  · exact res1601
-  · exact res1093
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1089 : Imp [] 1089 10 := imp_okE (e:=(1089,10)) (E:=[]) (Q:=refs1089) (Or.inl rfl) (by decide +kernel) refs1089ok
-def refs1104 : List (Nat × Nat) := [(1233, 7), (3153, 7), (3184, 7), (1106, 8), (1112, 8), (1136, 8), (1616, 8), (1108, 9)]
-theorem refs1104ok : ∀ e∈refs1104, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1104,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1233
-  · exact res3153
-  · exact res3184
-  · exact res1106
-  · exact res1112
-  · exact res1136
-  · exact res1616
-  · exact res1108
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1104 : Imp [] 1104 10 := imp_okE (e:=(1104,10)) (E:=[]) (Q:=refs1104) (Or.inl rfl) (by decide +kernel) refs1104ok
 def refs1153 : List (Nat × Nat) := [(1233, 7), (1155, 8), (1161, 8), (1185, 8), (1409, 8), (3201, 8), (1157, 9)]
-theorem refs1153ok : ∀ e∈refs1153, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1153,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1233
-  · exact res1155
-  · exact res1161
-  · exact res1185
-  · exact res1409
-  · exact res3201
-  · exact res1157
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1153 : Imp [] 1153 10 := imp_okE (e:=(1153,10)) (E:=[]) (Q:=refs1153) (Or.inl rfl) (by decide +kernel) refs1153ok
-def refs1160 : List (Nat × Nat) := [(1240, 7), (1161, 8), (1162, 8), (1192, 8), (1416, 8), (3208, 8), (1164, 9)]
-theorem refs1160ok : ∀ e∈refs1160, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1160,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1240
-  · exact res1161
-  · exact res1162
-  · exact res1192
-  · exact res1416
-  · exact res3208
-  · exact res1164
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1160 : Imp [] 1160 10 := imp_okE (e:=(1160,10)) (E:=[]) (Q:=refs1160) (Or.inl rfl) (by decide +kernel) refs1160ok
+def refs1281 : List (Nat × Nat) := [(1313, 8), (1409, 8)]
 def refs1537 : List (Nat × Nat) := [(1601, 8), (3585, 8)]
-theorem refs1537ok : ∀ e∈refs1537, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1537,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1601
-  · exact res3585
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1537 : Imp [] 1537 9 := imp_okE (e:=(1537,9)) (E:=[]) (Q:=refs1537) (Or.inl rfl) (by decide +kernel) refs1537ok
-def refs1540 : List (Nat × Nat) := [(1556, 8), (1572, 8)]
-theorem refs1540ok : ∀ e∈refs1540, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1540,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1556
-  · exact res1572
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1540 : Imp [] 1540 9 := imp_okE (e:=(1540,9)) (E:=[]) (Q:=refs1540) (Or.inl rfl) (by decide +kernel) refs1540ok
-def refs1544 : List (Nat × Nat) := [(1548, 8), (1576, 8)]
-theorem refs1544ok : ∀ e∈refs1544, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1544,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1548
-  · exact res1576
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1544 : Imp [] 1544 9 := imp_okE (e:=(1544,9)) (E:=[]) (Q:=refs1544) (Or.inl rfl) (by decide +kernel) refs1544ok
-def refs1552 : List (Nat × Nat) := [(1624, 7), (1556, 8)]
-theorem refs1552ok : ∀ e∈refs1552, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1552,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1624
-  · exact res1556
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1552 : Imp [] 1552 9 := imp_okE (e:=(1552,9)) (E:=[]) (Q:=refs1552) (Or.inl rfl) (by decide +kernel) refs1552ok
-def refs1568 : List (Nat × Nat) := [(1572, 8), (1576, 8)]
-theorem refs1568ok : ∀ e∈refs1568, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1568,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1572
-  · exact res1576
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res1568 : Imp [] 1568 9 := imp_okE (e:=(1568,9)) (E:=[]) (Q:=refs1568) (Or.inl rfl) (by decide +kernel) refs1568ok
+def refs2053 : List (Nat × Nat) := [(2119, 7), (2149, 7), (2629, 7), (2311, 7), (2317, 7), (2325, 7), (2821, 7), (2125, 8), (2341, 8), (2117, 9), (2181, 9), (2309, 9), (3077, 10)]
 def refs2054 : List (Nat × Nat) := [(2190, 7), (2310, 8)]
-theorem refs2054ok : ∀ e∈refs2054, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2054,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2190
-  · exact res2310
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2054 : Imp [] 2054 9 := imp_okE (e:=(2054,9)) (E:=[]) (Q:=refs2054) (Or.inl rfl) (by decide +kernel) refs2054ok
-def refs2081 : List (Nat × Nat) := [(2145, 8), (3109, 8)]
-theorem refs2081ok : ∀ e∈refs2081, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2081,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2145
-  · exact res3109
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2081 : Imp [] 2081 9 := imp_okE (e:=(2081,9)) (E:=[]) (Q:=refs2081) (Or.inl rfl) (by decide +kernel) refs2081ok
-def refs2306 : List (Nat × Nat) := [(2446, 6), (2818, 7), (2311, 7), (2310, 8)]
-theorem refs2306ok : ∀ e∈refs2306, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2306,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res2446
-  · exact res2818
-  · exact res2311
-  · exact res2310
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2306 : Imp [] 2306 9 := imp_okE (e:=(2306,9)) (E:=[]) (Q:=refs2306) (Or.inl rfl) (by decide +kernel) refs2306ok
+def refs2116 : List (Nat × Nat) := [(2134, 7), (2164, 7), (2252, 7), (2380, 7), (2644, 7), (3140, 8), (2117, 9), (2132, 9)]
 def refs2561 : List (Nat × Nat) := [(2849, 7), (3585, 8)]
-theorem refs2561ok : ∀ e∈refs2561, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2561,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2849
-  · exact res3585
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2561 : Imp [] 2561 9 := imp_okE (e:=(2561,9)) (E:=[]) (Q:=refs2561) (Or.inl rfl) (by decide +kernel) refs2561ok
-def refs2562 : List (Nat × Nat) := [(2566, 7)]
-theorem refs2562ok : ∀ e∈refs2562, Imp [] e.1 e.2 := one1 res2566
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2562 : Imp [] 2562 8 := imp_okE (e:=(2562,8)) (E:=[]) (Q:=refs2562) (Or.inl rfl) (by decide +kernel) refs2562ok
-def refs2564 : List (Nat × Nat) := [(2580, 8), (2820, 8)]
-theorem refs2564ok : ∀ e∈refs2564, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2564,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2580
-  · exact res2820
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2564 : Imp [] 2564 9 := imp_okE (e:=(2564,9)) (E:=[]) (Q:=refs2564) (Or.inl rfl) (by decide +kernel) refs2564ok
-def refs2568 : List (Nat × Nat) := [(2600, 7), (2632, 7), (3592, 7), (2572, 8)]
-theorem refs2568ok : ∀ e∈refs2568, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2568,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl
-  · exact res2600
-  · exact res2632
-  · exact res3592
-  · exact res2572
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res2568 : Imp [] 2568 9 := imp_okE (e:=(2568,9)) (E:=[]) (Q:=refs2568) (Or.inl rfl) (by decide +kernel) refs2568ok
+def refs3 : List (Nat × Nat) := [(291, 6), (2563, 7), (263, 8), (2115, 8), (2179, 8), (1027, 9)]
+def refs5 : List (Nat × Nat) := [(1029, 11), (2053, 11)]
 def refs6 : List (Nat × Nat) := [(262, 9), (2054, 9)]
-theorem refs6ok : ∀ e∈refs6, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs6,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res262
-  · exact res2054
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res6 : Imp [] 6 10 := imp_okE (e:=(6,10)) (E:=[]) (Q:=refs6) (Or.inl rfl) (by decide +kernel) refs6ok
 def refs65 : List (Nat × Nat) := [(321, 10), (1089, 10)]
-theorem refs65ok : ∀ e∈refs65, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs65,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res321
-  · exact res1089
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res65 : Imp [] 65 11 := imp_okE (e:=(65,11)) (E:=[]) (Q:=refs65) (Or.inl rfl) (by decide +kernel) refs65ok
-def refs80 : List (Nat × Nat) := [(336, 10), (1104, 10)]
-theorem refs80ok : ∀ e∈refs80, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs80,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res336
-  · exact res1104
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res80 : Imp [] 80 11 := imp_okE (e:=(80,11)) (E:=[]) (Q:=refs80) (Or.inl rfl) (by decide +kernel) refs80ok
+def refs68 : List (Nat × Nat) := [(324, 10), (2116, 10)]
 def refs129 : List (Nat × Nat) := [(201, 8), (209, 8), (417, 8), (2179, 8), (133, 10), (1153, 10)]
-theorem refs129ok : ∀ e∈refs129, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs129,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res201
-  · exact res209
-  · exact res417
-  · exact res2179
-  · exact res133
-  · exact res1153
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res129 : Imp [] 129 11 := imp_okE (e:=(129,11)) (E:=[]) (Q:=refs129) (Or.inl rfl) (by decide +kernel) refs129ok
-def refs136 : List (Nat × Nat) := [(201, 8), (216, 8), (424, 8), (2186, 8), (140, 10), (1160, 10)]
-theorem refs136ok : ∀ e∈refs136, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs136,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res201
-  · exact res216
-  · exact res424
-  · exact res2186
-  · exact res140
-  · exact res1160
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res136 : Imp [] 136 11 := imp_okE (e:=(136,11)) (E:=[]) (Q:=refs136) (Or.inl rfl) (by decide +kernel) refs136ok
-def refs258 : List (Nat × Nat) := [(802, 6), (338, 7), (394, 7), (263, 8), (262, 9), (2306, 9)]
-theorem refs258ok : ∀ e∈refs258, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs258,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res802
-  · exact res338
-  · exact res394
-  · exact res263
-  · exact res262
-  · exact res2306
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res258 : Imp [] 258 10 := imp_okE (e:=(258,10)) (E:=[]) (Q:=refs258) (Or.inl rfl) (by decide +kernel) refs258ok
-def refs272 : List (Nat × Nat) := [(276, 10)]
-theorem refs272ok : ∀ e∈refs272, Imp [] e.1 e.2 := one1 res276
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res272 : Imp [] 272 10 := imp_okE (e:=(272,10)) (E:=[]) (Q:=refs272) (Or.inl rfl) (by decide +kernel) refs272ok
-def refs288 : List (Nat × Nat) := [(289, 10), (292, 10)]
-theorem refs288ok : ∀ e∈refs288, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs288,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res289
-  · exact res292
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res288 : Imp [] 288 11 := imp_okE (e:=(288,11)) (E:=[]) (Q:=refs288) (Or.inl rfl) (by decide +kernel) refs288ok
 def refs513 : List (Nat × Nat) := [(1537, 9), (2561, 9)]
-theorem refs513ok : ∀ e∈refs513, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs513,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1537
-  · exact res2561
+def refs1025 : List (Nat × Nat) := [(1097, 8), (1121, 8), (1601, 8), (1155, 8), (1161, 8), (1185, 8), (1409, 8), (3075, 8), (3109, 8), (3085, 8), (1281, 9), (1537, 9), (1089, 10), (1153, 10), (1057, 10), (3077, 10), (1029, 11)]
+def refs2052 : List (Nat × Nat) := [(2572, 8), (2324, 8), (2580, 8), (2310, 8), (2820, 8), (2125, 8), (2054, 9), (2188, 9), (3084, 9), (2132, 9), (2340, 9), (3108, 9), (2116, 10), (2053, 11)]
+def refs1 : List (Nat × Nat) := [(73, 9), (3, 10), (513, 10), (289, 10), (65, 11), (129, 11), (2053, 11), (1025, 12)]
+def refs4 : List (Nat × Nat) := [(524, 9), (532, 9), (6, 10), (268, 10), (1036, 10), (276, 10), (1044, 10), (1060, 10), (68, 11), (5, 12), (2052, 12)]
+def allRefs : List (Nat × Nat) := [(1, 13), (4, 13)]
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res513 : Imp [] 513 10 := imp_okE (e:=(513,10)) (E:=[]) (Q:=refs513) (Or.inl rfl) (by decide +kernel) refs513ok
-def refs516 : List (Nat × Nat) := [(1540, 9), (2564, 9)]
-theorem refs516ok : ∀ e∈refs516, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs516,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1540
-  · exact res2564
+theorem res1025_p10 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft 0x200 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res516 : Imp [] 516 10 := imp_okE (e:=(516,10)) (E:=[]) (Q:=refs516) (Or.inl rfl) (by decide +kernel) refs516ok
-def refs520 : List (Nat × Nat) := [(1544, 9), (2568, 9)]
-theorem refs520ok : ∀ e∈refs520, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs520,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1544
-  · exact res2568
+theorem res1_p5 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft 0x2000000000 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res520 : Imp [] 520 10 := imp_okE (e:=(520,10)) (E:=[]) (Q:=refs520) (Or.inl rfl) (by decide +kernel) refs520ok
-def refs528 : List (Nat × Nat) := [(1616, 8), (532, 9), (1552, 9)]
-theorem refs528ok : ∀ e∈refs528, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs528,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl
-  · exact res1616
-  · exact res532
-  · exact res1552
+theorem res1025_p3 : okS refs1025 1025 11 (1,0x40,0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res528 : Imp [] 528 10 := imp_okE (e:=(528,10)) (E:=[]) (Q:=refs528) (Or.inl rfl) (by decide +kernel) refs528ok
-def refs1032 : List (Nat × Nat) := [(1112, 8), (1033, 9), (1064, 9), (1544, 9), (3084, 9), (1160, 10)]
-theorem refs1032ok : ∀ e∈refs1032, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1032,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res1112
-  · exact res1033
-  · exact res1064
-  · exact res1544
-  · exact res3084
-  · exact res1160
+theorem res1025_p12 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft 0x100000000000 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res1032 : Imp [] 1032 11 := imp_okE (e:=(1032,11)) (E:=[]) (Q:=refs1032) (Or.inl rfl) (by decide +kernel) refs1032ok
-def refs1040 : List (Nat × Nat) := [(1044, 10)]
-theorem refs1040ok : ∀ e∈refs1040, Imp [] e.1 e.2 := one1 res1044
+theorem res1025_p5 : okS refs1025 1025 11 (1,0x200000000,0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res1040 : Imp [] 1040 10 := imp_okE (e:=(1040,10)) (E:=[]) (Q:=refs1040) (Or.inl rfl) (by decide +kernel) refs1040ok
-def refs1056 : List (Nat × Nat) := [(1057, 10), (1060, 10)]
-theorem refs1056ok : ∀ e∈refs1056, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1056,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1057
-  · exact res1060
+theorem res1_p3 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft 0x100 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res1056 : Imp [] 1056 11 := imp_okE (e:=(1056,11)) (E:=[]) (Q:=refs1056) (Or.inl rfl) (by decide +kernel) refs1056ok
-def refs1536 : List (Nat × Nat) := [(1552, 9), (1568, 9)]
-theorem refs1536ok : ∀ e∈refs1536, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs1536,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res1552
-  · exact res1568
+theorem res1_p8 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x8000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res1536 : Imp [] 1536 10 := imp_okE (e:=(1536,10)) (E:=[]) (Q:=refs1536) (Or.inl rfl) (by decide +kernel) refs1536ok
-def refs2050 : List (Nat × Nat) := [(2566, 7), (2818, 7), (2134, 7), (2190, 7), (2562, 8), (2115, 8), (2130, 8), (2179, 8), (2186, 8), (3075, 8), (2054, 9), (2306, 9)]
-theorem refs2050ok : ∀ e∈refs2050, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2050,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res2566
-  · exact res2818
-  · exact res2134
-  · exact res2190
-  · exact res2562
-  · exact res2115
-  · exact res2130
-  · exact res2179
-  · exact res2186
-  · exact res3075
-  · exact res2054
-  · exact res2306
+theorem res1025_p8 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft 0x80 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p0 : okS refs2050 2050 10 (0,FF,1) = true := by decide +kernel
+theorem res3077_p18 : okS refs3077 3077 9 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffffc00000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p1 : okS refs2050 2050 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x800000 60) 0x0) 60) 0x80004000000000),1) = true := by decide +kernel
+theorem res3077_p15 : okS refs3077 3077 9 (2,(Nat.lor (Nat.shiftLeft 0x7fffff 60) 0xfff000000000000),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p2 : okS refs2050 2050 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000001000 60) 0x800) 60) 0x10020),0) = true := by decide +kernel
+theorem res2052_p12 : okS refs2052 2052 11 (2,(Nat.lor (Nat.shiftLeft 0x3ffffffffffc0 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p3 : okS refs2050 2050 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x8000000) 60) 0x100000400041) 60) 0x400002),0) = true := by decide +kernel
+theorem res3077_p17 : okS refs3077 3077 9 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffff 60) 0xfff000000000000) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p4 : okS refs2050 2050 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x180000600400002 60) 0x840080000207be) 60) 0xf7fffbfffbeffdd),0) = true := by decide +kernel
+theorem res3077_p16 : okS refs3077 3077 9 (2,(Nat.lor (Nat.shiftLeft 0xffffff800000 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p5 : okS refs2050 2050 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xe7fffb9f73feffd 60) 0xf7bef7fffbdf000) 60) 0x0),0) = true := by decide +kernel
+theorem res3077_p14 : okS refs3077 3077 9 (2,0xfffffff80000,0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p6 : okS refs2050 2050 10 (2,FF,1) = true := by decide +kernel
+theorem res1_p14 : okS refs1 1 12 (2,(Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xfffffffffffffff),1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p7 : okS refs2050 2050 10 (3,FF,1) = true := by decide +kernel
+theorem res4_p13 : okS refs4 4 12 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffffffffffffff) 60) 0xfffffc000000000),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p8 : okS refs2050 2050 10 (4,FF,1) = true := by decide +kernel
+theorem res4_p12 : okS refs4 4 12 (2,0x3fffffffff,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p9 : okS refs2050 2050 10 (5,FF,1) = true := by decide +kernel
+theorem res1_p15 : okS refs1 1 12 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1ffffffffffffff 60) 0xfffe00000000000) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p10 : okS refs2050 2050 10 (6,FF,1) = true := by decide +kernel
+theorem res1029_p8 : okS refs1029 1029 10 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xfffffffff800000) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p11 : okS refs2050 2050 10 (7,FF,1) = true := by decide +kernel
+theorem res1025_p20 : okS refs1025 1025 11 (2,(Nat.lor (Nat.shiftLeft 0xfffffff80 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p12 : okS refs2050 2050 10 (8,FF,1) = true := by decide +kernel
+theorem res2052_p11 : okS refs2052 2052 11 (2,(Nat.lor (Nat.shiftLeft 0x3f 60) 0xfffffffffffffff),1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p13 : okS refs2050 2050 10 (9,FF,1) = true := by decide +kernel
+theorem res1_p12 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050_p14 : okS refs2050 2050 10 (10,FF,1) = true := by decide +kernel
+theorem res1025_p18 : okS refs1025 1025 11 (2,0x1ffffffff,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2050 : Imp [] 2050 11 := by
-  apply imp_run [(0,FF,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x800000 60) 0x0) 60) 0x80004000000000),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000001000 60) 0x800) 60) 0x10020),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x8000000) 60) 0x100000400041) 60) 0x400002),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x180000600400002 60) 0x840080000207be) 60) 0xf7fffbfffbeffdd),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xe7fffb9f73feffd 60) 0xf7bef7fffbdf000) 60) 0x0),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1)] refs2050ok (by decide +kernel)
-  change ([(0,FF,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x800000 60) 0x0) 60) 0x80004000000000),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000001000 60) 0x800) 60) 0x10020),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x8000000) 60) 0x100000400041) 60) 0x400002),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x180000600400002 60) 0x840080000207be) 60) 0xf7fffbfffbeffdd),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xe7fffb9f73feffd 60) 0xf7bef7fffbdf000) 60) 0x0),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1)] : List (Nat × Nat × Nat)).all (okS refs2050 2050 10) = true
-  simp only [List.all_cons,List.all_nil,res2050_p0,res2050_p1,res2050_p2,res2050_p3,res2050_p4,res2050_p5,res2050_p6,res2050_p7,res2050_p8,res2050_p9,res2050_p10,res2050_p11,res2050_p12,res2050_p13,res2050_p14] <;> rfl
-def refs2052 : List (Nat × Nat) := [(2310, 8), (2316, 8), (2324, 8), (2565, 8), (2572, 8), (2580, 8), (2820, 8), (2140, 8), (2054, 9), (2117, 9), (2132, 9), (2181, 9), (2188, 9), (2309, 9), (2340, 9), (3077, 9), (3084, 9), (3108, 9)]
-theorem refs2052ok : ∀ e∈refs2052, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2052,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res2310
-  · exact res2316
-  · exact res2324
-  · exact res2565
-  · exact res2572
-  · exact res2580
-  · exact res2820
-  · exact res2140
-  · exact res2054
-  · exact res2117
-  · exact res2132
-  · exact res2181
-  · exact res2188
-  · exact res2309
-  · exact res2340
-  · exact res3077
-  · exact res3084
-  · exact res3108
+theorem res2053_p5 : okS refs2053 2053 10 (2,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p0 : okS refs2052 2052 11 (0,FF,1) = true := by decide +kernel
+theorem res1025_p22 : okS refs1025 1025 11 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffffffffc00000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p1 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x40000000000 60) 0x0) 60) 0x8000000),1) = true := by decide +kernel
+theorem res1029_p7 : okS refs1029 1029 10 (2,(Nat.lor (Nat.shiftLeft 0x7fffff 60) 0xfffffffffffffff),1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p2 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x100000000000000 60) 0x8) 60) 0x3),0) = true := by decide +kernel
+theorem res3077_p13 : okS refs3077 3077 9 (2,0x7ffff,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p3 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft 0x1040800 60) 0x2000000000000),0) = true := by decide +kernel
+theorem res1025_p21 : okS refs1025 1025 11 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffff 60) 0xffffff000000000) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p4 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft 0x800200200 60) 0x400000000000),0) = true := by decide +kernel
+theorem res2052_p8 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x40000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p5 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000 60) 0x100000000000) 60) 0x44),0) = true := by decide +kernel
+theorem res1_p10 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x100000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p6 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x2000 60) 0x10) 60) 0x8),0) = true := by decide +kernel
+theorem res2052_p13 : okS refs2052 2052 11 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xffc000000000000) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p7 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x220000000 60) 0x800000008002) 60) 0x0),0) = true := by decide +kernel
+theorem res1025_p16 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p8 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x810000000000000 60) 0x4000000000000) 60) 0x800000000000020),0) = true := by decide +kernel
+theorem res324_p5 : okS refs324 324 9 (2,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p9 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x82000000000200 60) 0x120000001) 60) 0x0),0) = true := by decide +kernel
+theorem res1025_p6 : okS refs1025 1025 11 (1,0xfffffc00000000,0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p10 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x2001ffddff 60) 0xffb6ff6dedb75e4) 60) 0x7fdbffff7ffff90),0) = true := by decide +kernel
+theorem res2053_p3 : okS refs2053 2053 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffffc 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p11 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x66ddbddde000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+theorem res3077_p3 : okS refs3077 3077 9 (1,0x1fffff80000,0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p12 : okS refs2052 2052 11 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x810240000002000 60) 0x800120000058) 60) 0x802400000000040),1) = true := by decide +kernel
+theorem res3077_p4 : okS refs3077 3077 9 (1,0x3fe0000000000,0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p13 : okS refs2052 2052 11 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x18fdbffffffdfff 60) 0xfff7ffedfffffa7) 60) 0x7fdbfffffffffbf),0) = true := by decide +kernel
+theorem res1029_p5 : okS refs1029 1029 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fc000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052_p14 : okS refs2052 2052 11 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x660000000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+theorem res1025_p19 : okS refs1025 1025 11 (2,(Nat.lor (Nat.shiftLeft 0x7f 60) 0xffffffe00000000),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p5 : okS refs3077 3077 9 (1,(Nat.lor (Nat.shiftLeft 0x7fff 60) 0xffc000000000000),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p2 : okS refs1029 1029 10 (1,(Nat.lor (Nat.shiftLeft 0x1ffe0 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p9 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffff0000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p1 : okS refs324 324 9 (1,(Nat.lor (Nat.shiftLeft 0x3ffffffff 60) 0xfffffffffffffff),1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p9 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7ff80000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p7 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft 0x3ffff8000000000 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p2 : okS refs324 324 9 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffffffffff 60) 0xffffffc00000000) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p1 : okS refs2053 2053 10 (1,0x1fffffffff,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p13 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ff 60) 0xfffe00000000000) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p1 : okS refs2116 2116 9 (1,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p0 : okS refs1025 1025 11 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p7 : okS refs3077 3077 9 (1,(Nat.lor (Nat.shiftLeft 0x7f0000000000 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p2 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft 0x1 60) 0xfffc00000000000),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p12 : okS refs3077 3077 9 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffff80000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p14 : okS refs4 4 12 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffffffffffffffe) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p8 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffff 60) 0xc00000000000000) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p3 : okS refs1029 1029 10 (1,(Nat.lor (Nat.shiftLeft 0x1ffe0000 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p2 : okS refs2053 2053 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3 60) 0xfffffffffffffff) 60) 0xfffffe000000000),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p5 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft 0xfffffff 60) 0xfffffc000000000),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p14 : okS refs2052 2052 11 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p4 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft 0x1ffffffe00 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p3 : okS refs4 4 12 (1,0xc0000000,0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p4 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft 0x3ff0 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p4 : okS refs4 4 12 (1,0x3f00000000,0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p4 : okS refs1029 1029 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffffffff 60) 0xfffffffe0000000) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p5 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft 0x7fffffffc000 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p6 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ff 60) 0xfffffc000000000) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p15 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffc00000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p9 : okS refs3077 3077 9 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3f 60) 0xfff000000000000) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p6 : okS refs3077 3077 9 (1,(Nat.lor (Nat.shiftLeft 0xffffff8000 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p4 : okS refs324 324 9 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xc00000000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p10 : okS refs3077 3077 9 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7fffc0 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p11 : okS refs3077 3077 9 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7ffff800000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p11 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xe00000000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p6 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fff 60) 0xfff800000000000) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p1 : okS refs1 1 12 (1,0x3ffffffffffff,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p17 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffc00000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p1 : okS refs321 321 9 (1,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p4 : okS refs1025 1025 11 (1,0x1ffffff80,0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p2 : okS refs4 4 12 (1,0x3fffff80,0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p1 : okS refs1025 1025 11 (1,0x1f,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p7 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ffffffe000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p2 : okS refs3077 3077 9 (1,0x60000,0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p6 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft 0x7ff0000000 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p9 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7fffe000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p14 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ffc00 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p10 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xf80000000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p2 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft 0xff 60) 0xffc000000000000),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p1 : okS refs3077 3077 9 (1,0x1ffff,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p1 : okS refs2052 2052 11 (1,0x3fffffffffff,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p7 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft 0x7f 60) 0xf00000000000000),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p1 : okS refs1029 1029 10 (1,(Nat.lor (Nat.shiftLeft 0x1f 60) 0xfffffffffffffff),1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p10 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x180000000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p1 : okS refs4 4 12 (1,0x7f,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2181 : okE [] refs2181 (2181, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2188 : okE [] refs2188 (2188, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk396 : okE [] refs396 (396, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p2 : okS refs2116 2116 9 (2,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p1 : okS refs289 289 9 (1,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p1 : okS refs1057 1057 9 (1,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p8 : okS refs3077 3077 9 (1,(Nat.lor (Nat.shiftLeft 0x800000000000 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p11 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft 0xffffffffc00 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p3 : okS refs2052 2052 11 (1,(Nat.lor (Nat.shiftLeft 0xe 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p6 : okS refs1029 1029 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1164 : okE [] refs1164 (1164, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1157 : okE [] refs1157 (1157, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p7 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7c00 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p2 : okS refs1025 1025 11 (1,0x20,0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1093 : okE [] refs1093 (1093, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1108 : okE [] refs1108 (1108, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p23 : okS refs1025 1025 11 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk276 : okE [] refs276 (276, 10) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk293 : okE [] refs293 (293, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1061 : okE [] refs1061 (1061, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p20 : okS refs3077 3077 9 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3 : okE [] refs3 (3, 10) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1153 : okE [] refs1153 (1153, 10) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p3 : okS refs324 324 9 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3f0000000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p9 : okS refs1029 1029 10 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p2 : okS refs289 289 9 (2,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p2 : okS refs1057 1057 9 (2,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk268 : okE [] refs268 (268, 10) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2125 : okE [] refs2125 (2125, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3085 : okE [] refs3085 (3085, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2341 : okE [] refs2341 (2341, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3109 : okE [] refs3109 (3109, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3084 : okE [] refs3084 (3084, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p2 : okS refs321 321 9 (2,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
 theorem res2052_p15 : okS refs2052 2052 11 (3,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
+theorem res3077_p19 : okS refs3077 3077 9 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xff0000000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2340 : okE [] refs2340 (2340, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3108 : okE [] refs3108 (3108, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk129 : okE [] refs129 (129, 11) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p15 : okS refs4 4 12 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p10 : okS refs1029 1029 10 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1060 : okE [] refs1060 (1060, 10) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2373 : okE [] refs2373 (2373, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2388 : okE [] refs2388 (2388, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p16 : okS refs1 1 12 (2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xe00000000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p4 : okS refs2053 2053 10 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffe000000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1044 : okE [] refs1044 (1044, 10) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk325 : okE [] refs325 (325, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p11 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1ffe00000000000 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3075 : okE [] refs3075 (3075, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1089 : okE [] refs1089 (1089, 10) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk340 : okE [] refs340 (340, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2132 : okE [] refs2132 (2132, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p6 : okS refs2053 2053 10 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p0 : okS refs3077 3077 9 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk263 : okE [] refs263 (263, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk262 : okE [] refs262 (262, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p6 : okS refs324 324 9 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3140 : okE [] refs3140 (3140, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1185 : okE [] refs1185 (1185, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk417 : okE [] refs417 (417, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1091 : okE [] refs1091 (1091, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1155 : okE [] refs1155 (1155, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2115 : okE [] refs2115 (2115, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2179 : okE [] refs2179 (2179, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1313 : okE [] refs1313 (1313, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2580 : okE [] refs2580 (2580, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk780 : okE [] refs780 (780, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p17 : okS refs1 1 12 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk372 : okE [] refs372 (372, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1140 : okE [] refs1140 (1140, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1300 : okE [] refs1300 (1300, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1620 : okE [] refs1620 (1620, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk805 : okE [] refs805 (805, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1573 : okE [] refs1573 (1573, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1605 : okE [] refs1605 (1605, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p3 : okS refs2116 2116 9 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk404 : okE [] refs404 (404, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk357 : okE [] refs357 (357, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1125 : okE [] refs1125 (1125, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p0 : okS refs289 289 9 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p0 : okS refs1057 1057 9 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p0 : okS refs321 321 9 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk353 : okE [] refs353 (353, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1121 : okE [] refs1121 (1121, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p3 : okS refs289 289 9 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p3 : okS refs1057 1057 9 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3209 : okE [] refs3209 (3209, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk412 : okE [] refs412 (412, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1609 : okE [] refs1609 (1609, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2197 : okE [] refs2197 (2197, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2356 : okE [] refs2356 (2356, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2401 : okE [] refs2401 (2401, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2644 : okE [] refs2644 (2644, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2821 : okE [] refs2821 (2821, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2849 : okE [] refs2849 (2849, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3124 : okE [] refs3124 (3124, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3169 : okE [] refs3169 (3169, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3617 : okE [] refs3617 (3617, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk421 : okE [] refs421 (421, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk428 : okE [] refs428 (428, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk812 : okE [] refs812 (812, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1189 : okE [] refs1189 (1189, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1196 : okE [] refs1196 (1196, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1349 : okE [] refs1349 (1349, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1564 : okE [] refs1564 (1564, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1580 : okE [] refs1580 (1580, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2204 : okE [] refs2204 (2204, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2325 : okE [] refs2325 (2325, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk457 : okE [] refs457 (457, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk465 : okE [] refs465 (465, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1095 : okE [] refs1095 (1095, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1317 : okE [] refs1317 (1317, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1417 : okE [] refs1417 (1417, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2119 : okE [] refs2119 (2119, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2385 : okE [] refs2385 (2385, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1110 : okE [] refs1110 (1110, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1159 : okE [] refs1159 (1159, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1166 : okE [] refs1166 (1166, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2134 : okE [] refs2134 (2134, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2183 : okE [] refs2183 (2183, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2190 : okE [] refs2190 (2190, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2629 : okE [] refs2629 (2629, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1364 : okE [] refs1364 (1364, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2348 : okE [] refs2348 (2348, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3116 : okE [] refs3116 (3116, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2437 : okE [] refs2437 (2437, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2444 : okE [] refs2444 (2444, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1556 : okE [] refs1556 (1556, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2149 : okE [] refs2149 (2149, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2164 : okE [] refs2164 (2164, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2245 : okE [] refs2245 (2245, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2252 : okE [] refs2252 (2252, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2260 : okE [] refs2260 (2260, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2317 : okE [] refs2317 (2317, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2380 : okE [] refs2380 (2380, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk801 : okE [] refs801 (801, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1569 : okE [] refs1569 (1569, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk201 : okE [] refs201 (201, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk209 : okE [] refs209 (209, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk460 : okE [] refs460 (460, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk468 : okE [] refs468 (468, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2117 : okE [] refs2117 (2117, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2309 : okE [] refs2309 (2309, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1097 : okE [] refs1097 (1097, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1229 : okE [] refs1229 (1229, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1237 : okE [] refs1237 (1237, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1244 : okE [] refs1244 (1244, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3157 : okE [] refs3157 (3157, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk461 : okE [] refs461 (461, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk469 : okE [] refs469 (469, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk476 : okE [] refs476 (476, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1351 : okE [] refs1351 (1351, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1366 : okE [] refs1366 (1366, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1415 : okE [] refs1415 (1415, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1421 : okE [] refs1421 (1421, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1422 : okE [] refs1422 (1422, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1613 : okE [] refs1613 (1613, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1628 : okE [] refs1628 (1628, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2253 : okE [] refs2253 (2253, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2261 : okE [] refs2261 (2261, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2268 : okE [] refs2268 (2268, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2375 : okE [] refs2375 (2375, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2381 : okE [] refs2381 (2381, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2389 : okE [] refs2389 (2389, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2390 : okE [] refs2390 (2390, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2396 : okE [] refs2396 (2396, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2405 : okE [] refs2405 (2405, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2420 : okE [] refs2420 (2420, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2439 : okE [] refs2439 (2439, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2446 : okE [] refs2446 (2446, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2469 : okE [] refs2469 (2469, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2476 : okE [] refs2476 (2476, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2637 : okE [] refs2637 (2637, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2652 : okE [] refs2652 (2652, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2853 : okE [] refs2853 (2853, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2860 : okE [] refs2860 (2860, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3149 : okE [] refs3149 (3149, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3164 : okE [] refs3164 (3164, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3173 : okE [] refs3173 (3173, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3188 : okE [] refs3188 (3188, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3213 : okE [] refs3213 (3213, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3237 : okE [] refs3237 (3237, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3244 : okE [] refs3244 (3244, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3341 : okE [] refs3341 (3341, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3365 : okE [] refs3365 (3365, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3597 : okE [] refs3597 (3597, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3621 : okE [] refs3621 (3621, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3628 : okE [] refs3628 (3628, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1409 : okE [] refs1409 (1409, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3201 : okE [] refs3201 (3201, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3585 : okE [] refs3585 (3585, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2563 : okE [] refs2563 (2563, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p21 : okS refs3077 3077 9 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1548 : okE [] refs1548 (1548, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2820 : okE [] refs2820 (2820, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2561 : okE [] refs2561 (2561, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1173 : okE [] refs1173 (1173, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1180 : okE [] refs1180 (1180, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1225 : okE [] refs1225 (1225, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1233 : okE [] refs1233 (1233, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1301 : okE [] refs1301 (1301, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1557 : okE [] refs1557 (1557, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3093 : okE [] refs3093 (3093, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3153 : okE [] refs3153 (3153, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1219 : okE [] refs1219 (1219, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1825 : okE [] refs1825 (1825, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2243 : okE [] refs2243 (2243, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk323 : okE [] refs323 (323, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2572 : okE [] refs2572 (2572, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1281 : okE [] refs1281 (1281, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1308 : okE [] refs1308 (1308, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2581 : okE [] refs2581 (2581, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3139 : okE [] refs3139 (3139, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3203 : okE [] refs3203 (3203, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3587 : okE [] refs3587 (3587, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1101 : okE [] refs1101 (1101, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1116 : okE [] refs1116 (1116, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1165 : okE [] refs1165 (1165, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1287 : okE [] refs1287 (1287, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2311 : okE [] refs2311 (2311, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk485 : okE [] refs485 (485, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk876 : okE [] refs876 (876, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1253 : okE [] refs1253 (1253, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2661 : okE [] refs2661 (2661, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2676 : okE [] refs2676 (2676, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk333 : okE [] refs333 (333, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk348 : okE [] refs348 (348, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1293 : okE [] refs1293 (1293, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1441 : okE [] refs1441 (1441, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1549 : okE [] refs1549 (1549, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1804 : okE [] refs1804 (1804, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2822 : okE [] refs2822 (2822, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3141 : okE [] refs3141 (3141, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3156 : okE [] refs3156 (3156, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3333 : okE [] refs3333 (3333, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1413 : okE [] refs1413 (1413, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1420 : okE [] refs1420 (1420, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2852 : okE [] refs2852 (2852, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3205 : okE [] refs3205 (3205, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3212 : okE [] refs3212 (3212, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3620 : okE [] refs3620 (3620, 7) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2349 : okE [] refs2349 (2349, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2501 : okE [] refs2501 (2501, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2508 : okE [] refs2508 (2508, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2516 : okE [] refs2516 (2516, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3117 : okE [] refs3117 (3117, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2054 : okE [] refs2054 (2054, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk73 : okE [] refs73 (73, 9) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1286 : okE [] refs1286 (1286, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2310 : okE [] refs2310 (2310, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1484 : okE [] refs1484 (1484, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1492 : okE [] refs1492 (1492, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3684 : okE [] refs3684 (3684, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p24 : okS refs1025 1025 11 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
 theorem res2052_p16 : okS refs2052 2052 11 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1235 : okE [] refs1235 (1235, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk1833 : okE [] refs1833 (1833, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk2259 : okE [] refs2259 (2259, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3349 : okE [] refs3349 (3349, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3605 : okE [] refs3605 (3605, 5) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3079 : okE [] refs3079 (3079, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p3 : okS refs321 321 9 (3,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p7 : okS refs324 324 9 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p11 : okS refs1029 1029 10 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p7 : okS refs2053 2053 10 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p4 : okS refs2116 2116 9 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk3092 : okE [] refs3092 (3092, 8) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk844 : okE [] refs844 (844, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem chk291 : okE [] refs291 (291, 6) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p9 : okS refs1025 1025 11 (1,(Nat.lor (Nat.shiftLeft 0x100 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p13 : okS refs1 1 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xc00000000000000) 60) 0x0) 60) 0x0),0) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p18 : okS refs1 1 12 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res4_p16 : okS refs4 4 12 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p22 : okS refs3077 3077 9 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p23 : okS refs3077 3077 9 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p24 : okS refs3077 3077 9 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p25 : okS refs3077 3077 9 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res3077_p26 : okS refs3077 3077 9 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p4 : okS refs289 289 9 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p5 : okS refs289 289 9 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p6 : okS refs289 289 9 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p7 : okS refs289 289 9 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p8 : okS refs289 289 9 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289_p9 : okS refs289 289 9 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p4 : okS refs321 321 9 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p5 : okS refs321 321 9 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p6 : okS refs321 321 9 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p7 : okS refs321 321 9 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p8 : okS refs321 321 9 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321_p9 : okS refs321 321 9 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p0 : okS refs324 324 9 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p8 : okS refs324 324 9 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p9 : okS refs324 324 9 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p10 : okS refs324 324 9 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p11 : okS refs324 324 9 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324_p12 : okS refs324 324 9 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p0 : okS refs1029 1029 10 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p12 : okS refs1029 1029 10 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p13 : okS refs1029 1029 10 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p14 : okS refs1029 1029 10 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p15 : okS refs1029 1029 10 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p16 : okS refs1029 1029 10 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029_p17 : okS refs1029 1029 10 (10,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p4 : okS refs1057 1057 9 (4,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p5 : okS refs1057 1057 9 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p6 : okS refs1057 1057 9 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p7 : okS refs1057 1057 9 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p8 : okS refs1057 1057 9 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057_p9 : okS refs1057 1057 9 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p0 : okS refs2053 2053 10 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p8 : okS refs2053 2053 10 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p9 : okS refs2053 2053 10 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p10 : okS refs2053 2053 10 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p11 : okS refs2053 2053 10 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p12 : okS refs2053 2053 10 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053_p13 : okS refs2053 2053 10 (10,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p0 : okS refs2116 2116 9 (0,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p5 : okS refs2116 2116 9 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p6 : okS refs2116 2116 9 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p7 : okS refs2116 2116 9 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p8 : okS refs2116 2116 9 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116_p9 : okS refs2116 2116 9 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p25 : okS refs1025 1025 11 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p26 : okS refs1025 1025 11 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p27 : okS refs1025 1025 11 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p28 : okS refs1025 1025 11 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p29 : okS refs1025 1025 11 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p30 : okS refs1025 1025 11 (10,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025_p31 : okS refs1025 1025 11 (11,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052_p0 : okS refs2052 2052 11 (0,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
 theorem res2052_p17 : okS refs2052 2052 11 (5,FF,1) = true := by decide +kernel
@@ -6985,200 +5751,1547 @@ set_option maxHeartbeats 0 in
 theorem res2052_p23 : okS refs2052 2052 11 (11,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2052 : Imp [] 2052 12 := by
-  apply imp_run [(0,FF,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x40000000000 60) 0x0) 60) 0x8000000),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x100000000000000 60) 0x8) 60) 0x3),0),(1,(Nat.lor (Nat.shiftLeft 0x1040800 60) 0x2000000000000),0),(1,(Nat.lor (Nat.shiftLeft 0x800200200 60) 0x400000000000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000 60) 0x100000000000) 60) 0x44),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x2000 60) 0x10) 60) 0x8),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x220000000 60) 0x800000008002) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x810000000000000 60) 0x4000000000000) 60) 0x800000000000020),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x82000000000200 60) 0x120000001) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x2001ffddff 60) 0xffb6ff6dedb75e4) 60) 0x7fdbffff7ffff90),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x66ddbddde000000) 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x810240000002000 60) 0x800120000058) 60) 0x802400000000040),1),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x18fdbffffffdfff 60) 0xfff7ffedfffffa7) 60) 0x7fdbfffffffffbf),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x660000000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1)] refs2052ok (by decide +kernel)
-  change ([(0,FF,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x40000000000 60) 0x0) 60) 0x8000000),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x100000000000000 60) 0x8) 60) 0x3),0),(1,(Nat.lor (Nat.shiftLeft 0x1040800 60) 0x2000000000000),0),(1,(Nat.lor (Nat.shiftLeft 0x800200200 60) 0x400000000000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000 60) 0x100000000000) 60) 0x44),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x2000 60) 0x10) 60) 0x8),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x220000000 60) 0x800000008002) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x810000000000000 60) 0x4000000000000) 60) 0x800000000000020),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x82000000000200 60) 0x120000001) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x2001ffddff 60) 0xffb6ff6dedb75e4) 60) 0x7fdbffff7ffff90),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x66ddbddde000000) 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x810240000002000 60) 0x800120000058) 60) 0x802400000000040),1),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x18fdbffffffdfff 60) 0xfff7ffedfffffa7) 60) 0x7fdbfffffffffbf),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x660000000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1)] : List (Nat × Nat × Nat)).all (okS refs2052 2052 11) = true
-  simp only [List.all_cons,List.all_nil,res2052_p0,res2052_p1,res2052_p2,res2052_p3,res2052_p4,res2052_p5,res2052_p6,res2052_p7,res2052_p8,res2052_p9,res2052_p10,res2052_p11,res2052_p12,res2052_p13,res2052_p14,res2052_p15,res2052_p16,res2052_p17,res2052_p18,res2052_p19,res2052_p20,res2052_p21,res2052_p22,res2052_p23] <;> rfl
-def refs2080 : List (Nat × Nat) := [(2081, 9), (3108, 9)]
-theorem refs2080ok : ∀ e∈refs2080, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs2080,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res2081
-  · exact res3108
+theorem res1_p0 : okS refs1 1 12 (0,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res2080 : Imp [] 2080 10 := imp_okE (e:=(2080,10)) (E:=[]) (Q:=refs2080) (Or.inl rfl) (by decide +kernel) refs2080ok
-def refs4 : List (Nat × Nat) := [(6, 10), (516, 10), (84, 10), (140, 10), (261, 10), (268, 10), (276, 10), (1029, 10), (1036, 10), (1044, 10), (1060, 10), (2052, 12)]
-theorem refs4ok : ∀ e∈refs4, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs4,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res6
-  · exact res516
-  · exact res84
-  · exact res140
-  · exact res261
-  · exact res268
-  · exact res276
-  · exact res1029
-  · exact res1036
-  · exact res1044
-  · exact res1060
-  · exact res2052
+theorem res1_p19 : okS refs1 1 12 (5,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p20 : okS refs1 1 12 (6,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p21 : okS refs1 1 12 (7,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p22 : okS refs1 1 12 (8,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p23 : okS refs1 1 12 (9,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p24 : okS refs1 1 12 (10,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p25 : okS refs1 1 12 (11,FF,1) = true := by decide +kernel
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1_p26 : okS refs1 1 12 (12,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
 theorem res4_p0 : okS refs4 4 12 (0,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p1 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000 60) 0x400000000000100) 60) 0x80000),1) = true := by decide +kernel
+theorem res4_p17 : okS refs4 4 12 (5,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p2 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x80001480000 60) 0x1000000200000) 60) 0x40000000),0) = true := by decide +kernel
+theorem res4_p18 : okS refs4 4 12 (6,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p3 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x20002000000000 60) 0x200000000000000) 60) 0x40000),0) = true := by decide +kernel
+theorem res4_p19 : okS refs4 4 12 (7,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p4 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x80000000000000 60) 0x14000000000000) 60) 0x37d),0) = true := by decide +kernel
+theorem res4_p20 : okS refs4 4 12 (8,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p5 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x800000000 60) 0x0) 60) 0x6bfe3fc80),0) = true := by decide +kernel
+theorem res4_p21 : okS refs4 4 12 (9,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p6 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000000 60) 0x0) 60) 0xf900100000),0) = true := by decide +kernel
+theorem res4_p22 : okS refs4 4 12 (10,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p7 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1000000000400 60) 0x8000800000) 60) 0x2),0) = true := by decide +kernel
+theorem res4_p23 : okS refs4 4 12 (11,FF,1) = true := by decide +kernel
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p8 : okS refs4 4 12 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xd5ef7d5feb7fbff) 60) 0x9eaff7fff5ffeff) 60) 0xfffff0000000000),0) = true := by decide +kernel
+theorem res4_p24 : okS refs4 4 12 (12,FF,1) = true := by decide +kernel
+theorem refs461ok : ∀ e∈refs461, Imp [] e.1 e.2 := by
+  simp [refs461]
+theorem res461 : Imp [] 461 6 := imp_okE (e:=(461,6)) (E:=[]) (Q:=refs461) (Or.inl rfl) chk461 refs461ok
+theorem refs469ok : ∀ e∈refs469, Imp [] e.1 e.2 := by
+  simp [refs469]
+theorem res469 : Imp [] 469 6 := imp_okE (e:=(469,6)) (E:=[]) (Q:=refs469) (Or.inl rfl) chk469 refs469ok
+theorem refs476ok : ∀ e∈refs476, Imp [] e.1 e.2 := by
+  simp [refs476]
+theorem res476 : Imp [] 476 6 := imp_okE (e:=(476,6)) (E:=[]) (Q:=refs476) (Or.inl rfl) chk476 refs476ok
+theorem refs485ok : ∀ e∈refs485, Imp [] e.1 e.2 := by
+  simp [refs485]
+theorem res485 : Imp [] 485 5 := imp_okE (e:=(485,5)) (E:=[]) (Q:=refs485) (Or.inl rfl) chk485 refs485ok
+theorem refs876ok : ∀ e∈refs876, Imp [] e.1 e.2 := by
+  simp [refs876]
+theorem res876 : Imp [] 876 5 := imp_okE (e:=(876,5)) (E:=[]) (Q:=refs876) (Or.inl rfl) chk876 refs876ok
+theorem refs1229ok : ∀ e∈refs1229, Imp [] e.1 e.2 := by
+  simp [refs1229]
+theorem res1229 : Imp [] 1229 6 := imp_okE (e:=(1229,6)) (E:=[]) (Q:=refs1229) (Or.inl rfl) chk1229 refs1229ok
+theorem refs1235ok : ∀ e∈refs1235, Imp [] e.1 e.2 := by
+  simp [refs1235]
+theorem res1235 : Imp [] 1235 5 := imp_okE (e:=(1235,5)) (E:=[]) (Q:=refs1235) (Or.inl rfl) chk1235 refs1235ok
+theorem refs1237ok : ∀ e∈refs1237, Imp [] e.1 e.2 := by
+  simp [refs1237]
+theorem res1237 : Imp [] 1237 6 := imp_okE (e:=(1237,6)) (E:=[]) (Q:=refs1237) (Or.inl rfl) chk1237 refs1237ok
+theorem refs1244ok : ∀ e∈refs1244, Imp [] e.1 e.2 := by
+  simp [refs1244]
+theorem res1244 : Imp [] 1244 6 := imp_okE (e:=(1244,6)) (E:=[]) (Q:=refs1244) (Or.inl rfl) chk1244 refs1244ok
+theorem refs1253ok : ∀ e∈refs1253, Imp [] e.1 e.2 := by
+  simp [refs1253]
+theorem res1253 : Imp [] 1253 5 := imp_okE (e:=(1253,5)) (E:=[]) (Q:=refs1253) (Or.inl rfl) chk1253 refs1253ok
+theorem refs1351ok : ∀ e∈refs1351, Imp [] e.1 e.2 := by
+  simp [refs1351]
+theorem res1351 : Imp [] 1351 6 := imp_okE (e:=(1351,6)) (E:=[]) (Q:=refs1351) (Or.inl rfl) chk1351 refs1351ok
+theorem refs1366ok : ∀ e∈refs1366, Imp [] e.1 e.2 := by
+  simp [refs1366]
+theorem res1366 : Imp [] 1366 6 := imp_okE (e:=(1366,6)) (E:=[]) (Q:=refs1366) (Or.inl rfl) chk1366 refs1366ok
+theorem refs1415ok : ∀ e∈refs1415, Imp [] e.1 e.2 := by
+  simp [refs1415]
+theorem res1415 : Imp [] 1415 6 := imp_okE (e:=(1415,6)) (E:=[]) (Q:=refs1415) (Or.inl rfl) chk1415 refs1415ok
+theorem refs1421ok : ∀ e∈refs1421, Imp [] e.1 e.2 := by
+  simp [refs1421]
+theorem res1421 : Imp [] 1421 6 := imp_okE (e:=(1421,6)) (E:=[]) (Q:=refs1421) (Or.inl rfl) chk1421 refs1421ok
+theorem refs1422ok : ∀ e∈refs1422, Imp [] e.1 e.2 := by
+  simp [refs1422]
+theorem res1422 : Imp [] 1422 6 := imp_okE (e:=(1422,6)) (E:=[]) (Q:=refs1422) (Or.inl rfl) chk1422 refs1422ok
+theorem refs1484ok : ∀ e∈refs1484, Imp [] e.1 e.2 := by
+  simp [refs1484]
+theorem res1484 : Imp [] 1484 5 := imp_okE (e:=(1484,5)) (E:=[]) (Q:=refs1484) (Or.inl rfl) chk1484 refs1484ok
+theorem refs1492ok : ∀ e∈refs1492, Imp [] e.1 e.2 := by
+  simp [refs1492]
+theorem res1492 : Imp [] 1492 5 := imp_okE (e:=(1492,5)) (E:=[]) (Q:=refs1492) (Or.inl rfl) chk1492 refs1492ok
+theorem refs1613ok : ∀ e∈refs1613, Imp [] e.1 e.2 := by
+  simp [refs1613]
+theorem res1613 : Imp [] 1613 6 := imp_okE (e:=(1613,6)) (E:=[]) (Q:=refs1613) (Or.inl rfl) chk1613 refs1613ok
+theorem refs1628ok : ∀ e∈refs1628, Imp [] e.1 e.2 := by
+  simp [refs1628]
+theorem res1628 : Imp [] 1628 6 := imp_okE (e:=(1628,6)) (E:=[]) (Q:=refs1628) (Or.inl rfl) chk1628 refs1628ok
+theorem refs1833ok : ∀ e∈refs1833, Imp [] e.1 e.2 := by
+  simp [refs1833]
+theorem res1833 : Imp [] 1833 5 := imp_okE (e:=(1833,5)) (E:=[]) (Q:=refs1833) (Or.inl rfl) chk1833 refs1833ok
+theorem refs2253ok : ∀ e∈refs2253, Imp [] e.1 e.2 := by
+  simp [refs2253]
+theorem res2253 : Imp [] 2253 6 := imp_okE (e:=(2253,6)) (E:=[]) (Q:=refs2253) (Or.inl rfl) chk2253 refs2253ok
+theorem refs2259ok : ∀ e∈refs2259, Imp [] e.1 e.2 := by
+  simp [refs2259]
+theorem res2259 : Imp [] 2259 5 := imp_okE (e:=(2259,5)) (E:=[]) (Q:=refs2259) (Or.inl rfl) chk2259 refs2259ok
+theorem refs2261ok : ∀ e∈refs2261, Imp [] e.1 e.2 := by
+  simp [refs2261]
+theorem res2261 : Imp [] 2261 6 := imp_okE (e:=(2261,6)) (E:=[]) (Q:=refs2261) (Or.inl rfl) chk2261 refs2261ok
+theorem refs2268ok : ∀ e∈refs2268, Imp [] e.1 e.2 := by
+  simp [refs2268]
+theorem res2268 : Imp [] 2268 6 := imp_okE (e:=(2268,6)) (E:=[]) (Q:=refs2268) (Or.inl rfl) chk2268 refs2268ok
+theorem refs2349ok : ∀ e∈refs2349, Imp [] e.1 e.2 := by
+  simp [refs2349]
+theorem res2349 : Imp [] 2349 5 := imp_okE (e:=(2349,5)) (E:=[]) (Q:=refs2349) (Or.inl rfl) chk2349 refs2349ok
+theorem refs2375ok : ∀ e∈refs2375, Imp [] e.1 e.2 := by
+  simp [refs2375]
+theorem res2375 : Imp [] 2375 6 := imp_okE (e:=(2375,6)) (E:=[]) (Q:=refs2375) (Or.inl rfl) chk2375 refs2375ok
+theorem refs2381ok : ∀ e∈refs2381, Imp [] e.1 e.2 := by
+  simp [refs2381]
+theorem res2381 : Imp [] 2381 6 := imp_okE (e:=(2381,6)) (E:=[]) (Q:=refs2381) (Or.inl rfl) chk2381 refs2381ok
+theorem refs2389ok : ∀ e∈refs2389, Imp [] e.1 e.2 := by
+  simp [refs2389]
+theorem res2389 : Imp [] 2389 6 := imp_okE (e:=(2389,6)) (E:=[]) (Q:=refs2389) (Or.inl rfl) chk2389 refs2389ok
+theorem refs2390ok : ∀ e∈refs2390, Imp [] e.1 e.2 := by
+  simp [refs2390]
+theorem res2390 : Imp [] 2390 6 := imp_okE (e:=(2390,6)) (E:=[]) (Q:=refs2390) (Or.inl rfl) chk2390 refs2390ok
+theorem refs2396ok : ∀ e∈refs2396, Imp [] e.1 e.2 := by
+  simp [refs2396]
+theorem res2396 : Imp [] 2396 6 := imp_okE (e:=(2396,6)) (E:=[]) (Q:=refs2396) (Or.inl rfl) chk2396 refs2396ok
+theorem refs2405ok : ∀ e∈refs2405, Imp [] e.1 e.2 := by
+  simp [refs2405]
+theorem res2405 : Imp [] 2405 6 := imp_okE (e:=(2405,6)) (E:=[]) (Q:=refs2405) (Or.inl rfl) chk2405 refs2405ok
+theorem refs2420ok : ∀ e∈refs2420, Imp [] e.1 e.2 := by
+  simp [refs2420]
+theorem res2420 : Imp [] 2420 6 := imp_okE (e:=(2420,6)) (E:=[]) (Q:=refs2420) (Or.inl rfl) chk2420 refs2420ok
+theorem refs2439ok : ∀ e∈refs2439, Imp [] e.1 e.2 := by
+  simp [refs2439]
+theorem res2439 : Imp [] 2439 6 := imp_okE (e:=(2439,6)) (E:=[]) (Q:=refs2439) (Or.inl rfl) chk2439 refs2439ok
+theorem refs2446ok : ∀ e∈refs2446, Imp [] e.1 e.2 := by
+  simp [refs2446]
+theorem res2446 : Imp [] 2446 6 := imp_okE (e:=(2446,6)) (E:=[]) (Q:=refs2446) (Or.inl rfl) chk2446 refs2446ok
+theorem refs2469ok : ∀ e∈refs2469, Imp [] e.1 e.2 := by
+  simp [refs2469]
+theorem res2469 : Imp [] 2469 6 := imp_okE (e:=(2469,6)) (E:=[]) (Q:=refs2469) (Or.inl rfl) chk2469 refs2469ok
+theorem refs2476ok : ∀ e∈refs2476, Imp [] e.1 e.2 := by
+  simp [refs2476]
+theorem res2476 : Imp [] 2476 6 := imp_okE (e:=(2476,6)) (E:=[]) (Q:=refs2476) (Or.inl rfl) chk2476 refs2476ok
+theorem refs2501ok : ∀ e∈refs2501, Imp [] e.1 e.2 := by
+  simp [refs2501]
+theorem res2501 : Imp [] 2501 5 := imp_okE (e:=(2501,5)) (E:=[]) (Q:=refs2501) (Or.inl rfl) chk2501 refs2501ok
+theorem refs2508ok : ∀ e∈refs2508, Imp [] e.1 e.2 := by
+  simp [refs2508]
+theorem res2508 : Imp [] 2508 5 := imp_okE (e:=(2508,5)) (E:=[]) (Q:=refs2508) (Or.inl rfl) chk2508 refs2508ok
+theorem refs2516ok : ∀ e∈refs2516, Imp [] e.1 e.2 := by
+  simp [refs2516]
+theorem res2516 : Imp [] 2516 5 := imp_okE (e:=(2516,5)) (E:=[]) (Q:=refs2516) (Or.inl rfl) chk2516 refs2516ok
+theorem refs2637ok : ∀ e∈refs2637, Imp [] e.1 e.2 := by
+  simp [refs2637]
+theorem res2637 : Imp [] 2637 6 := imp_okE (e:=(2637,6)) (E:=[]) (Q:=refs2637) (Or.inl rfl) chk2637 refs2637ok
+theorem refs2652ok : ∀ e∈refs2652, Imp [] e.1 e.2 := by
+  simp [refs2652]
+theorem res2652 : Imp [] 2652 6 := imp_okE (e:=(2652,6)) (E:=[]) (Q:=refs2652) (Or.inl rfl) chk2652 refs2652ok
+theorem refs2661ok : ∀ e∈refs2661, Imp [] e.1 e.2 := by
+  simp [refs2661]
+theorem res2661 : Imp [] 2661 5 := imp_okE (e:=(2661,5)) (E:=[]) (Q:=refs2661) (Or.inl rfl) chk2661 refs2661ok
+theorem refs2676ok : ∀ e∈refs2676, Imp [] e.1 e.2 := by
+  simp [refs2676]
+theorem res2676 : Imp [] 2676 5 := imp_okE (e:=(2676,5)) (E:=[]) (Q:=refs2676) (Or.inl rfl) chk2676 refs2676ok
+theorem refs2853ok : ∀ e∈refs2853, Imp [] e.1 e.2 := by
+  simp [refs2853]
+theorem res2853 : Imp [] 2853 6 := imp_okE (e:=(2853,6)) (E:=[]) (Q:=refs2853) (Or.inl rfl) chk2853 refs2853ok
+theorem refs2860ok : ∀ e∈refs2860, Imp [] e.1 e.2 := by
+  simp [refs2860]
+theorem res2860 : Imp [] 2860 6 := imp_okE (e:=(2860,6)) (E:=[]) (Q:=refs2860) (Or.inl rfl) chk2860 refs2860ok
+theorem refs3117ok : ∀ e∈refs3117, Imp [] e.1 e.2 := by
+  simp [refs3117]
+theorem res3117 : Imp [] 3117 5 := imp_okE (e:=(3117,5)) (E:=[]) (Q:=refs3117) (Or.inl rfl) chk3117 refs3117ok
+theorem refs3149ok : ∀ e∈refs3149, Imp [] e.1 e.2 := by
+  simp [refs3149]
+theorem res3149 : Imp [] 3149 6 := imp_okE (e:=(3149,6)) (E:=[]) (Q:=refs3149) (Or.inl rfl) chk3149 refs3149ok
+theorem refs3157ok : ∀ e∈refs3157, Imp [] e.1 e.2 := by
+  simp [refs3157]
+theorem res3157 : Imp [] 3157 6 := imp_okE (e:=(3157,6)) (E:=[]) (Q:=refs3157) (Or.inl rfl) chk3157 refs3157ok
+theorem refs3164ok : ∀ e∈refs3164, Imp [] e.1 e.2 := by
+  simp [refs3164]
+theorem res3164 : Imp [] 3164 6 := imp_okE (e:=(3164,6)) (E:=[]) (Q:=refs3164) (Or.inl rfl) chk3164 refs3164ok
+theorem refs3173ok : ∀ e∈refs3173, Imp [] e.1 e.2 := by
+  simp [refs3173]
+theorem res3173 : Imp [] 3173 6 := imp_okE (e:=(3173,6)) (E:=[]) (Q:=refs3173) (Or.inl rfl) chk3173 refs3173ok
+theorem refs3188ok : ∀ e∈refs3188, Imp [] e.1 e.2 := by
+  simp [refs3188]
+theorem res3188 : Imp [] 3188 6 := imp_okE (e:=(3188,6)) (E:=[]) (Q:=refs3188) (Or.inl rfl) chk3188 refs3188ok
+theorem refs3213ok : ∀ e∈refs3213, Imp [] e.1 e.2 := by
+  simp [refs3213]
+theorem res3213 : Imp [] 3213 6 := imp_okE (e:=(3213,6)) (E:=[]) (Q:=refs3213) (Or.inl rfl) chk3213 refs3213ok
+theorem refs3237ok : ∀ e∈refs3237, Imp [] e.1 e.2 := by
+  simp [refs3237]
+theorem res3237 : Imp [] 3237 6 := imp_okE (e:=(3237,6)) (E:=[]) (Q:=refs3237) (Or.inl rfl) chk3237 refs3237ok
+theorem refs3244ok : ∀ e∈refs3244, Imp [] e.1 e.2 := by
+  simp [refs3244]
+theorem res3244 : Imp [] 3244 6 := imp_okE (e:=(3244,6)) (E:=[]) (Q:=refs3244) (Or.inl rfl) chk3244 refs3244ok
+theorem refs3341ok : ∀ e∈refs3341, Imp [] e.1 e.2 := by
+  simp [refs3341]
+theorem res3341 : Imp [] 3341 6 := imp_okE (e:=(3341,6)) (E:=[]) (Q:=refs3341) (Or.inl rfl) chk3341 refs3341ok
+theorem refs3349ok : ∀ e∈refs3349, Imp [] e.1 e.2 := by
+  simp [refs3349]
+theorem res3349 : Imp [] 3349 5 := imp_okE (e:=(3349,5)) (E:=[]) (Q:=refs3349) (Or.inl rfl) chk3349 refs3349ok
+theorem refs3365ok : ∀ e∈refs3365, Imp [] e.1 e.2 := by
+  simp [refs3365]
+theorem res3365 : Imp [] 3365 6 := imp_okE (e:=(3365,6)) (E:=[]) (Q:=refs3365) (Or.inl rfl) chk3365 refs3365ok
+theorem refs3597ok : ∀ e∈refs3597, Imp [] e.1 e.2 := by
+  simp [refs3597]
+theorem res3597 : Imp [] 3597 6 := imp_okE (e:=(3597,6)) (E:=[]) (Q:=refs3597) (Or.inl rfl) chk3597 refs3597ok
+theorem refs3605ok : ∀ e∈refs3605, Imp [] e.1 e.2 := by
+  simp [refs3605]
+theorem res3605 : Imp [] 3605 5 := imp_okE (e:=(3605,5)) (E:=[]) (Q:=refs3605) (Or.inl rfl) chk3605 refs3605ok
+theorem refs3621ok : ∀ e∈refs3621, Imp [] e.1 e.2 := by
+  simp [refs3621]
+theorem res3621 : Imp [] 3621 6 := imp_okE (e:=(3621,6)) (E:=[]) (Q:=refs3621) (Or.inl rfl) chk3621 refs3621ok
+theorem refs3628ok : ∀ e∈refs3628, Imp [] e.1 e.2 := by
+  simp [refs3628]
+theorem res3628 : Imp [] 3628 6 := imp_okE (e:=(3628,6)) (E:=[]) (Q:=refs3628) (Or.inl rfl) chk3628 refs3628ok
+theorem refs3684ok : ∀ e∈refs3684, Imp [] e.1 e.2 := by
+  simp [refs3684]
+theorem res3684 : Imp [] 3684 5 := imp_okE (e:=(3684,5)) (E:=[]) (Q:=refs3684) (Or.inl rfl) chk3684 refs3684ok
+theorem refs333ok : ∀ e∈refs333, Imp [] e.1 e.2 := one1 res2381
+theorem res333 : Imp [] 333 7 := imp_okE (e:=(333,7)) (E:=[]) (Q:=refs333) (Or.inl rfl) chk333 refs333ok
+theorem refs348ok : ∀ e∈refs348, Imp [] e.1 e.2 := one1 res2396
+theorem res348 : Imp [] 348 7 := imp_okE (e:=(348,7)) (E:=[]) (Q:=refs348) (Or.inl rfl) chk348 refs348ok
+theorem refs357ok : ∀ e∈refs357, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs357,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res485
+  · exact res2405
+theorem res357 : Imp [] 357 7 := imp_okE (e:=(357,7)) (E:=[]) (Q:=refs357) (Or.inl rfl) chk357 refs357ok
+theorem refs372ok : ∀ e∈refs372, Imp [] e.1 e.2 := one1 res2420
+theorem res372 : Imp [] 372 7 := imp_okE (e:=(372,7)) (E:=[]) (Q:=refs372) (Or.inl rfl) chk372 refs372ok
+theorem refs398ok : ∀ e∈refs398, Imp [] e.1 e.2 := one1 res1422
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p9 : okS refs4 4 12 (2,FF,1) = true := by decide +kernel
+theorem res398 : Imp [] 398 6 := imp_okE (e:=(398,6)) (E:=[]) (Q:=refs398) (Or.inl rfl) (by decide +kernel) refs398ok
+theorem refs412ok : ∀ e∈refs412, Imp [] e.1 e.2 := one1 res476
+theorem res412 : Imp [] 412 7 := imp_okE (e:=(412,7)) (E:=[]) (Q:=refs412) (Or.inl rfl) chk412 refs412ok
+theorem refs421ok : ∀ e∈refs421, Imp [] e.1 e.2 := one1 res2469
+theorem res421 : Imp [] 421 7 := imp_okE (e:=(421,7)) (E:=[]) (Q:=refs421) (Or.inl rfl) chk421 refs421ok
+theorem refs428ok : ∀ e∈refs428, Imp [] e.1 e.2 := one1 res2476
+theorem res428 : Imp [] 428 7 := imp_okE (e:=(428,7)) (E:=[]) (Q:=refs428) (Or.inl rfl) chk428 refs428ok
+theorem refs457ok : ∀ e∈refs457, Imp [] e.1 e.2 := one1 res461
+theorem res457 : Imp [] 457 7 := imp_okE (e:=(457,7)) (E:=[]) (Q:=refs457) (Or.inl rfl) chk457 refs457ok
+theorem refs460ok : ∀ e∈refs460, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs460,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res1484
+  · exact res2508
+  · exact res461
+  · exact res476
+theorem res460 : Imp [] 460 7 := imp_okE (e:=(460,7)) (E:=[]) (Q:=refs460) (Or.inl rfl) chk460 refs460ok
+theorem refs465ok : ∀ e∈refs465, Imp [] e.1 e.2 := one1 res469
+theorem res465 : Imp [] 465 7 := imp_okE (e:=(465,7)) (E:=[]) (Q:=refs465) (Or.inl rfl) chk465 refs465ok
+theorem refs468ok : ∀ e∈refs468, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs468,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res1492
+  · exact res2516
+  · exact res469
+  · exact res476
+theorem res468 : Imp [] 468 7 := imp_okE (e:=(468,7)) (E:=[]) (Q:=refs468) (Or.inl rfl) chk468 refs468ok
+theorem refs805ok : ∀ e∈refs805, Imp [] e.1 e.2 := one1 res2853
+theorem res805 : Imp [] 805 7 := imp_okE (e:=(805,7)) (E:=[]) (Q:=refs805) (Or.inl rfl) chk805 refs805ok
+theorem refs812ok : ∀ e∈refs812, Imp [] e.1 e.2 := one1 res2860
+theorem res812 : Imp [] 812 7 := imp_okE (e:=(812,7)) (E:=[]) (Q:=refs812) (Or.inl rfl) chk812 refs812ok
+theorem refs844ok : ∀ e∈refs844, Imp [] e.1 e.2 := one1 res876
+theorem res844 : Imp [] 844 6 := imp_okE (e:=(844,6)) (E:=[]) (Q:=refs844) (Or.inl rfl) chk844 refs844ok
+theorem refs1095ok : ∀ e∈refs1095, Imp [] e.1 e.2 := one1 res1351
+theorem res1095 : Imp [] 1095 7 := imp_okE (e:=(1095,7)) (E:=[]) (Q:=refs1095) (Or.inl rfl) chk1095 refs1095ok
+theorem refs1101ok : ∀ e∈refs1101, Imp [] e.1 e.2 := one1 res3149
+theorem res1101 : Imp [] 1101 7 := imp_okE (e:=(1101,7)) (E:=[]) (Q:=refs1101) (Or.inl rfl) chk1101 refs1101ok
+theorem refs1110ok : ∀ e∈refs1110, Imp [] e.1 e.2 := one1 res1366
+theorem res1110 : Imp [] 1110 7 := imp_okE (e:=(1110,7)) (E:=[]) (Q:=refs1110) (Or.inl rfl) chk1110 refs1110ok
+theorem refs1116ok : ∀ e∈refs1116, Imp [] e.1 e.2 := one1 res3164
+theorem res1116 : Imp [] 1116 7 := imp_okE (e:=(1116,7)) (E:=[]) (Q:=refs1116) (Or.inl rfl) chk1116 refs1116ok
+theorem refs1125ok : ∀ e∈refs1125, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1125,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1253
+  · exact res3173
+theorem res1125 : Imp [] 1125 7 := imp_okE (e:=(1125,7)) (E:=[]) (Q:=refs1125) (Or.inl rfl) chk1125 refs1125ok
+theorem refs1140ok : ∀ e∈refs1140, Imp [] e.1 e.2 := one1 res3188
+theorem res1140 : Imp [] 1140 7 := imp_okE (e:=(1140,7)) (E:=[]) (Q:=refs1140) (Or.inl rfl) chk1140 refs1140ok
+theorem refs1159ok : ∀ e∈refs1159, Imp [] e.1 e.2 := one1 res1415
+theorem res1159 : Imp [] 1159 7 := imp_okE (e:=(1159,7)) (E:=[]) (Q:=refs1159) (Or.inl rfl) chk1159 refs1159ok
+theorem refs1165ok : ∀ e∈refs1165, Imp [] e.1 e.2 := one1 res3213
+theorem res1165 : Imp [] 1165 7 := imp_okE (e:=(1165,7)) (E:=[]) (Q:=refs1165) (Or.inl rfl) chk1165 refs1165ok
+theorem refs1166ok : ∀ e∈refs1166, Imp [] e.1 e.2 := one1 res1422
+theorem res1166 : Imp [] 1166 7 := imp_okE (e:=(1166,7)) (E:=[]) (Q:=refs1166) (Or.inl rfl) chk1166 refs1166ok
+theorem refs1173ok : ∀ e∈refs1173, Imp [] e.1 e.2 := one1 res1237
+theorem res1173 : Imp [] 1173 7 := imp_okE (e:=(1173,7)) (E:=[]) (Q:=refs1173) (Or.inl rfl) chk1173 refs1173ok
+theorem refs1180ok : ∀ e∈refs1180, Imp [] e.1 e.2 := one1 res1244
+theorem res1180 : Imp [] 1180 7 := imp_okE (e:=(1180,7)) (E:=[]) (Q:=refs1180) (Or.inl rfl) chk1180 refs1180ok
+theorem refs1189ok : ∀ e∈refs1189, Imp [] e.1 e.2 := one1 res3237
+theorem res1189 : Imp [] 1189 7 := imp_okE (e:=(1189,7)) (E:=[]) (Q:=refs1189) (Or.inl rfl) chk1189 refs1189ok
+theorem refs1196ok : ∀ e∈refs1196, Imp [] e.1 e.2 := one1 res3244
+theorem res1196 : Imp [] 1196 7 := imp_okE (e:=(1196,7)) (E:=[]) (Q:=refs1196) (Or.inl rfl) chk1196 refs1196ok
+theorem refs1219ok : ∀ e∈refs1219, Imp [] e.1 e.2 := one1 res1235
+theorem res1219 : Imp [] 1219 6 := imp_okE (e:=(1219,6)) (E:=[]) (Q:=refs1219) (Or.inl rfl) chk1219 refs1219ok
+theorem refs1225ok : ∀ e∈refs1225, Imp [] e.1 e.2 := one1 res1229
+theorem res1225 : Imp [] 1225 7 := imp_okE (e:=(1225,7)) (E:=[]) (Q:=refs1225) (Or.inl rfl) chk1225 refs1225ok
+theorem refs1233ok : ∀ e∈refs1233, Imp [] e.1 e.2 := one1 res1237
+theorem res1233 : Imp [] 1233 7 := imp_okE (e:=(1233,7)) (E:=[]) (Q:=refs1233) (Or.inl rfl) chk1233 refs1233ok
+theorem refs1287ok : ∀ e∈refs1287, Imp [] e.1 e.2 := one1 res1415
+theorem res1287 : Imp [] 1287 7 := imp_okE (e:=(1287,7)) (E:=[]) (Q:=refs1287) (Or.inl rfl) chk1287 refs1287ok
+theorem refs1293ok : ∀ e∈refs1293, Imp [] e.1 e.2 := one1 res3341
+theorem res1293 : Imp [] 1293 7 := imp_okE (e:=(1293,7)) (E:=[]) (Q:=refs1293) (Or.inl rfl) chk1293 refs1293ok
+theorem refs1301ok : ∀ e∈refs1301, Imp [] e.1 e.2 := one1 res3349
+theorem res1301 : Imp [] 1301 6 := imp_okE (e:=(1301,6)) (E:=[]) (Q:=refs1301) (Or.inl rfl) chk1301 refs1301ok
+theorem refs1308ok : ∀ e∈refs1308, Imp [] e.1 e.2 := by
+  simp [refs1308]
+theorem res1308 : Imp [] 1308 6 := imp_okE (e:=(1308,6)) (E:=[]) (Q:=refs1308) (Or.inl rfl) chk1308 refs1308ok
+theorem refs1317ok : ∀ e∈refs1317, Imp [] e.1 e.2 := one1 res3365
+theorem res1317 : Imp [] 1317 7 := imp_okE (e:=(1317,7)) (E:=[]) (Q:=refs1317) (Or.inl rfl) chk1317 refs1317ok
+theorem refs1349ok : ∀ e∈refs1349, Imp [] e.1 e.2 := one1 res1351
+theorem res1349 : Imp [] 1349 7 := imp_okE (e:=(1349,7)) (E:=[]) (Q:=refs1349) (Or.inl rfl) chk1349 refs1349ok
+theorem refs1364ok : ∀ e∈refs1364, Imp [] e.1 e.2 := one1 res1366
+theorem res1364 : Imp [] 1364 7 := imp_okE (e:=(1364,7)) (E:=[]) (Q:=refs1364) (Or.inl rfl) chk1364 refs1364ok
+theorem refs1413ok : ∀ e∈refs1413, Imp [] e.1 e.2 := one1 res1421
+theorem res1413 : Imp [] 1413 7 := imp_okE (e:=(1413,7)) (E:=[]) (Q:=refs1413) (Or.inl rfl) chk1413 refs1413ok
+theorem refs1417ok : ∀ e∈refs1417, Imp [] e.1 e.2 := one1 res1421
+theorem res1417 : Imp [] 1417 7 := imp_okE (e:=(1417,7)) (E:=[]) (Q:=refs1417) (Or.inl rfl) chk1417 refs1417ok
+theorem refs1420ok : ∀ e∈refs1420, Imp [] e.1 e.2 := one1 res1422
+theorem res1420 : Imp [] 1420 7 := imp_okE (e:=(1420,7)) (E:=[]) (Q:=refs1420) (Or.inl rfl) chk1420 refs1420ok
+theorem refs1441ok : ∀ e∈refs1441, Imp [] e.1 e.2 := by
+  simp [refs1441]
+theorem res1441 : Imp [] 1441 6 := imp_okE (e:=(1441,6)) (E:=[]) (Q:=refs1441) (Or.inl rfl) chk1441 refs1441ok
+theorem refs1549ok : ∀ e∈refs1549, Imp [] e.1 e.2 := one1 res3597
+theorem res1549 : Imp [] 1549 7 := imp_okE (e:=(1549,7)) (E:=[]) (Q:=refs1549) (Or.inl rfl) chk1549 refs1549ok
+theorem refs1557ok : ∀ e∈refs1557, Imp [] e.1 e.2 := one1 res3605
+theorem res1557 : Imp [] 1557 6 := imp_okE (e:=(1557,6)) (E:=[]) (Q:=refs1557) (Or.inl rfl) chk1557 refs1557ok
+theorem refs1564ok : ∀ e∈refs1564, Imp [] e.1 e.2 := one1 res1628
+theorem res1564 : Imp [] 1564 7 := imp_okE (e:=(1564,7)) (E:=[]) (Q:=refs1564) (Or.inl rfl) chk1564 refs1564ok
+theorem refs1573ok : ∀ e∈refs1573, Imp [] e.1 e.2 := one1 res3621
+theorem res1573 : Imp [] 1573 7 := imp_okE (e:=(1573,7)) (E:=[]) (Q:=refs1573) (Or.inl rfl) chk1573 refs1573ok
+theorem refs1580ok : ∀ e∈refs1580, Imp [] e.1 e.2 := one1 res3628
+theorem res1580 : Imp [] 1580 7 := imp_okE (e:=(1580,7)) (E:=[]) (Q:=refs1580) (Or.inl rfl) chk1580 refs1580ok
+theorem refs1605ok : ∀ e∈refs1605, Imp [] e.1 e.2 := one1 res1613
+theorem res1605 : Imp [] 1605 7 := imp_okE (e:=(1605,7)) (E:=[]) (Q:=refs1605) (Or.inl rfl) chk1605 refs1605ok
+theorem refs1609ok : ∀ e∈refs1609, Imp [] e.1 e.2 := one1 res1613
+theorem res1609 : Imp [] 1609 7 := imp_okE (e:=(1609,7)) (E:=[]) (Q:=refs1609) (Or.inl rfl) chk1609 refs1609ok
+theorem refs1620ok : ∀ e∈refs1620, Imp [] e.1 e.2 := one1 res1628
+theorem res1620 : Imp [] 1620 7 := imp_okE (e:=(1620,7)) (E:=[]) (Q:=refs1620) (Or.inl rfl) chk1620 refs1620ok
+theorem refs1804ok : ∀ e∈refs1804, Imp [] e.1 e.2 := by
+  simp [refs1804]
+theorem res1804 : Imp [] 1804 6 := imp_okE (e:=(1804,6)) (E:=[]) (Q:=refs1804) (Or.inl rfl) chk1804 refs1804ok
+theorem refs1825ok : ∀ e∈refs1825, Imp [] e.1 e.2 := one1 res1833
+theorem res1825 : Imp [] 1825 6 := imp_okE (e:=(1825,6)) (E:=[]) (Q:=refs1825) (Or.inl rfl) chk1825 refs1825ok
+theorem refs2119ok : ∀ e∈refs2119, Imp [] e.1 e.2 := one1 res2375
+theorem res2119 : Imp [] 2119 7 := imp_okE (e:=(2119,7)) (E:=[]) (Q:=refs2119) (Or.inl rfl) chk2119 refs2119ok
+theorem refs2125ok : ∀ e∈refs2125, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2125,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res2253
+  · exact res2381
+  · exact res2637
+  · exact res3149
+theorem res2125 : Imp [] 2125 8 := imp_okE (e:=(2125,8)) (E:=[]) (Q:=refs2125) (Or.inl rfl) chk2125 refs2125ok
+theorem refs2134ok : ∀ e∈refs2134, Imp [] e.1 e.2 := one1 res2390
+theorem res2134 : Imp [] 2134 7 := imp_okE (e:=(2134,7)) (E:=[]) (Q:=refs2134) (Or.inl rfl) chk2134 refs2134ok
+theorem refs2149ok : ∀ e∈refs2149, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2149,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2661
+  · exact res2405
+  · exact res3173
+theorem res2149 : Imp [] 2149 7 := imp_okE (e:=(2149,7)) (E:=[]) (Q:=refs2149) (Or.inl rfl) chk2149 refs2149ok
+theorem refs2164ok : ∀ e∈refs2164, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2164,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2676
+  · exact res2420
+  · exact res3188
+theorem res2164 : Imp [] 2164 7 := imp_okE (e:=(2164,7)) (E:=[]) (Q:=refs2164) (Or.inl rfl) chk2164 refs2164ok
+theorem refs2183ok : ∀ e∈refs2183, Imp [] e.1 e.2 := one1 res2439
+theorem res2183 : Imp [] 2183 7 := imp_okE (e:=(2183,7)) (E:=[]) (Q:=refs2183) (Or.inl rfl) chk2183 refs2183ok
+theorem refs2190ok : ∀ e∈refs2190, Imp [] e.1 e.2 := one1 res2446
+theorem res2190 : Imp [] 2190 7 := imp_okE (e:=(2190,7)) (E:=[]) (Q:=refs2190) (Or.inl rfl) chk2190 refs2190ok
+theorem refs2197ok : ∀ e∈refs2197, Imp [] e.1 e.2 := one1 res2261
+theorem res2197 : Imp [] 2197 7 := imp_okE (e:=(2197,7)) (E:=[]) (Q:=refs2197) (Or.inl rfl) chk2197 refs2197ok
+theorem refs2204ok : ∀ e∈refs2204, Imp [] e.1 e.2 := one1 res2268
+theorem res2204 : Imp [] 2204 7 := imp_okE (e:=(2204,7)) (E:=[]) (Q:=refs2204) (Or.inl rfl) chk2204 refs2204ok
+theorem refs2243ok : ∀ e∈refs2243, Imp [] e.1 e.2 := one1 res2259
+theorem res2243 : Imp [] 2243 6 := imp_okE (e:=(2243,6)) (E:=[]) (Q:=refs2243) (Or.inl rfl) chk2243 refs2243ok
+theorem refs2245ok : ∀ e∈refs2245, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2245,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2501
+  · exact res2253
+  · exact res2261
+theorem res2245 : Imp [] 2245 7 := imp_okE (e:=(2245,7)) (E:=[]) (Q:=refs2245) (Or.inl rfl) chk2245 refs2245ok
+theorem refs2252ok : ∀ e∈refs2252, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2252,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2508
+  · exact res2253
+  · exact res2268
+theorem res2252 : Imp [] 2252 7 := imp_okE (e:=(2252,7)) (E:=[]) (Q:=refs2252) (Or.inl rfl) chk2252 refs2252ok
+theorem refs2260ok : ∀ e∈refs2260, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2260,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2516
+  · exact res2261
+  · exact res2268
+theorem res2260 : Imp [] 2260 7 := imp_okE (e:=(2260,7)) (E:=[]) (Q:=refs2260) (Or.inl rfl) chk2260 refs2260ok
+theorem refs2311ok : ∀ e∈refs2311, Imp [] e.1 e.2 := one1 res2439
+theorem res2311 : Imp [] 2311 7 := imp_okE (e:=(2311,7)) (E:=[]) (Q:=refs2311) (Or.inl rfl) chk2311 refs2311ok
+theorem refs2317ok : ∀ e∈refs2317, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2317,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2349
+  · exact res2381
+  · exact res3341
+theorem res2317 : Imp [] 2317 7 := imp_okE (e:=(2317,7)) (E:=[]) (Q:=refs2317) (Or.inl rfl) chk2317 refs2317ok
+theorem refs2325ok : ∀ e∈refs2325, Imp [] e.1 e.2 := one1 res2389
+theorem res2325 : Imp [] 2325 7 := imp_okE (e:=(2325,7)) (E:=[]) (Q:=refs2325) (Or.inl rfl) chk2325 refs2325ok
+theorem refs2341ok : ∀ e∈refs2341, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2341,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res2405
+  · exact res2469
+  · exact res2853
+  · exact res3365
+theorem res2341 : Imp [] 2341 8 := imp_okE (e:=(2341,8)) (E:=[]) (Q:=refs2341) (Or.inl rfl) chk2341 refs2341ok
+theorem refs2348ok : ∀ e∈refs2348, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2348,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2349
+  · exact res2476
+  · exact res2860
+theorem res2348 : Imp [] 2348 7 := imp_okE (e:=(2348,7)) (E:=[]) (Q:=refs2348) (Or.inl rfl) chk2348 refs2348ok
+theorem refs2356ok : ∀ e∈refs2356, Imp [] e.1 e.2 := one1 res2420
+theorem res2356 : Imp [] 2356 7 := imp_okE (e:=(2356,7)) (E:=[]) (Q:=refs2356) (Or.inl rfl) chk2356 refs2356ok
+theorem refs2373ok : ∀ e∈refs2373, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2373,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res2375
+  · exact res2381
+  · exact res2389
+  · exact res2405
+theorem res2373 : Imp [] 2373 8 := imp_okE (e:=(2373,8)) (E:=[]) (Q:=refs2373) (Or.inl rfl) chk2373 refs2373ok
+theorem refs2380ok : ∀ e∈refs2380, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2380,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2508
+  · exact res2381
+  · exact res2396
+theorem res2380 : Imp [] 2380 7 := imp_okE (e:=(2380,7)) (E:=[]) (Q:=refs2380) (Or.inl rfl) chk2380 refs2380ok
+theorem refs2385ok : ∀ e∈refs2385, Imp [] e.1 e.2 := one1 res2389
+theorem res2385 : Imp [] 2385 7 := imp_okE (e:=(2385,7)) (E:=[]) (Q:=refs2385) (Or.inl rfl) chk2385 refs2385ok
+theorem refs2388ok : ∀ e∈refs2388, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2388,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res2389
+  · exact res2390
+  · exact res2396
+  · exact res2420
+theorem res2388 : Imp [] 2388 8 := imp_okE (e:=(2388,8)) (E:=[]) (Q:=refs2388) (Or.inl rfl) chk2388 refs2388ok
+theorem refs2401ok : ∀ e∈refs2401, Imp [] e.1 e.2 := one1 res2405
+theorem res2401 : Imp [] 2401 7 := imp_okE (e:=(2401,7)) (E:=[]) (Q:=refs2401) (Or.inl rfl) chk2401 refs2401ok
+theorem refs2437ok : ∀ e∈refs2437, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2437,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2501
+  · exact res2439
+  · exact res2469
+theorem res2437 : Imp [] 2437 7 := imp_okE (e:=(2437,7)) (E:=[]) (Q:=refs2437) (Or.inl rfl) chk2437 refs2437ok
+theorem refs2444ok : ∀ e∈refs2444, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2444,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2508
+  · exact res2446
+  · exact res2476
+theorem res2444 : Imp [] 2444 7 := imp_okE (e:=(2444,7)) (E:=[]) (Q:=refs2444) (Or.inl rfl) chk2444 refs2444ok
+theorem refs2581ok : ∀ e∈refs2581, Imp [] e.1 e.2 := by
+  simp [refs2581]
+theorem res2581 : Imp [] 2581 6 := imp_okE (e:=(2581,6)) (E:=[]) (Q:=refs2581) (Or.inl rfl) chk2581 refs2581ok
+theorem refs2629ok : ∀ e∈refs2629, Imp [] e.1 e.2 := one1 res2637
+theorem res2629 : Imp [] 2629 7 := imp_okE (e:=(2629,7)) (E:=[]) (Q:=refs2629) (Or.inl rfl) chk2629 refs2629ok
+theorem refs2644ok : ∀ e∈refs2644, Imp [] e.1 e.2 := one1 res2652
+theorem res2644 : Imp [] 2644 7 := imp_okE (e:=(2644,7)) (E:=[]) (Q:=refs2644) (Or.inl rfl) chk2644 refs2644ok
+theorem refs2821ok : ∀ e∈refs2821, Imp [] e.1 e.2 := one1 res2853
+theorem res2821 : Imp [] 2821 7 := imp_okE (e:=(2821,7)) (E:=[]) (Q:=refs2821) (Or.inl rfl) chk2821 refs2821ok
+theorem refs2822ok : ∀ e∈refs2822, Imp [] e.1 e.2 := by
+  simp [refs2822]
+theorem res2822 : Imp [] 2822 6 := imp_okE (e:=(2822,6)) (E:=[]) (Q:=refs2822) (Or.inl rfl) chk2822 refs2822ok
+theorem refs2849ok : ∀ e∈refs2849, Imp [] e.1 e.2 := one1 res2853
+theorem res2849 : Imp [] 2849 7 := imp_okE (e:=(2849,7)) (E:=[]) (Q:=refs2849) (Or.inl rfl) chk2849 refs2849ok
+theorem refs2852ok : ∀ e∈refs2852, Imp [] e.1 e.2 := one1 res2860
+theorem res2852 : Imp [] 2852 7 := imp_okE (e:=(2852,7)) (E:=[]) (Q:=refs2852) (Or.inl rfl) chk2852 refs2852ok
+theorem refs3079ok : ∀ e∈refs3079, Imp [] e.1 e.2 := by
+  simp [refs3079]
+theorem res3079 : Imp [] 3079 6 := imp_okE (e:=(3079,6)) (E:=[]) (Q:=refs3079) (Or.inl rfl) chk3079 refs3079ok
+theorem refs3085ok : ∀ e∈refs3085, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3085,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res3149
+  · exact res3213
+  · exact res3341
+  · exact res3597
+theorem res3085 : Imp [] 3085 8 := imp_okE (e:=(3085,8)) (E:=[]) (Q:=refs3085) (Or.inl rfl) chk3085 refs3085ok
+theorem refs3093ok : ∀ e∈refs3093, Imp [] e.1 e.2 := one1 res3157
+theorem res3093 : Imp [] 3093 7 := imp_okE (e:=(3093,7)) (E:=[]) (Q:=refs3093) (Or.inl rfl) chk3093 refs3093ok
+theorem refs3109ok : ∀ e∈refs3109, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3109,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res3173
+  · exact res3237
+  · exact res3365
+  · exact res3621
+theorem res3109 : Imp [] 3109 8 := imp_okE (e:=(3109,8)) (E:=[]) (Q:=refs3109) (Or.inl rfl) chk3109 refs3109ok
+theorem refs3116ok : ∀ e∈refs3116, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3116,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res3117
+  · exact res3244
+  · exact res3628
+theorem res3116 : Imp [] 3116 7 := imp_okE (e:=(3116,7)) (E:=[]) (Q:=refs3116) (Or.inl rfl) chk3116 refs3116ok
+theorem refs3124ok : ∀ e∈refs3124, Imp [] e.1 e.2 := one1 res3188
+theorem res3124 : Imp [] 3124 7 := imp_okE (e:=(3124,7)) (E:=[]) (Q:=refs3124) (Or.inl rfl) chk3124 refs3124ok
+theorem refs3139ok : ∀ e∈refs3139, Imp [] e.1 e.2 := by
+  simp [refs3139]
+theorem res3139 : Imp [] 3139 6 := imp_okE (e:=(3139,6)) (E:=[]) (Q:=refs3139) (Or.inl rfl) chk3139 refs3139ok
+theorem refs3141ok : ∀ e∈refs3141, Imp [] e.1 e.2 := one1 res3173
+theorem res3141 : Imp [] 3141 7 := imp_okE (e:=(3141,7)) (E:=[]) (Q:=refs3141) (Or.inl rfl) chk3141 refs3141ok
+theorem refs3153ok : ∀ e∈refs3153, Imp [] e.1 e.2 := one1 res3157
+theorem res3153 : Imp [] 3153 7 := imp_okE (e:=(3153,7)) (E:=[]) (Q:=refs3153) (Or.inl rfl) chk3153 refs3153ok
+theorem refs3156ok : ∀ e∈refs3156, Imp [] e.1 e.2 := one1 res3188
+theorem res3156 : Imp [] 3156 7 := imp_okE (e:=(3156,7)) (E:=[]) (Q:=refs3156) (Or.inl rfl) chk3156 refs3156ok
+theorem refs3169ok : ∀ e∈refs3169, Imp [] e.1 e.2 := one1 res3173
+theorem res3169 : Imp [] 3169 7 := imp_okE (e:=(3169,7)) (E:=[]) (Q:=refs3169) (Or.inl rfl) chk3169 refs3169ok
+theorem refs3203ok : ∀ e∈refs3203, Imp [] e.1 e.2 := by
+  simp [refs3203]
+theorem res3203 : Imp [] 3203 6 := imp_okE (e:=(3203,6)) (E:=[]) (Q:=refs3203) (Or.inl rfl) chk3203 refs3203ok
+theorem refs3205ok : ∀ e∈refs3205, Imp [] e.1 e.2 := one1 res3237
+theorem res3205 : Imp [] 3205 7 := imp_okE (e:=(3205,7)) (E:=[]) (Q:=refs3205) (Or.inl rfl) chk3205 refs3205ok
+theorem refs3209ok : ∀ e∈refs3209, Imp [] e.1 e.2 := one1 res3213
+theorem res3209 : Imp [] 3209 7 := imp_okE (e:=(3209,7)) (E:=[]) (Q:=refs3209) (Or.inl rfl) chk3209 refs3209ok
+theorem refs3212ok : ∀ e∈refs3212, Imp [] e.1 e.2 := one1 res3244
+theorem res3212 : Imp [] 3212 7 := imp_okE (e:=(3212,7)) (E:=[]) (Q:=refs3212) (Or.inl rfl) chk3212 refs3212ok
+theorem refs3333ok : ∀ e∈refs3333, Imp [] e.1 e.2 := one1 res3365
+theorem res3333 : Imp [] 3333 7 := imp_okE (e:=(3333,7)) (E:=[]) (Q:=refs3333) (Or.inl rfl) chk3333 refs3333ok
+theorem refs3587ok : ∀ e∈refs3587, Imp [] e.1 e.2 := by
+  simp [refs3587]
+theorem res3587 : Imp [] 3587 6 := imp_okE (e:=(3587,6)) (E:=[]) (Q:=refs3587) (Or.inl rfl) chk3587 refs3587ok
+theorem refs3617ok : ∀ e∈refs3617, Imp [] e.1 e.2 := one1 res3621
+theorem res3617 : Imp [] 3617 7 := imp_okE (e:=(3617,7)) (E:=[]) (Q:=refs3617) (Or.inl rfl) chk3617 refs3617ok
+theorem refs3620ok : ∀ e∈refs3620, Imp [] e.1 e.2 := one1 res3628
+theorem res3620 : Imp [] 3620 7 := imp_okE (e:=(3620,7)) (E:=[]) (Q:=refs3620) (Or.inl rfl) chk3620 refs3620ok
+theorem refs201ok : ∀ e∈refs201, Imp [] e.1 e.2 := one1 res1225
+theorem res201 : Imp [] 201 8 := imp_okE (e:=(201,8)) (E:=[]) (Q:=refs201) (Or.inl rfl) chk201 refs201ok
+theorem refs209ok : ∀ e∈refs209, Imp [] e.1 e.2 := one1 res1233
+theorem res209 : Imp [] 209 8 := imp_okE (e:=(209,8)) (E:=[]) (Q:=refs209) (Or.inl rfl) chk209 refs209ok
+theorem refs263ok : ∀ e∈refs263, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs263,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2375
+  · exact res2439
+  · exact res1287
+theorem res263 : Imp [] 263 8 := imp_okE (e:=(263,8)) (E:=[]) (Q:=refs263) (Or.inl rfl) chk263 refs263ok
+theorem refs278ok : ∀ e∈refs278, Imp [] e.1 e.2 := one1 res2390
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p10 : okS refs4 4 12 (3,FF,1) = true := by decide +kernel
+theorem res278 : Imp [] 278 7 := imp_okE (e:=(278,7)) (E:=[]) (Q:=refs278) (Or.inl rfl) (by decide +kernel) refs278ok
+theorem refs284ok : ∀ e∈refs284, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs284,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res348
+  · exact res412
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p11 : okS refs4 4 12 (4,FF,1) = true := by decide +kernel
+theorem res284 : Imp [] 284 8 := imp_okE (e:=(284,8)) (E:=[]) (Q:=refs284) (Or.inl rfl) (by decide +kernel) refs284ok
+theorem refs291ok : ∀ e∈refs291, Imp [] e.1 e.2 := by
+  simp [refs291]
+theorem res291 : Imp [] 291 6 := imp_okE (e:=(291,6)) (E:=[]) (Q:=refs291) (Or.inl rfl) chk291 refs291ok
+theorem refs293ok : ∀ e∈refs293, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs293,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl
+  · exact res357
+  · exact res421
+  · exact res805
+  · exact res1317
+  · exact res2341
+theorem res293 : Imp [] 293 9 := imp_okE (e:=(293,9)) (E:=[]) (Q:=refs293) (Or.inl rfl) chk293 refs293ok
+theorem refs300ok : ∀ e∈refs300, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs300,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res812
+  · exact res2348
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p12 : okS refs4 4 12 (5,FF,1) = true := by decide +kernel
+theorem res300 : Imp [] 300 8 := imp_okE (e:=(300,8)) (E:=[]) (Q:=refs300) (Or.inl rfl) (by decide +kernel) refs300ok
+theorem refs323ok : ∀ e∈refs323, Imp [] e.1 e.2 := one1 res2375
+theorem res323 : Imp [] 323 7 := imp_okE (e:=(323,7)) (E:=[]) (Q:=refs323) (Or.inl rfl) chk323 refs323ok
+theorem refs325ok : ∀ e∈refs325, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs325,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res469
+  · exact res1351
+  · exact res333
+  · exact res357
+  · exact res1349
+  · exact res2373
+theorem res325 : Imp [] 325 9 := imp_okE (e:=(325,9)) (E:=[]) (Q:=refs325) (Or.inl rfl) chk325 refs325ok
+theorem refs332ok : ∀ e∈refs332, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs332,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res460
+  · exact res2380
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p13 : okS refs4 4 12 (6,FF,1) = true := by decide +kernel
+theorem res332 : Imp [] 332 8 := imp_okE (e:=(332,8)) (E:=[]) (Q:=refs332) (Or.inl rfl) (by decide +kernel) refs332ok
+theorem refs340ok : ∀ e∈refs340, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs340,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res469
+  · exact res1366
+  · exact res348
+  · exact res372
+  · exact res468
+  · exact res1364
+  · exact res2388
+theorem res340 : Imp [] 340 9 := imp_okE (e:=(340,9)) (E:=[]) (Q:=refs340) (Or.inl rfl) chk340 refs340ok
+theorem refs353ok : ∀ e∈refs353, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs353,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res357
+  · exact res2401
+theorem res353 : Imp [] 353 8 := imp_okE (e:=(353,8)) (E:=[]) (Q:=refs353) (Or.inl rfl) chk353 refs353ok
+theorem refs396ok : ∀ e∈refs396, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs396,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res461
+  · exact res1421
+  · exact res1422
+  · exact res2446
+  · exact res412
+  · exact res428
+  · exact res460
+  · exact res2444
+theorem res396 : Imp [] 396 9 := imp_okE (e:=(396,9)) (E:=[]) (Q:=refs396) (Or.inl rfl) chk396 refs396ok
+theorem refs404ok : ∀ e∈refs404, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs404,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res412
+  · exact res468
+theorem res404 : Imp [] 404 8 := imp_okE (e:=(404,8)) (E:=[]) (Q:=refs404) (Or.inl rfl) chk404 refs404ok
+theorem refs417ok : ∀ e∈refs417, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs417,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1441
+  · exact res2469
+  · exact res421
+theorem res417 : Imp [] 417 8 := imp_okE (e:=(417,8)) (E:=[]) (Q:=refs417) (Or.inl rfl) chk417 refs417ok
+theorem refs780ok : ∀ e∈refs780, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs780,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res844
+  · exact res1804
+  · exact res812
+theorem res780 : Imp [] 780 8 := imp_okE (e:=(780,8)) (E:=[]) (Q:=refs780) (Or.inl rfl) chk780 refs780ok
+theorem refs801ok : ∀ e∈refs801, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs801,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1825
+  · exact res805
+  · exact res2849
+theorem res801 : Imp [] 801 8 := imp_okE (e:=(801,8)) (E:=[]) (Q:=refs801) (Or.inl rfl) chk801 refs801ok
+theorem refs1061ok : ∀ e∈refs1061, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1061,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl
+  · exact res1125
+  · exact res1189
+  · exact res1317
+  · exact res1573
+  · exact res3109
+theorem res1061 : Imp [] 1061 9 := imp_okE (e:=(1061,9)) (E:=[]) (Q:=refs1061) (Or.inl rfl) chk1061 refs1061ok
+theorem refs1091ok : ∀ e∈refs1091, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1091,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1219
+  · exact res3139
+  · exact res1095
+theorem res1091 : Imp [] 1091 8 := imp_okE (e:=(1091,8)) (E:=[]) (Q:=refs1091) (Or.inl rfl) chk1091 refs1091ok
+theorem refs1093ok : ∀ e∈refs1093, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1093,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1229
+  · exact res1237
+  · exact res3157
+  · exact res1095
+  · exact res1101
+  · exact res1125
+  · exact res1349
+  · exact res1605
+  · exact res3141
+theorem res1093 : Imp [] 1093 9 := imp_okE (e:=(1093,9)) (E:=[]) (Q:=refs1093) (Or.inl rfl) chk1093 refs1093ok
+theorem refs1097ok : ∀ e∈refs1097, Imp [] e.1 e.2 := one1 res1609
+theorem res1097 : Imp [] 1097 8 := imp_okE (e:=(1097,8)) (E:=[]) (Q:=refs1097) (Or.inl rfl) chk1097 refs1097ok
+theorem refs1108ok : ∀ e∈refs1108, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1108,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1237
+  · exact res1244
+  · exact res3157
+  · exact res1110
+  · exact res1116
+  · exact res1140
+  · exact res1364
+  · exact res1620
+  · exact res3156
+theorem res1108 : Imp [] 1108 9 := imp_okE (e:=(1108,9)) (E:=[]) (Q:=refs1108) (Or.inl rfl) chk1108 refs1108ok
+theorem refs1121ok : ∀ e∈refs1121, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1121,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1125
+  · exact res3169
+theorem res1121 : Imp [] 1121 8 := imp_okE (e:=(1121,8)) (E:=[]) (Q:=refs1121) (Or.inl rfl) chk1121 refs1121ok
+theorem refs1155ok : ∀ e∈refs1155, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1155,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1219
+  · exact res3203
+  · exact res1159
+theorem res1155 : Imp [] 1155 8 := imp_okE (e:=(1155,8)) (E:=[]) (Q:=refs1155) (Or.inl rfl) chk1155 refs1155ok
+theorem refs1157ok : ∀ e∈refs1157, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1157,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1237
+  · exact res3213
+  · exact res1159
+  · exact res1165
+  · exact res1173
+  · exact res1189
+  · exact res1413
+  · exact res3205
+theorem res1157 : Imp [] 1157 9 := imp_okE (e:=(1157,9)) (E:=[]) (Q:=refs1157) (Or.inl rfl) chk1157 refs1157ok
+theorem refs1161ok : ∀ e∈refs1161, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1161,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1417
+  · exact res3209
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p14 : okS refs4 4 12 (7,FF,1) = true := by decide +kernel
+theorem res1161 : Imp [] 1161 8 := imp_okE (e:=(1161,8)) (E:=[]) (Q:=refs1161) (Or.inl rfl) (by decide +kernel) refs1161ok
+theorem refs1164ok : ∀ e∈refs1164, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1164,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1244
+  · exact res3213
+  · exact res1165
+  · exact res1166
+  · exact res1180
+  · exact res1196
+  · exact res1420
+  · exact res3212
+theorem res1164 : Imp [] 1164 9 := imp_okE (e:=(1164,9)) (E:=[]) (Q:=refs1164) (Or.inl rfl) chk1164 refs1164ok
+theorem refs1185ok : ∀ e∈refs1185, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1185,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1441
+  · exact res3237
+  · exact res1189
+theorem res1185 : Imp [] 1185 8 := imp_okE (e:=(1185,8)) (E:=[]) (Q:=refs1185) (Or.inl rfl) chk1185 refs1185ok
+theorem refs1286ok : ∀ e∈refs1286, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1286,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1422
+  · exact res1287
+theorem res1286 : Imp [] 1286 8 := imp_okE (e:=(1286,8)) (E:=[]) (Q:=refs1286) (Or.inl rfl) chk1286 refs1286ok
+theorem refs1300ok : ∀ e∈refs1300, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1300,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1301
+  · exact res1308
+  · exact res1364
+theorem res1300 : Imp [] 1300 8 := imp_okE (e:=(1300,8)) (E:=[]) (Q:=refs1300) (Or.inl rfl) chk1300 refs1300ok
+theorem refs1313ok : ∀ e∈refs1313, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1313,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1441
+  · exact res1825
+  · exact res1317
+theorem res1313 : Imp [] 1313 8 := imp_okE (e:=(1313,8)) (E:=[]) (Q:=refs1313) (Or.inl rfl) chk1313 refs1313ok
+theorem refs1409ok : ∀ e∈refs1409, Imp [] e.1 e.2 := one1 res1417
+theorem res1409 : Imp [] 1409 8 := imp_okE (e:=(1409,8)) (E:=[]) (Q:=refs1409) (Or.inl rfl) chk1409 refs1409ok
+theorem refs1548ok : ∀ e∈refs1548, Imp [] e.1 e.2 := one1 res1580
+theorem res1548 : Imp [] 1548 8 := imp_okE (e:=(1548,8)) (E:=[]) (Q:=refs1548) (Or.inl rfl) chk1548 refs1548ok
+theorem refs1556ok : ∀ e∈refs1556, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1556,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1557
+  · exact res1564
+  · exact res1620
+theorem res1556 : Imp [] 1556 8 := imp_okE (e:=(1556,8)) (E:=[]) (Q:=refs1556) (Or.inl rfl) chk1556 refs1556ok
+theorem refs1569ok : ∀ e∈refs1569, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1569,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res1825
+  · exact res1573
+  · exact res3617
+theorem res1569 : Imp [] 1569 8 := imp_okE (e:=(1569,8)) (E:=[]) (Q:=refs1569) (Or.inl rfl) chk1569 refs1569ok
+theorem refs1572ok : ∀ e∈refs1572, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1572,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1573
+  · exact res1580
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p15 : okS refs4 4 12 (8,FF,1) = true := by decide +kernel
+theorem res1572 : Imp [] 1572 8 := imp_okE (e:=(1572,8)) (E:=[]) (Q:=refs1572) (Or.inl rfl) (by decide +kernel) refs1572ok
+theorem refs1601ok : ∀ e∈refs1601, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1601,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1605
+  · exact res1609
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p16 : okS refs4 4 12 (9,FF,1) = true := by decide +kernel
+theorem res1601 : Imp [] 1601 8 := imp_okE (e:=(1601,8)) (E:=[]) (Q:=refs1601) (Or.inl rfl) (by decide +kernel) refs1601ok
+theorem refs2115ok : ∀ e∈refs2115, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2115,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2243
+  · exact res3139
+  · exact res2119
+theorem res2115 : Imp [] 2115 8 := imp_okE (e:=(2115,8)) (E:=[]) (Q:=refs2115) (Or.inl rfl) chk2115 refs2115ok
+theorem refs2117ok : ∀ e∈refs2117, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2117,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2149
+  · exact res2245
+  · exact res2629
+  · exact res3141
+  · exact res2125
+  · exact res2373
+theorem res2117 : Imp [] 2117 9 := imp_okE (e:=(2117,9)) (E:=[]) (Q:=refs2117) (Or.inl rfl) chk2117 refs2117ok
+theorem refs2132ok : ∀ e∈refs2132, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2132,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl
+  · exact res2164
+  · exact res2260
+  · exact res2644
+  · exact res3156
+  · exact res2388
+theorem res2132 : Imp [] 2132 9 := imp_okE (e:=(2132,9)) (E:=[]) (Q:=refs2132) (Or.inl rfl) chk2132 refs2132ok
+theorem refs2179ok : ∀ e∈refs2179, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2179,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2243
+  · exact res3203
+  · exact res2183
+theorem res2179 : Imp [] 2179 8 := imp_okE (e:=(2179,8)) (E:=[]) (Q:=refs2179) (Or.inl rfl) chk2179 refs2179ok
+theorem refs2181ok : ∀ e∈refs2181, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2181,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2253
+  · exact res2469
+  · exact res3213
+  · exact res3237
+  · exact res2183
+  · exact res2197
+  · exact res2245
+  · exact res2437
+theorem res2181 : Imp [] 2181 9 := imp_okE (e:=(2181,9)) (E:=[]) (Q:=refs2181) (Or.inl rfl) chk2181 refs2181ok
+theorem refs2188ok : ∀ e∈refs2188, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2188,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2253
+  · exact res2476
+  · exact res3213
+  · exact res3244
+  · exact res2190
+  · exact res2204
+  · exact res2252
+  · exact res2444
+theorem res2188 : Imp [] 2188 9 := imp_okE (e:=(2188,9)) (E:=[]) (Q:=refs2188) (Or.inl rfl) chk2188 refs2188ok
+theorem refs2309ok : ∀ e∈refs2309, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2309,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2325
+  · exact res2437
+  · exact res2821
+  · exact res3333
+  · exact res2341
+  · exact res2373
+theorem res2309 : Imp [] 2309 9 := imp_okE (e:=(2309,9)) (E:=[]) (Q:=refs2309) (Or.inl rfl) chk2309 refs2309ok
+theorem refs2310ok : ∀ e∈refs2310, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2310,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res2446
+  · exact res2311
+theorem res2310 : Imp [] 2310 8 := imp_okE (e:=(2310,8)) (E:=[]) (Q:=refs2310) (Or.inl rfl) chk2310 refs2310ok
+theorem refs2316ok : ∀ e∈refs2316, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2316,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res2380
+  · exact res2444
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p17 : okS refs4 4 12 (10,FF,1) = true := by decide +kernel
+theorem res2316 : Imp [] 2316 8 := imp_okE (e:=(2316,8)) (E:=[]) (Q:=refs2316) (Or.inl rfl) (by decide +kernel) refs2316ok
+theorem refs2324ok : ∀ e∈refs2324, Imp [] e.1 e.2 := one1 res2388
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p18 : okS refs4 4 12 (11,FF,1) = true := by decide +kernel
+theorem res2324 : Imp [] 2324 8 := imp_okE (e:=(2324,8)) (E:=[]) (Q:=refs2324) (Or.inl rfl) (by decide +kernel) refs2324ok
+theorem refs2340ok : ∀ e∈refs2340, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2340,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2420
+  · exact res2476
+  · exact res2348
+  · exact res2356
+  · exact res2852
+  · exact res2341
+theorem res2340 : Imp [] 2340 9 := imp_okE (e:=(2340,9)) (E:=[]) (Q:=refs2340) (Or.inl rfl) chk2340 refs2340ok
+theorem refs2563ok : ∀ e∈refs2563, Imp [] e.1 e.2 := one1 res3587
+theorem res2563 : Imp [] 2563 7 := imp_okE (e:=(2563,7)) (E:=[]) (Q:=refs2563) (Or.inl rfl) chk2563 refs2563ok
+theorem refs2572ok : ∀ e∈refs2572, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2572,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res2860
+  · exact res3597
+theorem res2572 : Imp [] 2572 8 := imp_okE (e:=(2572,8)) (E:=[]) (Q:=refs2572) (Or.inl rfl) chk2572 refs2572ok
+theorem refs2580ok : ∀ e∈refs2580, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2580,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl
+  · exact res2581
+  · exact res2652
+  · exact res2644
+theorem res2580 : Imp [] 2580 8 := imp_okE (e:=(2580,8)) (E:=[]) (Q:=refs2580) (Or.inl rfl) chk2580 refs2580ok
+theorem refs2820ok : ∀ e∈refs2820, Imp [] e.1 e.2 := one1 res2821
+theorem res2820 : Imp [] 2820 8 := imp_okE (e:=(2820,8)) (E:=[]) (Q:=refs2820) (Or.inl rfl) chk2820 refs2820ok
+theorem refs3075ok : ∀ e∈refs3075, Imp [] e.1 e.2 := one1 res3587
+theorem res3075 : Imp [] 3075 8 := imp_okE (e:=(3075,8)) (E:=[]) (Q:=refs3075) (Or.inl rfl) chk3075 refs3075ok
+theorem refs3077ok : ∀ e∈refs3077, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3077,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res3349
+  · exact res3605
+  · exact res3079
+  · exact res3149
+  · exact res3173
+  · exact res3157
+  · exact res3213
+  · exact res3237
+  · exact res3365
+  · exact res3341
+  · exact res3621
+  · exact res3597
+  · exact res3093
+  · exact res3109
+  · exact res3085
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res4_p19 : okS refs4 4 12 (12,FF,1) = true := by decide +kernel
+theorem res3077 : Imp [] 3077 10 := by
+  apply imp_run [(0,FF,1),(1,0x1ffff,1),(1,0x60000,0),(1,0x1fffff80000,0),(1,0x3fe0000000000,0),(1,(Nat.lor (Nat.shiftLeft 0x7fff 60) 0xffc000000000000),0),(1,(Nat.lor (Nat.shiftLeft 0xffffff8000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x7f0000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x800000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3f 60) 0xfff000000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7fffc0 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7ffff800000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffff80000000000) 60) 0x0) 60) 0x0),0),(2,0x7ffff,1),(2,0xfffffff80000,0),(2,(Nat.lor (Nat.shiftLeft 0x7fffff 60) 0xfff000000000000),0),(2,(Nat.lor (Nat.shiftLeft 0xffffff800000 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffff 60) 0xfff000000000000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffffc00000 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xff0000000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] refs3077ok (by decide +kernel)
+  change ([(0,FF,1),(1,0x1ffff,1),(1,0x60000,0),(1,0x1fffff80000,0),(1,0x3fe0000000000,0),(1,(Nat.lor (Nat.shiftLeft 0x7fff 60) 0xffc000000000000),0),(1,(Nat.lor (Nat.shiftLeft 0xffffff8000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x7f0000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x800000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3f 60) 0xfff000000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7fffc0 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7ffff800000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffff80000000000) 60) 0x0) 60) 0x0),0),(2,0x7ffff,1),(2,0xfffffff80000,0),(2,(Nat.lor (Nat.shiftLeft 0x7fffff 60) 0xfff000000000000),0),(2,(Nat.lor (Nat.shiftLeft 0xffffff800000 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffff 60) 0xfff000000000000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffffc00000 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xff0000000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] : List (Nat × Nat × Nat)).all (okS refs3077 3077 9) = true
+  simp only [List.all_cons,List.all_nil,res3077_p0,res3077_p1,res3077_p2,res3077_p3,res3077_p4,res3077_p5,res3077_p6,res3077_p7,res3077_p8,res3077_p9,res3077_p10,res3077_p11,res3077_p12,res3077_p13,res3077_p14,res3077_p15,res3077_p16,res3077_p17,res3077_p18,res3077_p19,res3077_p20,res3077_p21,res3077_p22,res3077_p23,res3077_p24,res3077_p25,res3077_p26]; rfl
+theorem refs3084ok : ∀ e∈refs3084, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3084,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl
+  · exact res3164
+  · exact res3628
+  · exact res3116
+  · exact res3212
+  · exact res3085
+theorem res3084 : Imp [] 3084 9 := imp_okE (e:=(3084,9)) (E:=[]) (Q:=refs3084) (Or.inl rfl) chk3084 refs3084ok
+theorem refs3092ok : ∀ e∈refs3092, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3092,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res3124
+  · exact res3156
+theorem res3092 : Imp [] 3092 8 := imp_okE (e:=(3092,8)) (E:=[]) (Q:=refs3092) (Or.inl rfl) chk3092 refs3092ok
+theorem refs3108ok : ∀ e∈refs3108, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3108,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res3188
+  · exact res3244
+  · exact res3116
+  · exact res3124
+  · exact res3620
+  · exact res3109
+theorem res3108 : Imp [] 3108 9 := imp_okE (e:=(3108,9)) (E:=[]) (Q:=refs3108) (Or.inl rfl) chk3108 refs3108ok
+theorem refs3140ok : ∀ e∈refs3140, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3140,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact res3684
+  · exact res3164
+  · exact res3188
+  · exact res3141
+theorem res3140 : Imp [] 3140 8 := imp_okE (e:=(3140,8)) (E:=[]) (Q:=refs3140) (Or.inl rfl) chk3140 refs3140ok
+theorem refs3201ok : ∀ e∈refs3201, Imp [] e.1 e.2 := one1 res3209
+theorem res3201 : Imp [] 3201 8 := imp_okE (e:=(3201,8)) (E:=[]) (Q:=refs3201) (Or.inl rfl) chk3201 refs3201ok
+theorem refs3585ok : ∀ e∈refs3585, Imp [] e.1 e.2 := one1 res3617
+theorem res3585 : Imp [] 3585 8 := imp_okE (e:=(3585,8)) (E:=[]) (Q:=refs3585) (Or.inl rfl) chk3585 refs3585ok
+theorem refs73ok : ∀ e∈refs73, Imp [] e.1 e.2 := one1 res2125
+theorem res73 : Imp [] 73 9 := imp_okE (e:=(73,9)) (E:=[]) (Q:=refs73) (Or.inl rfl) chk73 refs73ok
+theorem refs133ok : ∀ e∈refs133, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs133,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1157
+  · exact res2181
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res133 : Imp [] 133 10 := imp_okE (e:=(133,10)) (E:=[]) (Q:=refs133) (Or.inl rfl) (by decide +kernel) refs133ok
+theorem refs262ok : ∀ e∈refs262, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs262,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res398
+  · exact res2822
+  · exact res278
+  · exact res263
+  · exact res1286
+  · exact res2310
+theorem res262 : Imp [] 262 9 := imp_okE (e:=(262,9)) (E:=[]) (Q:=refs262) (Or.inl rfl) chk262 refs262ok
+theorem refs268ok : ∀ e∈refs268, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs268,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1293
+  · exact res284
+  · exact res300
+  · exact res332
+  · exact res780
+  · exact res2316
+  · exact res396
+theorem res268 : Imp [] 268 10 := imp_okE (e:=(268,10)) (E:=[]) (Q:=refs268) (Or.inl rfl) chk268 refs268ok
+theorem refs276ok : ∀ e∈refs276, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs276,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2325
+  · exact res2356
+  · exact res284
+  · exact res404
+  · exact res1300
+  · exact res340
+theorem res276 : Imp [] 276 10 := imp_okE (e:=(276,10)) (E:=[]) (Q:=refs276) (Or.inl rfl) chk276 refs276ok
+theorem refs289ok : ∀ e∈refs289, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs289,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res353
+  · exact res417
+  · exact res801
+  · exact res1313
+  · exact res2341
+  · exact res293
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res289 : Imp [] 289 10 := by
+  apply imp_run [(0,FF,1),(1,FF,1),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] refs289ok (by decide +kernel)
+  change ([(0,FF,1),(1,FF,1),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] : List (Nat × Nat × Nat)).all (okS refs289 289 9) = true
+  simp only [List.all_cons,List.all_nil,res289_p0,res289_p1,res289_p2,res289_p3,res289_p4,res289_p5,res289_p6,res289_p7,res289_p8,res289_p9]; rfl
+theorem refs321ok : ∀ e∈refs321, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs321,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res323
+  · exact res457
+  · exact res465
+  · exact res1349
+  · exact res2385
+  · exact res2401
+  · exact res353
+  · exact res325
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res321 : Imp [] 321 10 := by
+  apply imp_run [(0,FF,1),(1,FF,1),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] refs321ok (by decide +kernel)
+  change ([(0,FF,1),(1,FF,1),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] : List (Nat × Nat × Nat)).all (okS refs321 321 9) = true
+  simp only [List.all_cons,List.all_nil,res321_p0,res321_p1,res321_p2,res321_p3,res321_p4,res321_p5,res321_p6,res321_p7,res321_p8,res321_p9]; rfl
+theorem refs324ok : ∀ e∈refs324, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs324,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res844
+  · exact res372
+  · exact res460
+  · exact res1364
+  · exact res2380
+  · exact res325
+  · exact res340
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res324 : Imp [] 324 10 := by
+  apply imp_run [(0,FF,1),(1,(Nat.lor (Nat.shiftLeft 0x3ffffffff 60) 0xfffffffffffffff),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffffffffff 60) 0xffffffc00000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3f0000000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xc00000000000000) 60) 0x0) 60) 0x0),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] refs324ok (by decide +kernel)
+  change ([(0,FF,1),(1,(Nat.lor (Nat.shiftLeft 0x3ffffffff 60) 0xfffffffffffffff),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffffffffff 60) 0xffffffc00000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3f0000000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xc00000000000000) 60) 0x0) 60) 0x0),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] : List (Nat × Nat × Nat)).all (okS refs324 324 9) = true
+  simp only [List.all_cons,List.all_nil,res324_p0,res324_p1,res324_p2,res324_p3,res324_p4,res324_p5,res324_p6,res324_p7,res324_p8,res324_p9,res324_p10,res324_p11,res324_p12]; rfl
+theorem refs524ok : ∀ e∈refs524, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs524,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1548
+  · exact res2572
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res524 : Imp [] 524 9 := imp_okE (e:=(524,9)) (E:=[]) (Q:=refs524) (Or.inl rfl) (by decide +kernel) refs524ok
+theorem refs532ok : ∀ e∈refs532, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs532,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1556
+  · exact res2580
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res532 : Imp [] 532 9 := imp_okE (e:=(532,9)) (E:=[]) (Q:=refs532) (Or.inl rfl) (by decide +kernel) refs532ok
+theorem refs1027ok : ∀ e∈refs1027, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1027,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1155
+  · exact res3075
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1027 : Imp [] 1027 9 := imp_okE (e:=(1027,9)) (E:=[]) (Q:=refs1027) (Or.inl rfl) (by decide +kernel) refs1027ok
+theorem refs1029ok : ∀ e∈refs1029, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1029,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1557
+  · exact res1349
+  · exact res1125
+  · exact res1605
+  · exact res1413
+  · exact res1159
+  · exact res1165
+  · exact res1173
+  · exact res1189
+  · exact res1317
+  · exact res1287
+  · exact res1293
+  · exact res1573
+  · exact res1549
+  · exact res1093
+  · exact res1157
+  · exact res1061
+  · exact res3077
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1029 : Imp [] 1029 11 := by
+  apply imp_run [(0,FF,1),(1,(Nat.lor (Nat.shiftLeft 0x1f 60) 0xfffffffffffffff),1),(1,(Nat.lor (Nat.shiftLeft 0x1ffe0 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x1ffe0000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffffffff 60) 0xfffffffe0000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fc000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft 0x7fffff 60) 0xfffffffffffffff),1),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xfffffffff800000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1)] refs1029ok (by decide +kernel)
+  change ([(0,FF,1),(1,(Nat.lor (Nat.shiftLeft 0x1f 60) 0xfffffffffffffff),1),(1,(Nat.lor (Nat.shiftLeft 0x1ffe0 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x1ffe0000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffffffff 60) 0xfffffffe0000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fc000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft 0x7fffff 60) 0xfffffffffffffff),1),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xfffffffff800000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1)] : List (Nat × Nat × Nat)).all (okS refs1029 1029 10) = true
+  simp only [List.all_cons,List.all_nil,res1029_p0,res1029_p1,res1029_p2,res1029_p3,res1029_p4,res1029_p5,res1029_p6,res1029_p7,res1029_p8,res1029_p9,res1029_p10,res1029_p11,res1029_p12,res1029_p13,res1029_p14,res1029_p15,res1029_p16,res1029_p17]; rfl
+theorem refs1036ok : ∀ e∈refs1036, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1036,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1164
+  · exact res3084
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1036 : Imp [] 1036 10 := imp_okE (e:=(1036,10)) (E:=[]) (Q:=refs1036) (Or.inl rfl) (by decide +kernel) refs1036ok
+theorem refs1044ok : ∀ e∈refs1044, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1044,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1173
+  · exact res1180
+  · exact res3124
+  · exact res1300
+  · exact res1556
+  · exact res3092
+  · exact res1108
+theorem res1044 : Imp [] 1044 10 := imp_okE (e:=(1044,10)) (E:=[]) (Q:=refs1044) (Or.inl rfl) chk1044 refs1044ok
+theorem refs1057ok : ∀ e∈refs1057, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1057,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1121
+  · exact res1185
+  · exact res1313
+  · exact res1569
+  · exact res3109
+  · exact res1061
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1057 : Imp [] 1057 10 := by
+  apply imp_run [(0,FF,1),(1,FF,1),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] refs1057ok (by decide +kernel)
+  change ([(0,FF,1),(1,FF,1),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] : List (Nat × Nat × Nat)).all (okS refs1057 1057 9) = true
+  simp only [List.all_cons,List.all_nil,res1057_p0,res1057_p1,res1057_p2,res1057_p3,res1057_p4,res1057_p5,res1057_p6,res1057_p7,res1057_p8,res1057_p9]; rfl
+theorem refs1060ok : ∀ e∈refs1060, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1060,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1140
+  · exact res1196
+  · exact res1317
+  · exact res1572
+  · exact res1061
+  · exact res3108
+theorem res1060 : Imp [] 1060 10 := imp_okE (e:=(1060,10)) (E:=[]) (Q:=refs1060) (Or.inl rfl) chk1060 refs1060ok
+theorem refs1089ok : ∀ e∈refs1089, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1089,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1233
+  · exact res3153
+  · exact res3169
+  · exact res1091
+  · exact res1097
+  · exact res1121
+  · exact res1601
+  · exact res1093
+theorem res1089 : Imp [] 1089 10 := imp_okE (e:=(1089,10)) (E:=[]) (Q:=refs1089) (Or.inl rfl) chk1089 refs1089ok
+theorem refs1153ok : ∀ e∈refs1153, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1153,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1233
+  · exact res1155
+  · exact res1161
+  · exact res1185
+  · exact res1409
+  · exact res3201
+  · exact res1157
+theorem res1153 : Imp [] 1153 10 := imp_okE (e:=(1153,10)) (E:=[]) (Q:=refs1153) (Or.inl rfl) chk1153 refs1153ok
+theorem refs1281ok : ∀ e∈refs1281, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1281,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1313
+  · exact res1409
+theorem res1281 : Imp [] 1281 9 := imp_okE (e:=(1281,9)) (E:=[]) (Q:=refs1281) (Or.inl rfl) chk1281 refs1281ok
+theorem refs1537ok : ∀ e∈refs1537, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1537,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1601
+  · exact res3585
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1537 : Imp [] 1537 9 := imp_okE (e:=(1537,9)) (E:=[]) (Q:=refs1537) (Or.inl rfl) (by decide +kernel) refs1537ok
+theorem refs2053ok : ∀ e∈refs2053, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2053,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2119
+  · exact res2149
+  · exact res2629
+  · exact res2311
+  · exact res2317
+  · exact res2325
+  · exact res2821
+  · exact res2125
+  · exact res2341
+  · exact res2117
+  · exact res2181
+  · exact res2309
+  · exact res3077
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2053 : Imp [] 2053 11 := by
+  apply imp_run [(0,FF,1),(1,0x1fffffffff,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3 60) 0xfffffffffffffff) 60) 0xfffffe000000000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffffc 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffe000000000000) 60) 0x0) 60) 0x0),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1)] refs2053ok (by decide +kernel)
+  change ([(0,FF,1),(1,0x1fffffffff,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3 60) 0xfffffffffffffff) 60) 0xfffffe000000000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffffc 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffe000000000000) 60) 0x0) 60) 0x0),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1)] : List (Nat × Nat × Nat)).all (okS refs2053 2053 10) = true
+  simp only [List.all_cons,List.all_nil,res2053_p0,res2053_p1,res2053_p2,res2053_p3,res2053_p4,res2053_p5,res2053_p6,res2053_p7,res2053_p8,res2053_p9,res2053_p10,res2053_p11,res2053_p12,res2053_p13]; rfl
+theorem refs2054ok : ∀ e∈refs2054, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2054,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res2190
+  · exact res2310
+theorem res2054 : Imp [] 2054 9 := imp_okE (e:=(2054,9)) (E:=[]) (Q:=refs2054) (Or.inl rfl) chk2054 refs2054ok
+theorem refs2116ok : ∀ e∈refs2116, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2116,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2134
+  · exact res2164
+  · exact res2252
+  · exact res2380
+  · exact res2644
+  · exact res3140
+  · exact res2117
+  · exact res2132
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2116 : Imp [] 2116 10 := by
+  apply imp_run [(0,FF,1),(1,FF,1),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] refs2116ok (by decide +kernel)
+  change ([(0,FF,1),(1,FF,1),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1)] : List (Nat × Nat × Nat)).all (okS refs2116 2116 9) = true
+  simp only [List.all_cons,List.all_nil,res2116_p0,res2116_p1,res2116_p2,res2116_p3,res2116_p4,res2116_p5,res2116_p6,res2116_p7,res2116_p8,res2116_p9]; rfl
+theorem refs2561ok : ∀ e∈refs2561, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2561,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res2849
+  · exact res3585
+theorem res2561 : Imp [] 2561 9 := imp_okE (e:=(2561,9)) (E:=[]) (Q:=refs2561) (Or.inl rfl) chk2561 refs2561ok
+theorem refs3ok : ∀ e∈refs3, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs3,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res291
+  · exact res2563
+  · exact res263
+  · exact res2115
+  · exact res2179
+  · exact res1027
+theorem res3 : Imp [] 3 10 := imp_okE (e:=(3,10)) (E:=[]) (Q:=refs3) (Or.inl rfl) chk3 refs3ok
+theorem refs5ok : ∀ e∈refs5, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs5,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1029
+  · exact res2053
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res5 : Imp [] 5 12 := imp_okE (e:=(5,12)) (E:=[]) (Q:=refs5) (Or.inl rfl) (by decide +kernel) refs5ok
+theorem refs6ok : ∀ e∈refs6, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs6,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res262
+  · exact res2054
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res6 : Imp [] 6 10 := imp_okE (e:=(6,10)) (E:=[]) (Q:=refs6) (Or.inl rfl) (by decide +kernel) refs6ok
+theorem refs65ok : ∀ e∈refs65, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs65,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res321
+  · exact res1089
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res65 : Imp [] 65 11 := imp_okE (e:=(65,11)) (E:=[]) (Q:=refs65) (Or.inl rfl) (by decide +kernel) refs65ok
+theorem refs68ok : ∀ e∈refs68, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs68,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res324
+  · exact res2116
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res68 : Imp [] 68 11 := imp_okE (e:=(68,11)) (E:=[]) (Q:=refs68) (Or.inl rfl) (by decide +kernel) refs68ok
+theorem refs129ok : ∀ e∈refs129, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs129,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res201
+  · exact res209
+  · exact res417
+  · exact res2179
+  · exact res133
+  · exact res1153
+theorem res129 : Imp [] 129 11 := imp_okE (e:=(129,11)) (E:=[]) (Q:=refs129) (Or.inl rfl) chk129 refs129ok
+theorem refs513ok : ∀ e∈refs513, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs513,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl
+  · exact res1537
+  · exact res2561
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res513 : Imp [] 513 10 := imp_okE (e:=(513,10)) (E:=[]) (Q:=refs513) (Or.inl rfl) (by decide +kernel) refs513ok
+theorem refs1025ok : ∀ e∈refs1025, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1025,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res1097
+  · exact res1121
+  · exact res1601
+  · exact res1155
+  · exact res1161
+  · exact res1185
+  · exact res1409
+  · exact res3075
+  · exact res3109
+  · exact res3085
+  · exact res1281
+  · exact res1537
+  · exact res1089
+  · exact res1153
+  · exact res1057
+  · exact res3077
+  · exact res1029
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1025 : Imp [] 1025 12 := by
+  apply imp_run [(0,FF,1),(1,0x1f,1),(1,0x20,0),(1,0x40,0),(1,0x1ffffff80,0),(1,0x200000000,0),(1,0xfffffc00000000,0),(1,(Nat.lor (Nat.shiftLeft 0x7f 60) 0xf00000000000000),0),(1,(Nat.lor (Nat.shiftLeft 0x80 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x100 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x200 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0xffffffffc00 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x100000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ff 60) 0xfffe00000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ffc00 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffc00000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffc00000000000) 60) 0x0) 60) 0x0),0),(2,0x1ffffffff,1),(2,(Nat.lor (Nat.shiftLeft 0x7f 60) 0xffffffe00000000),0),(2,(Nat.lor (Nat.shiftLeft 0xfffffff80 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffff 60) 0xffffff000000000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffffffffc00000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1)] refs1025ok (by decide +kernel)
+  change ([(0,FF,1),(1,0x1f,1),(1,0x20,0),(1,0x40,0),(1,0x1ffffff80,0),(1,0x200000000,0),(1,0xfffffc00000000,0),(1,(Nat.lor (Nat.shiftLeft 0x7f 60) 0xf00000000000000),0),(1,(Nat.lor (Nat.shiftLeft 0x80 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x100 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x200 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0xffffffffc00 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x100000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ff 60) 0xfffe00000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ffc00 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffc00000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffc00000000000) 60) 0x0) 60) 0x0),0),(2,0x1ffffffff,1),(2,(Nat.lor (Nat.shiftLeft 0x7f 60) 0xffffffe00000000),0),(2,(Nat.lor (Nat.shiftLeft 0xfffffff80 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3fffff 60) 0xffffff000000000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffffffffc00000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1)] : List (Nat × Nat × Nat)).all (okS refs1025 1025 11) = true
+  simp only [List.all_cons,List.all_nil,res1025_p0,res1025_p1,res1025_p2,res1025_p3,res1025_p4,res1025_p5,res1025_p6,res1025_p7,res1025_p8,res1025_p9,res1025_p10,res1025_p11,res1025_p12,res1025_p13,res1025_p14,res1025_p15,res1025_p16,res1025_p17,res1025_p18,res1025_p19,res1025_p20,res1025_p21,res1025_p22,res1025_p23,res1025_p24,res1025_p25,res1025_p26,res1025_p27,res1025_p28,res1025_p29,res1025_p30,res1025_p31]; rfl
+theorem refs2052ok : ∀ e∈refs2052, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs2052,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res2572
+  · exact res2324
+  · exact res2580
+  · exact res2310
+  · exact res2820
+  · exact res2125
+  · exact res2054
+  · exact res2188
+  · exact res3084
+  · exact res2132
+  · exact res2340
+  · exact res3108
+  · exact res2116
+  · exact res2053
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res2052 : Imp [] 2052 12 := by
+  apply imp_run [(0,FF,1),(1,0x3fffffffffff,1),(1,(Nat.lor (Nat.shiftLeft 0x1 60) 0xfffc00000000000),0),(1,(Nat.lor (Nat.shiftLeft 0xe 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x3ff0 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x7fffffffc000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fff 60) 0xfff800000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ffffffe000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x40000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7ff80000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xf80000000000000) 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft 0x3f 60) 0xfffffffffffffff),1),(2,(Nat.lor (Nat.shiftLeft 0x3ffffffffffc0 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xffc000000000000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1)] refs2052ok (by decide +kernel)
+  change ([(0,FF,1),(1,0x3fffffffffff,1),(1,(Nat.lor (Nat.shiftLeft 0x1 60) 0xfffc00000000000),0),(1,(Nat.lor (Nat.shiftLeft 0xe 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x3ff0 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x7fffffffc000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fff 60) 0xfff800000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ffffffe000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x40000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7ff80000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xf80000000000000) 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft 0x3f 60) 0xfffffffffffffff),1),(2,(Nat.lor (Nat.shiftLeft 0x3ffffffffffc0 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xffc000000000000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffe00000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1)] : List (Nat × Nat × Nat)).all (okS refs2052 2052 11) = true
+  simp only [List.all_cons,List.all_nil,res2052_p0,res2052_p1,res2052_p2,res2052_p3,res2052_p4,res2052_p5,res2052_p6,res2052_p7,res2052_p8,res2052_p9,res2052_p10,res2052_p11,res2052_p12,res2052_p13,res2052_p14,res2052_p15,res2052_p16,res2052_p17,res2052_p18,res2052_p19,res2052_p20,res2052_p21,res2052_p22,res2052_p23]; rfl
+theorem refs1ok : ∀ e∈refs1, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs1,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res73
+  · exact res3
+  · exact res513
+  · exact res289
+  · exact res65
+  · exact res129
+  · exact res2053
+  · exact res1025
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem res1 : Imp [] 1 13 := by
+  apply imp_run [(0,FF,1),(1,0x3ffffffffffff,1),(1,(Nat.lor (Nat.shiftLeft 0xff 60) 0xffc000000000000),0),(1,(Nat.lor (Nat.shiftLeft 0x100 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x1ffffffe00 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x2000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ff 60) 0xfffffc000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7c00 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x8000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffff0000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x100000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1ffe00000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xc00000000000000) 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xfffffffffffffff),1),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1ffffffffffffff 60) 0xfffe00000000000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xe00000000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1),(12,FF,1)] refs1ok (by decide +kernel)
+  change ([(0,FF,1),(1,0x3ffffffffffff,1),(1,(Nat.lor (Nat.shiftLeft 0xff 60) 0xffc000000000000),0),(1,(Nat.lor (Nat.shiftLeft 0x100 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x1ffffffe00 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x2000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x3ff 60) 0xfffffc000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7c00 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x8000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0xfffffff0000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x100000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1ffe00000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xc00000000000000) 60) 0x0) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft 0x1fffffffffff 60) 0xfffffffffffffff),1),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1ffffffffffffff 60) 0xfffe00000000000) 60) 0x0),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xe00000000000000) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1),(12,FF,1)] : List (Nat × Nat × Nat)).all (okS refs1 1 12) = true
+  simp only [List.all_cons,List.all_nil,res1_p0,res1_p1,res1_p2,res1_p3,res1_p4,res1_p5,res1_p6,res1_p7,res1_p8,res1_p9,res1_p10,res1_p11,res1_p12,res1_p13,res1_p14,res1_p15,res1_p16,res1_p17,res1_p18,res1_p19,res1_p20,res1_p21,res1_p22,res1_p23,res1_p24,res1_p25,res1_p26]; rfl
+theorem refs4ok : ∀ e∈refs4, Imp [] e.1 e.2 := by
+  intro e h
+  simp only [refs4,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact res524
+  · exact res532
+  · exact res6
+  · exact res268
+  · exact res1036
+  · exact res276
+  · exact res1044
+  · exact res1060
+  · exact res68
+  · exact res5
+  · exact res2052
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
 theorem res4 : Imp [] 4 13 := by
-  apply imp_run [(0,FF,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000 60) 0x400000000000100) 60) 0x80000),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x80001480000 60) 0x1000000200000) 60) 0x40000000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x20002000000000 60) 0x200000000000000) 60) 0x40000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x80000000000000 60) 0x14000000000000) 60) 0x37d),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x800000000 60) 0x0) 60) 0x6bfe3fc80),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000000 60) 0x0) 60) 0xf900100000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1000000000400 60) 0x8000800000) 60) 0x2),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xd5ef7d5feb7fbff) 60) 0x9eaff7fff5ffeff) 60) 0xfffff0000000000),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1),(12,FF,1)] refs4ok (by decide +kernel)
-  change ([(0,FF,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000 60) 0x400000000000100) 60) 0x80000),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x80001480000 60) 0x1000000200000) 60) 0x40000000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x20002000000000 60) 0x200000000000000) 60) 0x40000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x80000000000000 60) 0x14000000000000) 60) 0x37d),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x800000000 60) 0x0) 60) 0x6bfe3fc80),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x200000000000000 60) 0x0) 60) 0xf900100000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1000000000400 60) 0x8000800000) 60) 0x2),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xd5ef7d5feb7fbff) 60) 0x9eaff7fff5ffeff) 60) 0xfffff0000000000),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1),(12,FF,1)] : List (Nat × Nat × Nat)).all (okS refs4 4 12) = true
-  simp only [List.all_cons,List.all_nil,res4_p0,res4_p1,res4_p2,res4_p3,res4_p4,res4_p5,res4_p6,res4_p7,res4_p8,res4_p9,res4_p10,res4_p11,res4_p12,res4_p13,res4_p14,res4_p15,res4_p16,res4_p17,res4_p18,res4_p19] <;> rfl
-def refs8 : List (Nat × Nat) := [(136, 11), (1032, 11)]
-theorem refs8ok : ∀ e∈refs8, Imp [] e.1 e.2 := by
-  intro e h
-  simp only [refs8,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl
-  · exact res136
-  · exact res1032
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res8 : Imp [] 8 12 := imp_okE (e:=(8,12)) (E:=[]) (Q:=refs8) (Or.inl rfl) (by decide +kernel) refs8ok
-def allRefs : List (Nat × Nat) := [(258, 10), (272, 10), (513, 10), (520, 10), (528, 10), (1040, 10), (1536, 10), (2080, 10), (65, 11), (80, 11), (129, 11), (288, 11), (1056, 11), (2050, 11), (8, 12), (4, 13)]
+  apply imp_run [(0,FF,1),(1,0x7f,1),(1,0x3fffff80,0),(1,0xc0000000,0),(1,0x3f00000000,0),(1,(Nat.lor (Nat.shiftLeft 0xfffffff 60) 0xfffffc000000000),0),(1,(Nat.lor (Nat.shiftLeft 0x7ff0000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x3ffff8000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffff 60) 0xc00000000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7fffe000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x180000000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xe00000000000000) 60) 0x0) 60) 0x0),0),(2,0x3fffffffff,1),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffffffffffffff) 60) 0xfffffc000000000),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffffffffffffffe) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1),(12,FF,1)] refs4ok (by decide +kernel)
+  change ([(0,FF,1),(1,0x7f,1),(1,0x3fffff80,0),(1,0xc0000000,0),(1,0x3f00000000,0),(1,(Nat.lor (Nat.shiftLeft 0xfffffff 60) 0xfffffc000000000),0),(1,(Nat.lor (Nat.shiftLeft 0x7ff0000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft 0x3ffff8000000000 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1fffffffff 60) 0xc00000000000000) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7fffe000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x180000000000000 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xe00000000000000) 60) 0x0) 60) 0x0),0),(2,0x3fffffffff,1),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffffffffffffff) 60) 0xfffffc000000000),0),(2,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xffffffffffffffe) 60) 0x0) 60) 0x0),0),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1),(12,FF,1)] : List (Nat × Nat × Nat)).all (okS refs4 4 12) = true
+  simp only [List.all_cons,List.all_nil,res4_p0,res4_p1,res4_p2,res4_p3,res4_p4,res4_p5,res4_p6,res4_p7,res4_p8,res4_p9,res4_p10,res4_p11,res4_p12,res4_p13,res4_p14,res4_p15,res4_p16,res4_p17,res4_p18,res4_p19,res4_p20,res4_p21,res4_p22,res4_p23,res4_p24]; rfl
 theorem allRefsProof : ∀ e∈allRefs, Imp [] e.1 e.2 := by
   intro e h
   simp only [allRefs,List.mem_cons,List.not_mem_nil,or_false] at h
-  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact res258
-  · exact res272
-  · exact res513
-  · exact res520
-  · exact res528
-  · exact res1040
-  · exact res1536
-  · exact res2080
-  · exact res65
-  · exact res80
-  · exact res129
-  · exact res288
-  · exact res1056
-  · exact res2050
-  · exact res8
+  rcases h with rfl|rfl
+  · exact res1
   · exact res4
 set_option maxRecDepth 200000 in
 set_option maxHeartbeats 0 in
-theorem res0_p0 : okS allRefs 0 13 (0,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p1 : okS allRefs 0 13 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000000000 60) 0x2000000000000) 60) 0x0),1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p2 : okS allRefs 0 13 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x20 60) 0x0) 60) 0x0),0) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p3 : okS allRefs 0 13 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x40000000000400) 60) 0x20000011),0) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p4 : okS allRefs 0 13 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000000 60) 0x10000008008000) 60) 0x8),0) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p5 : okS allRefs 0 13 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x201010100004 60) 0x80010000000000) 60) 0x102840000000),0) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p6 : okS allRefs 0 13 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x8020050 60) 0x1000000280000) 60) 0x2000000000e6),0) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p7 : okS allRefs 0 13 (1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffdfafe3edff8a) 60) 0xf2cfefff7d77bff) 60) 0xfffcfd79fffff00),0) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p8 : okS allRefs 0 13 (2,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p9 : okS allRefs 0 13 (3,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p10 : okS allRefs 0 13 (4,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p11 : okS allRefs 0 13 (5,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p12 : okS allRefs 0 13 (6,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p13 : okS allRefs 0 13 (7,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p14 : okS allRefs 0 13 (8,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p15 : okS allRefs 0 13 (9,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p16 : okS allRefs 0 13 (10,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p17 : okS allRefs 0 13 (11,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p18 : okS allRefs 0 13 (12,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0_p19 : okS allRefs 0 13 (13,FF,1) = true := by decide +kernel
-set_option maxRecDepth 200000 in
-set_option maxHeartbeats 0 in
-theorem res0 : Imp [] 0 14 := by
-  apply imp_run [(0,FF,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000000000 60) 0x2000000000000) 60) 0x0),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x20 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x40000000000400) 60) 0x20000011),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000000 60) 0x10000008008000) 60) 0x8),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x201010100004 60) 0x80010000000000) 60) 0x102840000000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x8020050 60) 0x1000000280000) 60) 0x2000000000e6),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffdfafe3edff8a) 60) 0xf2cfefff7d77bff) 60) 0xfffcfd79fffff00),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1),(12,FF,1),(13,FF,1)] allRefsProof (by decide +kernel)
-  change ([(0,FF,1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000000000 60) 0x2000000000000) 60) 0x0),1),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x20 60) 0x0) 60) 0x0),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0x40000000000400) 60) 0x20000011),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x4000000 60) 0x10000008008000) 60) 0x8),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x201010100004 60) 0x80010000000000) 60) 0x102840000000),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x8020050 60) 0x1000000280000) 60) 0x2000000000e6),0),(1,(Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x1 60) 0xfffdfafe3edff8a) 60) 0xf2cfefff7d77bff) 60) 0xfffcfd79fffff00),0),(2,FF,1),(3,FF,1),(4,FF,1),(5,FF,1),(6,FF,1),(7,FF,1),(8,FF,1),(9,FF,1),(10,FF,1),(11,FF,1),(12,FF,1),(13,FF,1)] : List (Nat × Nat × Nat)).all (okS allRefs 0 13) = true
-  simp only [List.all_cons,List.all_nil,res0_p0,res0_p1,res0_p2,res0_p3,res0_p4,res0_p5,res0_p6,res0_p7,res0_p8,res0_p9,res0_p10,res0_p11,res0_p12,res0_p13,res0_p14,res0_p15,res0_p16,res0_p17,res0_p18,res0_p19] <;> rfl
+theorem res0 : Imp [] 0 14 := imp_okE (e:=(0,14)) (E:=[]) (Q:=allRefs) (Or.inl rfl) (by decide +kernel) allRefsProof
 def C0 : Circuit := ⟨[⟨GateOp.or, [5, 11]⟩, ⟨GateOp.or, [9, 0]⟩, ⟨GateOp.or, [7, 12]⟩, ⟨GateOp.or, [4, 13]⟩, ⟨GateOp.or, [1, 8]⟩, ⟨GateOp.or, [10, 12]⟩, ⟨GateOp.or, [3, 16]⟩, ⟨GateOp.or, [17, 16]⟩, ⟨GateOp.and, [14, 18]⟩, ⟨GateOp.or, [15, 3]⟩, ⟨GateOp.and, [19, 21]⟩, ⟨GateOp.or, [20, 22]⟩, ⟨GateOp.and, [4, 6]⟩, ⟨GateOp.or, [23, 24]⟩], 25⟩
 theorem ok0 : FanInTwo C0 := by
   intro g hg
